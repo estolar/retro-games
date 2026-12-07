@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T03:03:15.615Z",
+  "generatedAt": "2026-12-07T14:47:47.592Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "topics": {
@@ -18,13 +18,6 @@
         "source": "tvperu.gob.pe",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYjVxb0FycnFYYmE2MW9tQnhRTzhfTnpnRXdzemFqbTBHNGVuMm5HcF8yVDhGSV9aSFFNSE9WREV5bmpwY3piZ2l1ckZ1VWNBQUx4TGc4QmJGb19nTjR3X3owVWRSNGJQcUxFNmlqTjgxRmlPbkNFM2JHRGo2R2NyUldZaVNwd1phSi1qX005NWV2MEswVTFZYVR4YlBpTklvdDNFUU5jQjJ4amNuV3dHeUxPREhfRlRueGEwVTJBblF4NmY5QjhmQmxFcw?oc=5",
         "publishedAt": "2026-10-11T17:41:03.000Z"
-      },
-      {
-        "title": "Presidenta Fujimori pide al Congreso dejar rencillas políticas y otorgar facultades contra la delincuencia - tvperu.gob.pe",
-        "summary": "Presidenta Fujimori pide al Congreso dejar rencillas políticas y otorgar facultades contra la delincuencia &nbsp;&nbsp; tvperu.gob.pe",
-        "source": "tvperu.gob.pe",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOV2xmVVVjd3VlSEk0S19MY3g0cWxSZENJM1lvSC1wSnJuN25USUtkMzBHWDlLelJhMjdOY3hXSmVSUWJERjFJWFB4Zm94QWtrWk1OSm5BbHc2X2NpVWdLcXpGYjRlb05xWk1pOGlfUmtfUEZyai05ZWlUZUg1d0txUHJ4TzlNQXJvZzZqV3plTUV2Q0pDWXJlRy00MEdyNjRqaHJoeV9GeXBrcE1GN1hOU3RMUTN0bkJXWEFBTmcyS0U3bUFFT0FXdWYtbWNQekowc2VvcDVtQnEydTc2ZTVIQ2E1VXk?oc=5",
-        "publishedAt": "2026-10-08T22:31:45.000Z"
       },
       {
         "title": "Sheput pide no “arañarse” por dichos de Keiko Fujimori y niega cierre del Congreso: “Es teoría conspiracionista” - Infobae",
@@ -60,15 +53,50 @@
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcjN2SVRHOHE5b3hiZEF1SlAyYlRwV3c5YzRSWElOSEV1Qi1IZjJUSHdBTEhfRmwyNmRsdWI4eExvYVdHQUNWZWIxcVRoZ0dBNUJhTTM1YUF4R0IwM3pQUENuUWI0b3ExZ3pSZHg4VWgyaG5fcnd1N1BkeXAzblN0dEhvenhoamFTWHRiZ2RVLS1OV2tua2s0N0tNV2FhYU5aLXBYWFhtZnlpcGxFUHIzVjFEeGpleUhrbW8tQjVQUEgwUVlwOUcySnVLSGxHRXhnbFNvQlJ6R1NQWERSdHZoSnZodWFYQWZMRVJv0gGGAkFVX3lxTE5ndnpqZ1BYZ09IbjdlWkVIV3MyLUdXSk1KQ1FnMnFRaDZ1a2hFRnZwdERnQU5kb3ZOUVRVZGlhbFJGSjQ5ZnBTSU9IRTkzcjZuWXpxRHkwU3MtVGNqNldJSk1BNjhCdFNjNWF6N3lyX1ZzTHV2OXFEX3dqcHNCX3V5ZXp5TDh6bmhQQTdKX0hLUGFLMW11YVVKdGo4S1J1Y1JDNWlrUUJ2TjJ0d1MzMTBLdzU1ekxPdVJON3poY2prS2txS3M2SUJxeF94XzNTc2lWakNucFo0R1lXUnlQXzROWUdaOW5FRHZBd2hDRl9VeFYxN05YSXpFTUdfa29vVzFaVFZLaGc?oc=5",
         "publishedAt": "2026-09-21T07:00:00.000Z"
+      },
+      {
+        "title": "El nuevo gobierno de Keiko Fujimori en Perú: un comienzo accidentado en un viaje peligroso - Infobae",
+        "summary": "El nuevo gobierno de Keiko Fujimori en Perú: un comienzo accidentado en un viaje peligroso &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZHhlZV9iZ1lHSE01dEJyTlJIVEtva3NsVEpYYlBscDRYZzhXOGY1a1lJZHVWM3pvZ3pDMHdvQkVDdlpQOHl5Q1JYUFFJbFJpWWhmYVYtZDBDMm9XLVl0T2tEcDl1QnlYbkY5Y19NZUVyNUhaYzNXRzF4RTkwQzN2c0kwV2pVN3paR0Y3bVI1dDhvalVIWHRudl9vSGJ5OXh2Q0daNXFHSDBEdzVPRGZMRG9TQ3FJV0tkZW1fcU84dkdtOGkxRHVGRDZn0gHkAUFVX3lxTE5sZ3gyYUswNkFqR3Zra1JxLUxEcUtiYmxpSnByNVV3NElzeXdFTmFSY3NhbWpLS2drV3ZQd0tMeEp3cWoyZUVyMVZtbFdzZnhuVjNzMUxwSmhmZFlmTkJ0MExibmhTX21kYzc5N2Ixd0huR1hfRW9uWWtqRTBXVTBJOWRPNFhUcU9TM2Rkb3ZpdlhMLU9FYkFiekpTczNOWkZ6S0JxR3BmWno5b2k1RHRlUUowczBZUWtGTHJ2TDFkRGw1dFBwQzBHcU9wZHE2YjBuOFRjQ2N0Q2JLOEZzTHVacjczQg?oc=5",
+        "publishedAt": "2026-09-12T07:00:00.000Z"
       }
     ],
     "economia": [
+      {
+        "title": "Economía peruana resiliente: proyecciones apuntan a una recuperación significativa - Agencia Andina",
+        "summary": "Economía peruana resiliente: proyecciones apuntan a una recuperación significativa &nbsp;&nbsp; Agencia Andina",
+        "source": "Agencia Andina",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdlBGNGxJdzFVX1pscnFFaHEwUjVQY0kwdUtGNnFCSHZfdjc1YV9wNHE5MzhET0dxQklYdXhmdU9JdzczU3R0VU5KMjVDcFJYT0VCc21UQndmQnJXZVpna2NsUlJsUjNFWV9YZFlSZXpxbnpLWTVWMzBrT2cycGdvVnFfeGZPdWRNNjU4NEN6MkN1MktmLUFrRENNMC1zcVV4LU91enprRnNPX0pkejZSRVVHSlc0alBjUy1RY3dqckItZU41MEZz?oc=5",
+        "publishedAt": "2026-12-07T14:01:43.000Z"
+      },
+      {
+        "title": "INEI: Eduardo Corilla es el nuevo jefe del Instituto Estadístico tras remoción relámpago de Gaspar Morán - Infobae",
+        "summary": "INEI: Eduardo Corilla es el nuevo jefe del Instituto Estadístico tras remoción relámpago de Gaspar Morán &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbTQyUGhrSXNZLUlxbnFsU3IteXV0VUxCcWVDaXRnQ0lWUnJZSXFLOExMSTZSallicTNsS2xuUnRpd2pNNlNiOU1NSXlIVUlGdS01ZlFVWG5EVEEyVHBrSU9GWkg4ckRETmVHTEo1WGxPSWozSi04dUc4WjdyNTBJMi1mdGxOR3VTTEdSNFJGWm1Wc0tscUotZjJoZFlYeWZWYnpNZ0FjclFHVk80bFcyQkhiYmtNSDd5WGdlbGF0bm5hZTVWTHVaU0tzMjJYTmFNbmxpb1R2WXNEaFF60gH3AUFVX3lxTE0wakRrX194bDhULUlGS1dnM3lPd09nOEllRmM1TjRRc1lPV2dzVmJhTWxaYUdRMVM3UmVac3B5V3FCTHdyWXJqY1dla1VYMDJYMmhxSVlXZzBIdXFvTE5qaWR3SENzOUZ3MjI5TFhYNmZfa1loZzJRekc0WnRSVnRZM3J4WUttd2NrT25OY2NyQWZZWE41cXpZNFpTZm5CcUp4c1E3VkhselRBMTFpNzd0T1BKSUtSWWZLWTBXdDVkMnQxRXR1bmJraUFfX3FyVWhQaXZGbk9RWEh6X1FSR3lqWWhnWnUyVW1raHJPX0NkVWZfOF9QcW8?oc=5",
+        "publishedAt": "2026-12-07T12:56:00.000Z"
+      },
+      {
+        "title": "Venta de diésel bajo lupa: Perú impone nuevos controles a grifos por riesgo de desvíos a la minería ilegal - Infobae",
+        "summary": "Venta de diésel bajo lupa: Perú impone nuevos controles a grifos por riesgo de desvíos a la minería ilegal &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTVd3Ri0zWmZMcm5UdTNJY1RsU243OWdBZkIybkdoVjdkUzVyRW9Za3lQcTFXdkt1T0laLVV1TGhvMHhQZ081Uk91ZXhtaWZ5dmUzT21YTmZzbzd6Zm5ScUwyT1NGRW9oVHVtdnRpcnc0MEpMTlpxRGtBd0hyZURjOGJuRW01aGh5R3Rwd19kTEtrd0I4aU9TcXFISWVBT3JNbkdBOWdqWW1LZ1VlQUtWbmw1R043YkxUc0F0TExJeUhMeE1TMDJBb08yRzVaNk9sbEtwaFJMWFdRZjNtZC0w0gH6AUFVX3lxTFBEaVplOVQ0Q0thdjNHU1owLVlseXhhYlVWYWJNR0NIY2IzQW9OSm0wOS04WnZ0RHNSSlIwbDBwcm0yZUJHQVYzNXhXSzFHcllySjBRQV9HQ0Rhd2lqb1FDcXF4Q2tZdFF0YW5rZmYwTVVNaVpKY2RVWG5oU241OHp1OUp4WFItTkFwQVhhanVjUjY1dGZqTUpPSUE4b2JQdmwwdnZNdDZTTGdHMmJGaGpjRnprd3pnR19jTF93b3B6WVJhb0o5UWRWQ09sQkxMaElqYk51U1BUU3c0QkVMUVV1OGRJRGhoRTJSODBxakp5ZUE5YXRYN1JwWkE?oc=5",
+        "publishedAt": "2026-12-07T12:33:00.000Z"
+      },
       {
         "title": "BCR: Expectativas empresariales sobre la economía peruana caen por segundo mes consecutivo - El Comercio Perú",
         "summary": "BCR: Expectativas empresariales sobre la economía peruana caen por segundo mes consecutivo &nbsp;&nbsp; El Comercio Perú",
         "source": "El Comercio Perú",
         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSTJRZldFMlpLb3ZlTzR3bEl6TGRaYWlYOWZSbkd1TDl4ZS0xZDJsLUxKMkxqNHNxNE8tOE1SWFhIRVVlZ3pLYmtSbUFsTDJFUENzbE1vM0QwNTVHNUhVUXR6N1VZRTRqVHlYdnR3bjdsOFRiNlFUSGNjazZvWGc2REk1Zl9teWNSRUFheFdjNDZWYjdESXAwOTRVbl9nUVc4X3QzZ2t0WUxjMkxpUzJnT2hMU2F3NlRfVm5LU2JkVkliNGdrbWl2SHFrSTFxZkXSAeMBQVVfeXFMT0tJMzFMN21BM2hQQ25QRzJpTDNWTkJqV2pWMEtaUjh1ZmhKaU1vd0k2RHF4QVBZNU9PX1lMaEdydnE5NnhsQWJtVTBoSU9Dejh2S1ZxWGJDWGxsc05xY19GVzlGbkNNNDFPcXBUTzJfak03RllqbWZqcEQ5WlhrS3dpYnlmQU45SjlLSHQwU1IzZkU1ME8zU3NuN01WVF9YTWdwV2ZpV2pqX2NKbXRGZk5fXzZERnYxOVgwekZ5ZE1CV2FHbE9fbjF2M3h2Tm5FT0xvM2QxMHpUUFdUU014SlJaaTg?oc=5",
         "publishedAt": "2026-12-06T22:50:07.000Z"
+      },
+      {
+        "title": "Bono de S/200 por El Niño: oficializan subsidio para 2,69 millones de personas en zonas de emergencia, ¿cuáles son los requisitos? - Infobae",
+        "summary": "Bono de S/200 por El Niño: oficializan subsidio para 2,69 millones de personas en zonas de emergencia, ¿cuáles son los requisitos? &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQzlmQjhnTWI5YThMRXpWMUlMOWJPazVQOC1aQkxBc1pYREpST2NlVFRvd1RhVXJMUzFWU0NSRlFXM2pUcmRvM1RTY0FDVXp0bGl0RmRHcGhSQjJZNl9pVmdLaERCbk5mNFVjVzJYMUlscEhLUlhBaVRZa1FYSlZta3ZJN0xBRWdiME43NUpQSTQzY2IzTS1JTWxFY2NpU2VXZzZQTEdvM3VaT2pMZndCOGd3bmFBaFNqOEo5TE1sT2lwTXdadUFzX3NEMVZjR1QzMm92aDBrRHQ3SlpPUTBrb1dkVHhzZHRxSDBSZjJkNkpaeVhsNjJBNdIBkwJBVV95cUxPMVRNOEZRYzJzNUxnZzF1cjNVVjVicDJiVVlCNlZwVl9lUXlPUWJVa2c3dGI1Y1RYVERmdGJodWZBaGZkR28yVWt0QnNWNFVGR3FLaTNTUmR4MnNfdTVwelItb2FDY0piaWR5LTBWcXFYd0ctSmh5ODU5eV94bE9NV084MTJhenhXS0RqSDRHLXdFQ01odXFUbE1ZUUZVWXJ0dDJNcVhGbmpNWHpNdkl6cUVrRktQMlhiYXRYVU1kY2pMdXNPaFdRaG9ONTJtcUFxbWZJbjAyZUlyX19TeENrSlJvWVhISFlJREJwX3JqU00xLWwyemVpQlQzT19heXBzMVY2X0ZzOFJzaGU2MEVja1dONA?oc=5",
+        "publishedAt": "2026-12-06T14:26:00.000Z"
       },
       {
         "title": "Perú y Brasil: el intercambio comercial crece 21%, pero las exportaciones peruanas siguen rezagadas - Diario Altavoz",
@@ -85,39 +113,11 @@
         "publishedAt": "2026-12-06T14:10:57.000Z"
       },
       {
-        "title": "Perú podría recaudar hasta US$136 mil millones al 2050 por minerales críticos - Diario Ahora",
-        "summary": "Perú podría recaudar hasta US$136 mil millones al 2050 por minerales críticos &nbsp;&nbsp; Diario Ahora",
-        "source": "Diario Ahora",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM2Fmd25jWHZOb2ZBUjFMU1AxVGx4Q0g4Q0JpXzVKb2xWdnJhamZJcVppcGljUlBsSU5HWk1MNmpmVmNpTU1DYjRfbTl5TVBZdU41WXU1X3hTekFNS1dFOXhCV1IwQUdGeFlkVVlFUEJ5Wm4xMWVqaGZRN1NOSl91SGl4TTlYZw?oc=5",
-        "publishedAt": "2026-12-06T05:53:41.000Z"
-      },
-      {
-        "title": "Familias peruanas podrán cobrar inclusive más de S/700 con los dos bonos FEN: Las condiciones - Infobae",
-        "summary": "Familias peruanas podrán cobrar inclusive más de S/700 con los dos bonos FEN: Las condiciones &nbsp;&nbsp; Infobae",
+        "title": "Perú presenta a empresas italianas una cartera de inversiones por USD 42.000 millones para el periodo 2026-2030 - Infobae",
+        "summary": "Perú presenta a empresas italianas una cartera de inversiones por USD 42.000 millones para el periodo 2026-2030 &nbsp;&nbsp; Infobae",
         "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdHBiRmxPVUZFU09lMGdnTXRicUFTekVrMEozeVBVaFJfeWJNOTRabVJ0RjFGcVA5TDh4R01wVGFJeDkycHdzWUs5Ym1UeFgxVjdWd3lwTDdLVVBpRlNybVpkSEJoT2hoMmpvUTVtS0UzTkNpeFY1UHBrSGdNRzlRZVJQUWdEaGpxWkdnLUx4UmJNWDdJZkJ1VTVFMGR1SWlxRWJuSUdLYTh0NThRWTh4QV9yZy1aM0hvRC1fSThncVpMdzJzYjZLQTFzWnDSAecBQVVfeXFMTTN3WVlFeGRmVE1CT2tyTDMwTk5ZMFVWNXZDaVBmRlFQUnpmUjBQOXBKNHZqSGgxcUxQNmkyODNlSjlvMlFMQ0V1WHBKTkNYYkotVmJQckktMW5lS0NtOF9ZR0VmWHpseEI5dHN0Zk5tNzJGa20tZFdOVTRUT3dsa0xQM3hLWWJyVkU0b3RCdDE1TS11dWl0bUNhNU5aempWN2gyRHR2T3RwZkJ3a3piNDJDTnlaTmtxQVZpeHFIT3VzVTE4SzdNdHE5R29uZ0VjbUt3UTZTaUVaZHVzZkJ2UXBneTVkUVhJ?oc=5",
-        "publishedAt": "2026-12-05T18:32:00.000Z"
-      },
-      {
-        "title": "Feriados del 8 y 9 de diciembre no volverán a caer en medio de la semana: El cambio para 2027 - Infobae",
-        "summary": "Feriados del 8 y 9 de diciembre no volverán a caer en medio de la semana: El cambio para 2027 &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMk1SNTRWWkl1QVBORk51SlU1anlkbU1fY2M1NTFsNVZvNEp5UFYxTGFmZkVKeW91SDZZUjE0Q2pWWnpnNDl0QnY2UUp0alowdkkxNHdzbFNvcnhzMFVTbEw5WHhQUUVJOS00cktqUG9LX1RoLVFMVl9iYUFJVjhDQmxGRXhlNUd0QWp6emJBVmtkdkxza2RieG1jYUQxckFnSF9oZnpjVFU5OGZ2UGZKYk1waE5lX2t0R0FyRUVWVVZBWE5BMzRfZ3ZmRExxUdIB6AFBVV95cUxPclRnaEtQbnlqWjQxYUFuVkZORnA3U2FUSmJpT0dtUnllZ1BOczhCSnkyWDhhS0tzYm53UkFRLWhfbmdvck9xOF9KdF9kdVRsMVZMS1Q0YkhsZXhHay1xaHhUYkNQWkdBd25wdjNjMWVEYmhFdUpneWFDNjktVERMMHl6Vzg5bjlLU0JnSVlFSTZPX2Rkbzdpdmhac1ZnN3dXR0JYSGdoUFE3aFJ5RUpoUmRpNHh4RG9ZcHBzWFFSTlV1bXJPd3UxSWh0M3lScTNTSGxwM2k2QWMzTC1QRVhSVWMwUnZ6LVVY?oc=5",
-        "publishedAt": "2026-12-05T15:21:00.000Z"
-      },
-      {
-        "title": "Bono FEN de S/200: Link de consulta con DNI se activará desde la tercera semana de diciembre - Infobae",
-        "summary": "Bono FEN de S/200: Link de consulta con DNI se activará desde la tercera semana de diciembre &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVl9TTTJVTTNkUllUSm0wTlR0WGZob01RRlR6Z2lYQzRYUE5OU1ZyRGxLRHRqOTVaZUhRVW0yeHNMaHVKekpkMmxjeUtQQXdtUnNIb1VRZzN1d3VRMTFGa3dwUWlGMFN0VEs1clFHOXlLeTVUaHNCS0ZzVUR0cUpmZmpXTkx4YUV3X0hRZG5CSzlsVEJRS1NzUEEzcGVWM2N4cGFrRGUzb1RUYzVkWG54WHEwZnd2M05aUXYyMjBSZmxER285WlNTeXpva9IB5gFBVV95cUxQY014QnphN0dCSmM1akM2cTFfTm5ZcjU3MXJKNUxINWVvWC1VanJaeWpnZW5MM0NhTFpKTmNlTjZqZmRqMGV2TVpZNzJZaDdnLUR1a2xFLUZzdm9jNk1uTUxvZmVMV2lyLVB5UjdCSGN3YTVIVzQ0ckhoak45OEwxZTY3QTM2d3NEMjQ1eUJSS1hSNFRyZzN5QktpblRJc092ZmhpdVEtdGQ0SE1LbGw1bC00VWpMbGpfNXJ4MnlEbTBtN1lrVzRhQ29aZXRTOWpFdmR6ZktRT3lKS2NNbklFYVNUazFuZw?oc=5",
-        "publishedAt": "2026-12-05T13:20:00.000Z"
-      },
-      {
-        "title": "Bono Preventivo FEN 2026: Los distritos que serían tomados en cuenta para el pago de S/200 - Infobae",
-        "summary": "Bono Preventivo FEN 2026: Los distritos que serían tomados en cuenta para el pago de S/200 &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdXdPMlE4ckx5V3ZkdV9pWU81Z2VhaTBpblBYelQzY1pRZnlEMDJoMWFSbExmb2hlcGhjS0piS01BVGpoXzN3dEl3WnNDRlZKa2EzTUZhSElaWmFjOW10MF94NGtaVUlLYm53akRjdEJ6YXhfU3JoWVNqMUphSkJfNXo0UUNMcUJEZ0RlVDNWcjgyOGZRYWN1YjVjOFJCUm9OTDhHemN6X1F1MUc2a2ktMVBzNmhaS2dKcE5SbEZ6SjlHaTZRLXZPcmd30gHkAUFVX3lxTFBxbXI0VkZ2a2JuS0tOVDRZeFIxMmltR1BvNHNiQWJ2ckZrZGMxYnB3UUVqdlVkNkVnVUhXNnNCWnZEbndCZVM3TktScDRMYkVmTURSamNickYwT1FwS3M2YTd2N1o5SE02aGpUaHBUOHZCQ0VjWDVydjl5dEZRODBRLVV0WVB1X294eGNGSmx4TUlIa3dBOVVMWkxOMlpNOVpMUlQzdkN1RXNGS251VkxYbzRsbHNUMGphUURVYklSQWhpMzlJV2c1VVlTUVp6MzZYVEN4dGIzZ1dsX0R6SzNFVk5wcA?oc=5",
-        "publishedAt": "2026-12-05T13:15:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTlhsTExGc1N5Vi1ma0ZZdUh3NkROcmV0UktFLWswNGliWUJuUGZTOGY4TnhYdzljY0ZWQlZlVnN6MER3Y2o3RmpnSGtmTEdzZEFYMDNWd25OOTZHb1l2dmt0VEdPaG5uYmQyU3VhUGN2T1ZJLV93WHoyendDSWtPSkJ5MFpnZ2dBVjVuUXpUY3YyTFZuM1ZYY2NRamRURzBLdU8tUnBNRldTZnRBNEJJcDRrT19YNkczUHZORHlMdVVuXzhlYm9sYUY1Z2dfM0RFc1pWLWpfNUVUU0h0bzBLZXlHRHV0Z9IBgAJBVV95cUxOX3FsemdYTHBIblRUZTVNM0pURVR2V1JPSUFrVkFPMWh0NUNrUzVXMjUzRUVjTXJHZ2JvWWtLRnFzeHU4WDRZNVhGU25yVlpvcDFmVTRfcU0xcENpWXVwMUhoalpNN21QVWc1d3ctRDJzTEVzVFpmaThWRE5ZRU9uXzhUYUQ5Nm9iRTJVR0NxTXlUSW83TElpZkVDYV82N3Myd0QwVUNtVV96ZmJ1RlY2SXp2eXQybkpEQjRJR203TWpndVhnVnZOLWJLYlI0U3pfT3NTZ20yc3AySzIwTVZmWHNMTnc5Q0hiTTZTWllFYnpmZk4ySHFwRnlWM0FvMlNa?oc=5",
+        "publishedAt": "2026-12-05T21:01:00.000Z"
       }
     ],
     "sociedad": [
@@ -143,13 +143,6 @@
         "publishedAt": "2026-11-21T08:00:00.000Z"
       },
       {
-        "title": "El Salvador y Perú acuerdan cooperar en seguridad, salud, educación y comercio - Visión 360",
-        "summary": "El Salvador y Perú acuerdan cooperar en seguridad, salud, educación y comercio &nbsp;&nbsp; Visión 360",
-        "source": "Visión 360",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLTdmV3hkRFd5T3JGajFZZXpraGVwWmN6R3RDRnJfb2dkVWUxRlBvN0Vnb284NTVHT3g5MWJTN2tPVDM1VGRtM2xUanp3c0o5VmI1a1Z3VHhNb0dua0lqWG9qQTk2WTNmZk1WTU1UNG94TlR0THdieEFtYXdaT2ZMbGl4NHZzWUZMUTE4S19ScTBwdUlha3R1aWU4TmUxUVpJYlpONEtFMzNZaklzcFRCcHY4RkFMNi1feG8zSXNzMV8xRXZGekHSAcsBQVVfeXFMUGVKYVRDckVGQ3h5cXp6YnM4Q3NFalljWVVvQjBfR2tSNTB0N2piVHQ1eGo2SDktWFBFRy1uV2ZhVW5qU19LUUpIQWQ0VHpxQmJzWHR1Zm9mWmpGM3hwdjVkTmZpN3VfbjVjRm9XZ1pMQzd1a0UyWlZZdDVHRzhva2VKVHAzZS1GNjdBVS1pSUktRkxJZ3Y3U195YWFuZDdTNVBiNDZPck1BUFVmNEI1cGd5VGJSdV93QjZGb3duUFVMRUhpQ3FNR0RsUDg?oc=5",
-        "publishedAt": "2026-10-30T07:00:00.000Z"
-      },
-      {
         "title": "El Salvador y Perú acuerdan cooperar en seguridad, salud, educación y comercio - La Prensa Gráfica",
         "summary": "El Salvador y Perú acuerdan cooperar en seguridad, salud, educación y comercio &nbsp;&nbsp; La Prensa Gráfica",
         "source": "La Prensa Gráfica",
@@ -162,6 +155,13 @@
         "source": "EL PAÍS",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdjRKZUZhYVpVX21qdEMtMGVCNkYxVmUxcUphdGt2X1R0czFlckZfYkc2TEdXRnAyVkh2YWYzYThoZnZzN2tZOTZpN01ua29IbWdKU1I0VVNEZlNCVVpaQVN3S21NVXVEUWozZU9xUDdEUUdHNThoa09UVGpZOHhVZ3ptVHo4cnJHRm1sRW5rTWltMGRvd1ZfSHRCRnFueGNiREx4OXRpbGdyamI2TXh0U1ByX182b2MxT19ETFR6U1JSN1NIN2ViZEx3N09FcmJlS01TZUVTN0x2eGtwT09XRjNmY9IB9wFBVV95cUxQQkoyZ1Y0LWFwcGVqR0dXZDk1V2MxU0NCSDBBMEhOcGZLeW9UM21ITXpCTGlNTVpGTzhFSmk4MzFXcWNnUjRHUElLWTc3TkxtaUQ5QTJPMFRObEprWWxrZHYyRVZoMHN2elo0Qk14THJPRTZWdEZUM1BUZlFPMDU5RU1VYUd4bzNHREdMdUx2anp3VndWX2FxSHVuMFUyVnczbDNNc3lHNzF6cVZIQnQwNGpiN0RvRzR2SWxIMjBENERjTzhMMFVBQWdRM0sxZXNxQjNnbGYwT3ptdjlXclhzLU1vdEo0ZDNTTjNLSDB2S0ozcDNXd2xz?oc=5",
         "publishedAt": "2026-10-29T07:00:00.000Z"
+      },
+      {
+        "title": "El cobre salva el plan del MEF ante el Fenómeno El Niño y Elmer Cuba pide más de S/8.000 millones al Congreso: ¿a dónde irán? - Infobae",
+        "summary": "El cobre salva el plan del MEF ante el Fenómeno El Niño y Elmer Cuba pide más de S/8.000 millones al Congreso: ¿a dónde irán? &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNS2psWVhSVElwdnJxREF4UUh5a1ZJVHZ6NlV0MktoS1ZlaDQ4REU4WTg0Qk04NUpGRUx5QmdQWFVoc2RrQVNpQ24zR1hLd0NNU2c5Y0U0TlhqTmtzVHY3SGowMnpHdm1DbEtjYjRsMjdZYzhZck5vRVJ4SVJ1S3NXMV9jRlI5UXE0OVpjeTlWZWN1WE01R3dpWUltS01WRE5jcjAwU3VqUWpYZHlwNVl4U0hIWG9xS0xRYWkxX19nVEpPb3ROZDEySFNBeHpzQTg3RGh5ZllNZm5jOFBsTTh0VEdLYzNsejB0c1EtbnhWT09yQ0HSAY4CQVVfeXFMTlY3LXZpUkVma2NSM2J4Z0MxVHZ5ZF9jdURxT1hNSW05STkwWXo5NVMzLVZzS3VQRkNwZzRWSERRaGtUTW9BMWZDLVdZZWE4VE44d1AwTkU4elBGZi0zMjFmQjZ5NVNQb0pXSUxaMWl0YjQ3cVJ4REpmdU1RdnRPeEVwY2dzRFJUSWFUdE5WQ180S1F5VjJBbW8wVVVQMDRlX2NlODc4ckNhRUxKc3MyNUFoNW5PcnhEX3VNNmZyWmM3WkdjZlA1UEpCNHpuMVc3SHdlSmloYldGWDBhSzVlSW1NcnFmVERqUWZHSDg3M0RHaEZDNUJzLVFZZFBWNHpZb1FucVJTbkRieWJrckNn?oc=5",
+        "publishedAt": "2026-10-06T07:00:00.000Z"
       },
       {
         "title": "El Minsa aprueba lineamientos para el uso seguro y ético de inteligencia artificial en sus sistemas - Infobae",
@@ -324,13 +324,6 @@
         "publishedAt": "2026-11-28T08:00:00.000Z"
       },
       {
-        "title": "IA es el nuevo estándar en tecnología - El Peruano",
-        "summary": "IA es el nuevo estándar en tecnología &nbsp;&nbsp; El Peruano",
-        "source": "El Peruano",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4U2Y4T2JyZXowTE1VYXJ4amRDbXJlaS1tOFNqdFFLdEYxbEhGMFpxRF91dGtFb2VlX1dBdW5LN1lldmFBTjdZcmd5T3VJal9lbWQ0SFM1WFg1VUJvOWpFZHB1RXNQNFRmQU9lR0IzeDkzRzNiQzNfY2R4OXpkdw?oc=5",
-        "publishedAt": "2026-11-25T12:58:00.000Z"
-      },
-      {
         "title": "La IA ya puede hacer tareas sin intervención humana: así funciona - La República",
         "summary": "La IA ya puede hacer tareas sin intervención humana: así funciona &nbsp;&nbsp; La República",
         "source": "La República",
@@ -349,7 +342,14 @@
         "summary": "Pronunciamiento sobre la Inteligencia Artificial (IA) en el Perú del G12, GEPS y CP de noviembre 2026 &nbsp;&nbsp; Gestión",
         "source": "Gestión",
         "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVklnVXdsSFVNVXBQZUo2bGg0RzNRWmpuQVRvanBFMDgyS1ZSMU9IOFVnY0VYNUkzM00wS1BDS2RZeU9ueHFTaDZfNjlvYUItUkc1dDlBZzFfQjVfbmJCeUgtU1l5QVFydzNiTGZ4ay1sQXpuNEhjdkRRZFc2MG1Ed0lfOXdkNnJnTWprWFRVRURWZWc2OTFwa2RYWXV1VzF1c0ZwM2NCMnBSZXRSSDVrMjF0NFRDbFduaWs5OUNjR2hPVlRoM21vX3ZtYmdNOEstcUxMNXppSVo3MEk4WDRuVm1vd2I1SjhhWnFPRg?oc=5",
-        "publishedAt": "2026-11-20T20:32:06.000Z"
+        "publishedAt": "2026-11-20T08:00:00.000Z"
+      },
+      {
+        "title": "Ciberseguridad empresarial en la era de la IA: cuáles son y cómo prevenirlos - La República",
+        "summary": "Ciberseguridad empresarial en la era de la IA: cuáles son y cómo prevenirlos &nbsp;&nbsp; La República",
+        "source": "La República",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNi1xeWpqekZwYThTS0VOcUVBc0RsdHJiazU5aXVVTnFGTjNRYzhpR1ZOZjRXeDAxNzJtcl81TEI0U3I0RFZ3cUQ4NTVJTDlBYkJVX09sV3pBNFp3QTI0RDZiVWlWNjlJYjNnUTE1VjR0MmNMUEFucnZ6QlZjNHlGQVFvMjA1c29SQWZpWTdGbGsxUFh6RFV5ai1wUTduQ2lsU2Y1RGtfYkE0a1o4LVZGTjRLdnlITzB3TmI2dXJ2aWotaVhXNTlWQVVZMlBfckJLRW4zSFhJREV0RGNiX0RSejF4czlaOWhnX00tQ0lfTQ?oc=5",
+        "publishedAt": "2026-11-20T08:00:00.000Z"
       }
     ],
     "tendencias": [
@@ -382,13 +382,6 @@
         "publishedAt": "2026-09-24T07:00:00.000Z"
       },
       {
-        "title": "Cómo replicar el trend viral que convierte una foto actual en un retrato de los años 80 |Paso a paso - El Comercio Perú",
-        "summary": "Cómo replicar el trend viral que convierte una foto actual en un retrato de los años 80 |Paso a paso &nbsp;&nbsp; El Comercio Perú",
-        "source": "El Comercio Perú",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZTlFMnQ1b1pJM1dEbTJaWnpNVGZ0T1g4SWpXZ25rWHBsN1hTdmRVTUVfdG9mQXhQOFZZU3F6X3BkQzRXMnFaejgzcmgzdDZZOFk1VEhBZzJsTmQxS3k3aDRBeHRLRnZBTzR0WFU0cjhNal9QUHVoNHY3czFrNGlxN1NpckM1bGVpSFJfVVdNTlp6YnJsRUxURVh2UXZValZzcEJqSkxxSGI4MjdUN3lFNFg0QzlFUmVWc0lCN3A2VzgyN0d6UXZwSG5Bc0xPejhQYkgycDZlblczUlhzekRGTmVEVDFxU2fSAfsBQVVfeXFMT1BhMjJ1RDBTRjF4WnRMdGxmYm90ZUVBWlVLMVRtVDFvc2tkOTdrbUM0UG54OWNMbHJJTmZ2ZHBHZmVmek1EMkVNeFhaZnJtOEZQdlNVME16WW5KbnJvOFBoUzhOU0tzX0Z3WFN1UG5POEFzZ1ppdGEwcE9ZQ21mYWk5RjA5anNPR0RuSk5sZzFHdmNUdlV1V2VGS2Z3UHpSb21TTDZNRU9KRy03cDd1bGFfbWxQWmRsZTQxX2d5LXJVTzAzRmt2N0xQME9sdkdKNVBhbXVMdGRwMUpTZlZfZXVSdEpvVG1LQ1BtMExkdGtLOHZQeWhGV2dVU0E?oc=5",
-        "publishedAt": "2026-09-12T07:00:00.000Z"
-      },
-      {
         "title": "El trend viral de los años 80 que arrasa en TikTok e Instagram: cómo transformar tu foto con ChatGPT y qué prompt usar - La República",
         "summary": "El trend viral de los años 80 que arrasa en TikTok e Instagram: cómo transformar tu foto con ChatGPT y qué prompt usar &nbsp;&nbsp; La República",
         "source": "La República",
@@ -401,6 +394,13 @@
         "source": "RPP Noticias",
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRDZKcmlKWnk0QXptU0N5bFJnaWNZWGpEMlhYUnhyYVp6RXpGOUJhOThlZ2dqMzVBMkZKSUhQYkwwNThPRkt0RG1YbXlyNFozaXlYYWQyb0tpU3dlRUpnSXdnUk5JVGVvVGgwLUV4MXFSUGhEbzdTZTd1emlvUmxQSklsS1dUUWp6bTU1bzdiT2ZUZzYyZmt1RzNKSVRWR0NDemVzODN6RjZjaHJKcDhLd1BJUE9VbW0tUHFmZ1RqeDd0dDZiSWVDZTgwcUFZNElpbi1TVQ?oc=5",
         "publishedAt": "2026-09-09T07:00:00.000Z"
+      },
+      {
+        "title": "Cómo replicar el trend viral que convierte una foto actual en un retrato de los años 80 |Paso a paso - El Comercio Perú",
+        "summary": "Cómo replicar el trend viral que convierte una foto actual en un retrato de los años 80 |Paso a paso &nbsp;&nbsp; El Comercio Perú",
+        "source": "El Comercio Perú",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZTlFMnQ1b1pJM1dEbTJaWnpNVGZ0T1g4SWpXZ25rWHBsN1hTdmRVTUVfdG9mQXhQOFZZU3F6X3BkQzRXMnFaejgzcmgzdDZZOFk1VEhBZzJsTmQxS3k3aDRBeHRLRnZBTzR0WFU0cjhNal9QUHVoNHY3czFrNGlxN1NpckM1bGVpSFJfVVdNTlp6YnJsRUxURVh2UXZValZzcEJqSkxxSGI4MjdUN3lFNFg0QzlFUmVWc0lCN3A2VzgyN0d6UXZwSG5Bc0xPejhQYkgycDZlblczUlhzekRGTmVEVDFxU2fSAfsBQVVfeXFMT1BhMjJ1RDBTRjF4WnRMdGxmYm90ZUVBWlVLMVRtVDFvc2tkOTdrbUM0UG54OWNMbHJJTmZ2ZHBHZmVmek1EMkVNeFhaZnJtOEZQdlNVME16WW5KbnJvOFBoUzhOU0tzX0Z3WFN1UG5POEFzZ1ppdGEwcE9ZQ21mYWk5RjA5anNPR0RuSk5sZzFHdmNUdlV1V2VGS2Z3UHpSb21TTDZNRU9KRy03cDd1bGFfbWxQWmRsZTQxX2d5LXJVTzAzRmt2N0xQME9sdkdKNVBhbXVMdGRwMUpTZlZfZXVSdEpvVG1LQ1BtMExkdGtLOHZQeWhGV2dVU0E?oc=5",
+        "publishedAt": "2026-09-07T17:38:41.000Z"
       },
       {
         "title": "🔴🔵 Una heladera y una emolientera se unieron al viral dle momento en las redes sociales y protagonizaron una batalla de 'farmear aura' causando furor con comentarios y reacciones",
@@ -474,7 +474,7 @@
         "summary": "Candelaria en Lima: pese a cancelación de evento, titular de la Federación Regional de Folklore y Cultura de Puno fue ratificado &nbsp;&nbsp; RPP Noticias",
         "source": "RPP Noticias",
         "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPbjUwbmgyanpGWHE4ZVBwdFN5bG96Rzh4dzlNb3dOclNZWlBOTlFtTTBKNUNzNDBYZk44Rk1mWFJqTUdmT01ZdWRmTUdiank5U29ReFBoMGt3bnBZZGtKYUc2QmFGNkVQR1dkdTlUN2dRRlp4YjhRQjZZUzdPTVh1V2w0aVhDUmFJUUk3U3lPNHg0N21ocXZ1a2F1aHZGbm1JNXhuTll4WFk2STI2amsyZTdQZGpxQlJoNktIOVo1MUFPRHZRUzEycWpaekdUZjl6X3pvUVlMMmRzRS1GckRkMmdDYnJhem96dkh3blZqTTVVV21Yd082VFB4MF9uMGx6bnI2SnpKOXg?oc=5",
-        "publishedAt": "2026-11-28T18:30:54.000Z"
+        "publishedAt": "2026-11-28T08:00:00.000Z"
       },
       {
         "title": "Lima recibe por undécima vez a la Expo Argentina con rock, cumbia, parrillas y mascotas bienvenidas - Infobae",
