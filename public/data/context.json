@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T19:33:23.681Z",
+  "generatedAt": "2026-12-17T23:23:38.661Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "topics": {
@@ -25,6 +25,13 @@
         "source": "La República",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1pKcWtNZVc4blg0N0lPdkk3bjQ5V3VXZkRfV2RRNm91T3V6bkZGNnc4d2N6ZmZtLVMyM2VsMi1Tb2paM0pTLU1NUUdFc0tXNTVKdjA1b3ZpYV9aUFduUENwQWl2VFZ4c1dzV29ySU9vOXVPOV8xM3cxNVJaMHhsQlhNU29xcWFIcE1rYzdxY0pDdmdfNWZOX3hGMkkySnBBSE5nMEpUcTNUUdIBrwFBVV95cUxPVXpjZnJFMFNJMjlOVE5WeVpYbTVKQnFLVncza3VCdmxsVXY3elVnbDRTTXJTMEN4T0hXdkd4ZExUVmJtclEzaVhIVGpnQjhBN1JseGptVmxSZ2p0X3ZfQlFodkhZLW91WHJwWExuNF9HQ3JTVm9FMUIzVDlTb0V3Sm5leUwwdS1vRDBRQV9SU1JxaVNaWjNULUNzX2NkRThKX1RCLVh4SUt4cHZTdzJr?oc=5",
         "publishedAt": "2026-10-27T07:00:00.000Z"
+      },
+      {
+        "title": "Keiko Fujimori, rodeada de militares, dice que agredieron a su ministro en el Senado: \"Le expreso mi total respaldo\" - La República",
+        "summary": "Keiko Fujimori, rodeada de militares, dice que agredieron a su ministro en el Senado: \"Le expreso mi total respaldo\" &nbsp;&nbsp; La República",
+        "source": "La República",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNX3d3QzhUczR0WkJKaTJwNGxaYUtxSFY3VjFjQnFJZUZ0S1VYMWYwTndDZk1NZ25jQjV0TllIX1dlTk5TWGQzcE9tU3RrNWFrQ3pzTTctOVZzOUlPRHh3MWVxNkFlcFVaeTEwaDdkUE9QNnVPUnhnWEdpeWt6cDRYOUVWRUhKTGFTRXNPWC01eThncktmYVFKTHdDMnlEOFpFM1RXbG5fWGRJbUhPQS1FZ1FfMmZUb21ZMEloV1otT1FMUm5TNHEzOU1jekRid0c5Y21TRFJjOWRZb2t5Yl8xb2JrdURQckM1ZmVDVlcyZEpUQnA3VXQ1WUVMONIBgAJBVV95cUxQd0RFZElzWjlhSjlHR0lYMjNjZTBzTXF4aWdJZmhVV2NpN3NqandJbDctOUViajVPcG1KdUxtYXpzOUdDcnJoX0JJWFRnWl9SamhyYTdqYWVVbWMxTHlrTGdOVnl2R1JxWmljZnQ2U1pPbjh2T2xqQlBmTWpIQ0VDbE1PdFZSWklWZTRDN0xnU0RRbWI0aXVwVklhbkxpWG9xTEc2dmd6aGg5Zk5aZ3VsNGdJdk9qanRuTkZtdVBPbjBaVFBBUElUU2hPd252a1M2R3FSZ1VpNDNUY3phOVZuUENtSFlScTNZbGUwYkJmODRJYjlCZlhPdFhjVjIyUlpH?oc=5",
+        "publishedAt": "2026-10-11T07:00:00.000Z"
       },
       {
         "title": "Sheput pide no “arañarse” por dichos de Keiko Fujimori y niega cierre del Congreso: “Es teoría conspiracionista” - Infobae",
@@ -53,22 +60,50 @@
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPX0hKaW5YdzRsejZCbkU2cENkajZQRGQxZ0x2cjF3ZFc2Y3dqbkhkMjU3TjBFSHFLZG5Fc1E2ZjJNd0pfSjRKT2s4UFY1cGdrRWx5ZExCOUZuYjZjYzRIZl9LbHM1Z19ldU1jNHJSZXc0bU94MHdOYzVsclY3QmtMYk84bF9tZm41eG1PYVhwY3B0ZFhqQ1QtNlRMSW9RLUEyc0E0N1hUWUtBZ1dWUFhHVmJYX3FEUlVpdUNvZlpZZF81MlhKYzA4RnZLYXV0SUpJWFpVQVk0aWlEdVNlRkxrZVFQWUMtNzTSAYICQVVfeXFMUDBVeV9hSzg0Mm1sS2JZQzcwdW5OelJaMmtEY2tDNDRvajdSbDRvS2NRSTI1X3k3am8xTzlSMEp4Ui14RHhFa2JqZF9DVnFsSzhrWkFPM050Tm9qa2RHY2VrM0Y5ZGpVeUtOaHJLMXFLNjNMVklkMThkZ05iaHRhUGFzTU1GUWFyTDRWbHQ4Y0xxdmtuQjd0anhPMGhLQ3pQdHl2ODBJVjNkY05PRHZPLW1veEdGTFFMX2dXT29faURHT0hYRnp2bExMRXZmVGQxQnJ2Z3VUZUFjUTZRSnNVM3BmOC03X0hnOTlHQ2ppR3VQSEJrQUY4Q2ltU2JXcF91b1FB?oc=5",
         "publishedAt": "2026-09-29T07:00:00.000Z"
-      },
-      {
-        "title": "Keiko Fujimori al Congreso por negativa a facultades legislativas: “Están poniendo a prueba nuestra paciencia” - Infobae",
-        "summary": "Keiko Fujimori al Congreso por negativa a facultades legislativas: “Están poniendo a prueba nuestra paciencia” &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWkJhMnpncnhfNy1Mell5SExfNTZVV1ZZSUVzM0d5MnYtTlZrblJxR3hhY08zckZzbHp0SDgtanR6UUNybmR4N1U0b3RtNzc0VXJQdXYyT3Z4dU9uMUl6SC1sQWVXMzlLbUg2TjNneHRNdmMxRThEcmMyMjFiZnFwa2RtREQyd0F4Wk9xRlBxY2FVTEZIeGRMWFp5QUI4eDN2clZrNER0S25BTW45Q0k5bVV4cDlBalNKZ3luY3haSXpUOXBYVFFHakQ5NmVVX3RDc3VxUmtTYzhWMlBZcHdHb1Jn0gH8AUFVX3lxTE1fU1VqVzlQeU1VWnhDX2puMmxqVkNOU0U3QzRVSm16a2JPREFxUEEzVHB1RzZSLV9VWjR6SFJFdW53cDhzeFo1VXphc3U1OE1rNUpyZnZmUzlnd2c5SHZKTW1lUG5EVUtlU1czeWM1akpLWFF2MURtTm5VeUNNUUlZbUJXX2dIY3EzdkRqMTZDVk9mNlpfM01RQlBEZHNCaHNXUkFId29xdGI1V0NVNFE5d0hBbDEzaEFNdGsyRS1lSzVFb2pNaFJza3JBbWVidE01M3ZhMllRQ1hUaXpFdWc3dV9FWjFyS0o1el9FVHhDUmlMTnloeE93Sm1JSw?oc=5",
-        "publishedAt": "2026-09-29T07:00:00.000Z"
       }
     ],
     "economia": [
+      {
+        "title": "Perú y Corea del Sur refuerzan sus relaciones en defensa, economía, minerales y tecnología - ABC",
+        "summary": "Perú y Corea del Sur refuerzan sus relaciones en defensa, economía, minerales y tecnología &nbsp;&nbsp; ABC",
+        "source": "ABC",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdFNXZlBhLVZRWUlfQmx5cGVuSTVsQ0dJR0tza3huRm5sVWt3aTZpM3VkY2w2NVI4VkVTbWcyemlNMVFvajBhLWFpSm16SGI4ckRMUG9HNm5MX0ZaNnZMLU1uU0NpOVJsRjlfQnZ2SHA3ODByV0NYbFY1VTFDdDMtQ05WYlBsZS1TSUlPcEJ2WXNNYkZRVlZwdXRDNzMySE05bV9YNVFIT1NzdURu0gGyAUFVX3lxTE5wMnFDQkF4MGZ6U2hWcFNxb1htYTNXUk5hMkNDSE1xS0p1Q1k5OHJqa2s0bm50N2JLbHo4SkJERFJJNkZHa2dLM1otdDQ5Q0gzTDVsLU9oUmlzWVNlOFRmSUtIUnJXZUs1VVlhYTRXSmZNMEEtdlRlVEVDaEYta0VaaUduQlNjRnlxSTlDanRENXFwVmZqWFp6RTdNUmFCQTNzcWtuNUwybTFCVlBSNm9faFE?oc=5",
+        "publishedAt": "2026-12-17T20:42:37.000Z"
+      },
+      {
+        "title": "Perú y Corea del Sur fortalecen relaciones en defensa, economía, minerales y tecnología - Infobae",
+        "summary": "Perú y Corea del Sur fortalecen relaciones en defensa, economía, minerales y tecnología &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGdCWGpreEpENVFTZDNTVWR3M21SOG9JaFlINGFNblZOY21HSU5RUFJmUEhGZmxDRnB5alJnR3NSOWtOMUhLMm1PR0s3UzJWOVppQzM5UWo2YTFiejJOaFg4YVI1UTY3WXJMelJCM3pERjgydk84QTRiVnUzYUtZWmQwQjQyWERTbVJwWnBCUG5ILW5iWHR6dEVSRHFPM1plRTBPeTRPcmg3a0lONHh0QnZTcmczQkpwcUxua29fUjY1SjdiWUIxeFFVbHNrRzhOTkRNdNIB7wFBVV95cUxNQmc5d19GcTVUN241aWQ0LXFZNkoxMm1GM2EzTjBpWktsdzlITU9RNm1kUmFnT21CcjU1WmZobm96bjZrb20wQlVOU28yX3ZBMVFWN2gzZHhvY1dmSDRiVUpLVm5kdjZDcFF1RzV5cXl4eHVGaUM1VmRzLWExc0RvRmo2UXdXMEwzM2ZOZFFnSmZtWXJIeDlJWHhDY2V2MWMzQ1M2NmQ4b3lrejhsRjBIX25QRjdmSklDUWNYZ05ES0VPVFpVV3J2cHdfQzIzTTMtdGttUmdObXNRZlRIZVhWUjh4RHFfcEhSTlp4R2s2bw?oc=5",
+        "publishedAt": "2026-12-17T20:17:00.000Z"
+      },
       {
         "title": "Perú y Corea del Sur fortalecen cooperación para impulsar startups - Revista Economía",
         "summary": "Perú y Corea del Sur fortalecen cooperación para impulsar startups &nbsp;&nbsp; Revista Economía",
         "source": "Revista Economía",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUJqX3k4M01TWVFZX2lhYUp6QTUtdHQzaUdOaXVDRGY2eG13NXF1TjhhRHJLQmZiVnNYelJYN2hpRkVFTUQyRnpoYXhRUFV5UUdkcU9vbkU5NjRQRDUzdXZSelZ1ZmpfbGpVaGVBX2l1LXQ0MU9sY0pPWlcyRzdkWXljNkVEV1pfZTFRNlZBTXJzZEd3SERNNDBZWFJOdHVi?oc=5",
         "publishedAt": "2026-12-17T17:11:10.000Z"
+      },
+      {
+        "title": "Perú supera a Italia en consumo de panetón con 1,1 kilos por persona al año - Diario Altavoz",
+        "summary": "Perú supera a Italia en consumo de panetón con 1,1 kilos por persona al año &nbsp;&nbsp; Diario Altavoz",
+        "source": "Diario Altavoz",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcUxwWXk3ejdUanRoUk5nR1gzNEppc3RNa2dkQTVFVzVKdS04YXk3LV9zTjZycEZHcXN3dGd2elFMNjBnY21WcUxxMmFQckdObEE5QzJHUUJFWHl6MXdQX2V5SWVYYTRqNXNySlBrSGJnREpWZ1hfWW9zRGtxcEpXeUJmdDhwdlNKeUV0XzRzTHJ0R1pZTlE5WFFTWW1LNFZWUkJIRzd3?oc=5",
+        "publishedAt": "2026-12-17T16:51:43.000Z"
+      },
+      {
+        "title": "Día Internacional del Migrante: ONP registra más de 9 mil aportantes extranjeros de 97 nacionalidades en el Perú - Diario Altavoz",
+        "summary": "Día Internacional del Migrante: ONP registra más de 9 mil aportantes extranjeros de 97 nacionalidades en el Perú &nbsp;&nbsp; Diario Altavoz",
+        "source": "Diario Altavoz",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdVJSMjg3RGFNNDhYZ2Q0TzVwcWctYnJWQXU3NmRWc1pGbG45ak5fN2trZ29aN05kdk9ISGwwVFM0dUtlVlB6YXlZT2NLc2NIdmpQaDF2N3VvZDhPMi1VUVJpOVU3LVdfZFAwWVhKdnlSYjhUWXZZU0liZ05nRXotMU1HdDR6VGVsLXkxVFllNUU1VVZDMkdNUEdRYnVUYmxIbzllbFZuNzJqX1FzSUozQzhCTlg0T2RSdlJWQTItZWI3WW1NNll0SE9wVEtWNHR2bHVnbS03bw?oc=5",
+        "publishedAt": "2026-12-17T16:44:39.000Z"
+      },
+      {
+        "title": "Solo el 5.3% de las ofertas laborales en Perú admite a profesionales sin experiencia - Diario Altavoz",
+        "summary": "Solo el 5.3% de las ofertas laborales en Perú admite a profesionales sin experiencia &nbsp;&nbsp; Diario Altavoz",
+        "source": "Diario Altavoz",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNmVCZ1RYcW5rLTItcjRZVjRPUXBoY0Zrc2NJRThSTGpWNC1wejdYQXVUai1BNjZKZ05UQXJYc2MwdUUwRHU5VHVvTHVJRlFudVdGM09zZ0EwVFlsTWNzdXVoYjRDaWE4aDBFZWxhZGV2elJuV0pmWUhITVdxeXlzZXVNMFRmMHZ4QTVGc0VQc21IWkMwTnVDb19KRVdZTjVfZ1dMRDdPSzFDbFlPRDd3dTdR?oc=5",
+        "publishedAt": "2026-12-17T16:38:09.000Z"
       },
       {
         "title": "Cepal estima que Perú crecerá 3,3% en 2027: ¿qué lugar ocuparía en la región? - Perú Retail",
@@ -83,41 +118,6 @@
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYVBRTjNNak5pTHF5SkVNVTVSMlFnTm9oOHpFUUEtSnNPZUZSaXRDbzZrN0dWU0EtTUo2bm05azFxSW9UbmpKdmhKRXBhWEF4ZllKc0RHNlZQUDdCVHRRMTNDLWlVZ3NSRmNpcEtzcUlQaFZzME5tOF9vS09hWU9tbUs4TjlYOU1Tbnh5c0QtQk5oWDRYYmxyUE9Eci1Lb3ktV0ZfM1djMmJsRndVOVFSVFR30gHMAUFVX3lxTE5IYXhaWXZVdVFZekJoRktVSzRkTWhrTVZrTmdtSEtJYkZCSE96TGZFdDFCbTM3SUZhalM4cVJGLXBIcG1vLV9KZHNId2ZWakR1ZE5HN0FId2FpTUlsemR1SWVNZXlrYWhhdTZ6aVlYUHZKNVlyRkNMTlhSYjduNXo0MUdfV0tDb3F0OVRPOTlGbkRwczdJMENyTnlRYVhoZE9wcXlEWFh3ei1YdG1BODg2aFVWWjQwam9MT21WakRPZXVxOTNIODhkUFlONw?oc=5",
         "publishedAt": "2026-12-17T14:45:00.000Z"
-      },
-      {
-        "title": "Bono FEN de S/200: La consulta con DNI para beneficiarios se activaría esta semana - Infobae",
-        "summary": "Bono FEN de S/200: La consulta con DNI para beneficiarios se activaría esta semana &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLWVFWFVheW9yTzA4bWhKMi1XUGNZejY3SXlRajVxaXlwTHZ2TnpTeWlzM2pHZExDZ1NlR0NyTUQzNzBWa0FRV1lQWkktbHFUUThDTm0wRWx3b216ODFSaU5jcEhsN3BGMWV5STRIaDByZFJpV1dJWHFKcEJnamJRS2RBSEhEME84bWVBMnN4S2gxWHk1QWhCdDlVS1dqNy1tR1FkS211YjRjWFhjdUtvWGpid192a3dZLXlNYTFfWXlBUEZBV2tV0gHiAUFVX3lxTE1SaUVCOUgxQTRjVm9FVXZoOTRIYUp4blJha3lPb1JyQmRiM0pIMXF4S0F5cXM1aTNadHV6TFlwZFNxQlgyeGxpSU1xRUpqYkl1NklQVHVubnhudUJfQVg1X1VWWTdHSWNNS1JWZE14SmZwTXhxLTYyRVQ4NFZKOG40bDFoc3A4Tk1lbk1vcjB1aUtGbWpKZU80b2FVODEtYl9DenZGc1U4NkJwdkZzWWVtMWJhQS1fT1FfbWpacno3ZnQxTUJhS2hneUdteHZzeHEwX0dSY2NocklxTXlPUUNnLUE?oc=5",
-        "publishedAt": "2026-12-17T14:19:00.000Z"
-      },
-      {
-        "title": "Exitosa Noticias. . 🔴🔵 #ExitosaPerú🇵🇪🇵🇪 | Guido Pennano, economista y columnista de Exitosa, analizó el crecimiento de la economía peruana, que alcanzó apenas el 1,58 % en oc",
-        "summary": "Exitosa Noticias. . 🔴🔵 #ExitosaPerú🇵🇪🇵🇪 | Guido Pennano, economista y columnista de Exitosa, analizó el crecimiento de la economía peruana, que alcanzó apenas el 1,58 % en octubre, su menor resultado en un año y medio. El especialista advirtió que sectores como la pesca, la agricultura y la minería metálica regis",
-        "source": "Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVy1vWWUwUmVMdXJXeTMwWVg3NXJ0ZVZGWjNzYTMtQUtTOHp5d2dWQTFBc0tIUzR2ZU0wOWYzbDVIUU5wX3Y0d3F0dzJSSjBGNkIwb3licWlYMmg4RjFRNG5CckNXNHM5NnFvNTJBUUJvaEl3MGhLalEwM2hPYkkwWXk3dWZnWU9kTGtETXFyZEpfWTZTcmM5SmRUa04tSEdobTg2SG9CZWtINUp0SUtLY0YxdFRCS29hbmhGWVNTc213Vm4wbVUxWENWWkZyYWFrV2Q5S3ZFVzFyS2Q5eUFLcXFiaDdIYUM2SGNYLQ?oc=5",
-        "publishedAt": "2026-12-17T13:43:51.000Z"
-      },
-      {
-        "title": "Traslado de feriados irá a debate y MTPE podría aún “ajustar” dos fechas religiosas - Infobae",
-        "summary": "Traslado de feriados irá a debate y MTPE podría aún “ajustar” dos fechas religiosas &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb2MtdjQ1d3NJVDFRNF9xN1lEZm90ZFppODAxMTEzMk9wY3o4Tk1iaUhjUExXWUI5TnhiSWhhdEFfNm5DUkcwTzNSSDRmWEh3b2NrQnFJMFRxdVJlaWtYZk9fTEROTnZqWXpLcTZPeG1HelV3LVN6dDJYS0ZlYmFzTjdyTXBYSXptdlVmZngxcEsxWUduUlJxUTl1ZEt6YllkeEJnMFBwYXlIYTFNdWtZVVJQLWcyV3loTEpfWUdWd9IB2gFBVV95cUxPZFh0UzhyUWY0M0RIb29UWGVPU0ZSQmtWckdUbU54V2lzNy1NQnhOWTNLcllHbVVhNHdQbE9Na1BEN1g0U1FidGFqaFEwZjF0bkRvaV9lSHFDQ3U0ajViUVBCTmtYcHhLR1NzajRNR0pENUhaMllDeEdJTXlZVGxJNDNqeHNfRE9qZC10MXlOb21IVXVqSFFmTDAteGsyaHFXNEdnMmpsS1dNa0ljc0FuSGRDSjQyX3NBUVgyN2ZDZ0MwYUpkLXFabjM5TGtlajlFOGNrUGlDUmVTZw?oc=5",
-        "publishedAt": "2026-12-17T12:33:00.000Z"
-      },
-      {
-        "title": "Perú y Panamá se reúnen para fortalecer relación económica - Agencia Andina",
-        "summary": "Perú y Panamá se reúnen para fortalecer relación económica &nbsp;&nbsp; Agencia Andina",
-        "source": "Agencia Andina",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWnNoak1tZkZOUEctMXJtOURUZEFSdFZRUTV6cWhIVmxHOUdZVTdna3dxelhOc1hMOGI2WE5pblRPdi1GYTZIQzV1OU03aThzcF9zNUZOU1FfYVpPYU9yMHZXeXoyUDJMZWgyMmdxdHJnWFo1dTQ1aXlKR01IUkFKSjZlU1NSX3VQQkx1SXpERmVhTGZPWnBEc2lkTV83YXBwamRJQkVpVHk?oc=5",
-        "publishedAt": "2026-12-17T01:00:00.000Z"
-      },
-      {
-        "title": "Inversión minera en Perú crece 39,4% y en solo diez meses supera todo lo invertido en 2025 - Diario Altavoz",
-        "summary": "Inversión minera en Perú crece 39,4% y en solo diez meses supera todo lo invertido en 2025 &nbsp;&nbsp; Diario Altavoz",
-        "source": "Diario Altavoz",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMEFhR2hVVWVRRGc5YlB3LUJsUldraDFjNTkxQk02YXBvaVdHWUdlbXo2dUZNcXFYbVNNOWZaWWNnOUdCVVVVeWlZeGRzVUFXaG5LSFlzbTBvRDhWT0RST05ZamJaUkdudDVfM2dwWDlSZXlpcjE3ekNYbjBnc1k2ajhiRUc3M2hzeVlQN2l2aWZkTExQcGo5UUlkSkpWUlYxMGNqNThJY1loWE1zVmFXci1RNThWdzJp?oc=5",
-        "publishedAt": "2026-12-17T00:20:17.000Z"
       }
     ],
     "sociedad": [
@@ -194,6 +194,13 @@
         "publishedAt": "2026-10-30T07:00:00.000Z"
       },
       {
+        "title": "EE.UU. ofrece becas con todos los gastos pagados a emprendedores peruanos: postula hasta el 8 de noviembre - Infobae",
+        "summary": "EE.UU. ofrece becas con todos los gastos pagados a emprendedores peruanos: postula hasta el 8 de noviembre &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZzA2b01wR1BJaTJsN08xN2hEa3JtczFNOUlkQlZPNGZMNW41M3Q3THFJWjlyRlBwMWNna1NHZTg3UnZQTkJnMENlbEpsZkh2Z2VPR0JyWEZfN0JIYnVqLXlSR1BlX1VfeHZsVmc3NU9KN19UT3FERklkelhiOXFYaTBxZ1NTYjB5VmhIc0pmdTZXRnRuTjhfelZ3c1hKX1BqRG9zTTh2WHFBNVppSTEyWGRpZnlqY2I3VUhHR3cxa3o1a1dtMHJFeXVoRC1KaS1vSEMxdGxWQTBPTHY00gH3AUFVX3lxTE51TEhLQzhPbkVxUl9wVldwZXBISkx2aUdac2ZXbUlUUXZ0T2ZOek0tZ0l5WVdlMHgyQjZhTTZOdVFOTW1qLWpmVFVqdmplNUY1NzI4ZktTbDVmNXhzSGNqR0FaZXJOSEg1b211VlNkeThQR2Z6Uk1wcTJZaDRhZTZJckZRdUZhRWdKRjJJeHlmT2E4dUVsRTBWeGI5ajVyVzJDSzB4Ri1oWTBYQ0RGaTB6ZUdHeHJYWFRyNkdMMTdMY3hKa0xwbWFNaUxTdktGbjB4MmpzdnphaHpzelJHc2lPOFd5NXhKdjRla2pfbDh5YnpSMmlNcGM?oc=5",
+        "publishedAt": "2026-10-28T07:00:00.000Z"
+      },
+      {
         "title": "Egresados de Administración de Empresas ganan en el Perú Business Fest - Universidad de Piura - UDEP",
         "summary": "Egresados de Administración de Empresas ganan en el Perú Business Fest &nbsp;&nbsp; Universidad de Piura - UDEP",
         "source": "Universidad de Piura - UDEP",
@@ -227,13 +234,6 @@
         "source": "Radio Oxigeno",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM2QxaWkwV1dtOGpYZzJpNVF2UWNRZVRCeGpRSFZaQ1FuUVFsUmQ0N1MxTjlDclluNUJDc1hTODhKMTZURjd5STZTemFxRXhMSDNoUEd2U0x5VEFqNlFFQ2s4QkJfeVVzcjAtZWNLTWNPQmpsd2VyeDRlSkpCT3doQVlnc0ViYzVRUHJCUjZ3XzFMUEJSSVZYVmw5ZldhVGdaV2xTUEdZdzJUMFVnR21MaHVRQ2tSU1lCdnVVbm1Hc0x6U1U?oc=5",
         "publishedAt": "2026-09-30T07:00:00.000Z"
-      },
-      {
-        "title": "¿Qué necesita un emprendedor para hacer crecer su negocio en el Perú? - El Comercio Perú",
-        "summary": "¿Qué necesita un emprendedor para hacer crecer su negocio en el Perú? &nbsp;&nbsp; El Comercio Perú",
-        "source": "El Comercio Perú",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUzdvYWJIdWZBNDhlVFBoU3VJUy1OaVA1bWowMGVGUUdVUllmMWVEbF9TbkZ6bnRzaU13czN1ZnNuSzdXYU1zWElWbjVRRVlEVnBBQlhWT0R4YVRKYkJmU2Q5ZFk3V3ZOTGhESmhEU2tXbDNmZHVqeERTcnBreElnQVNTMGRpRDVqVzRfQ0FhSkVydVpXQVRMLWl2TTVrZEExbEo1aGxfX3NPNmo1aVhvb0ZvcTBfZ0E2RnEyR0RZQ3NkTExJR09iV0g2N0lHWmJ5UkNCOHhmNGlUWDNNVFl0a1pUMDNBMDdES2NNU0V6bGxyUGhnU2NVYWRCQdIBjwJBVV95cUxON3R1b0k3a2M2TE8yZXVKUTFVM2xLMTNGRzFrN25PNGR5cVRWNi1RY3dDc0hmZW5PcHUzVldjOVlaOXk5RlE2d0QyVlF3TTZ3UzVBdERTSzg4QVFkZWk0b3B3dU9ISjdId3QzX1FYNGFyT1FISUVILUhnREJFdkJYMWNJR3RDX1k1YXJxNllWMnFKQ3MxMGdjX0RjQUdmVFF5T0VBTnlEWG9GZC1kVXliSFlVVG5oSzAxbkNpUHVfN2hPaWZSTG9JZS1vSTljN2R4RlZocEEycmt4MzczdGNYSmFiWmJVSW5RNEliRi1vMDk2NXNDMERfQmJRcHpQTlVLQ3d2UWg3VTdUUG9TeENR?oc=5",
-        "publishedAt": "2026-09-29T07:00:00.000Z"
       }
     ],
     "ideas": [
@@ -273,6 +273,13 @@
         "publishedAt": "2026-11-17T08:00:00.000Z"
       },
       {
+        "title": "Perú Business Fest 2026: innovación, inteligencia artificial y oportunidades para emprender - Trome.com",
+        "summary": "Perú Business Fest 2026: innovación, inteligencia artificial y oportunidades para emprender &nbsp;&nbsp; Trome.com",
+        "source": "Trome.com",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZVJkekMyMWViTm5CMnJKVURrMElOTmxIVlFiYlMzZUUwMTNQdnRlSFpEdllGOXRTc2ZPNmtGcXN2RW12YVFVSkh5amNiTmxsMy04NDlBWGl0ZjQ5c284MmhmNFNta3NFZnowVUxZSU1GblFyMVpOQjA5ckU0clZkUzMwX2VNRVdNXzNDcVI1RW9DWV9MXzE2WmM2RGlEZmNuMXAxTWJGbW12OVE0M2ZQLV9JbDRHWllRVzJIT0QyOC1vRGV3UkHSAdoBQVVfeXFMTjRsemR4bV9tUEZJZWZmelRuUjdRdzRxVXozUmtpV3Y4N2I0ZnRlc2FHSVBQVkxTMXZrbHpwU3R0MW5wa1dfN29ZSXppUGhncExPUzJvc3h6TFV6YTJCNGpyUzVDSG5ZeEJ0MzdJNTZyU2p5eVluNVlPSnRIQkY3b3MxZ2pxYmpVN1d3aE9SVzNqQ2h4TEpldnZIZUt3VlhpSktzUDRGY3U5emJWWVNrT0Z1WTZOeEVWZHBHZkRRaU85bDVZQjBWY2RlYmlBcVV0UDZGeHhteVl4cWc?oc=5",
+        "publishedAt": "2026-10-16T07:00:00.000Z"
+      },
+      {
         "title": "Escolares crean prototipos con ABB y Junior Achievement Perú - Revista ProActivo",
         "summary": "Escolares crean prototipos con ABB y Junior Achievement Perú &nbsp;&nbsp; Revista ProActivo",
         "source": "Revista ProActivo",
@@ -285,43 +292,15 @@
         "source": "desdeadentro.pe",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQnNuSHpJYVRQODAwb1V3YnlZbXJjY1RuTkdxVXIwWWVZUHN6LXlRZUNIeTduSEZoZXBiNW16V2t3YkQyNmlmbjVLRWJTQk9tQzBGRzk0ZGRpT1QxZ2E5UC1FZi1KNjJhRHFsbmhua3pjY0R5VnpYUnVkbmJ3MlVsQWFxQWhFNUhUY3NFc2JZMml4SnZKNllqaFRwd2dBYjUyX2dNbEhMa19lYkU1X1hDRUNtMVR0bTNBT0pmeGsteHBCcU5rb3hwQWhvaDNjZw?oc=5",
         "publishedAt": "2026-10-15T07:00:00.000Z"
-      },
-      {
-        "title": "Competencias para liderar la innovación: 9 aprendizajes clave - Gestión",
-        "summary": "Competencias para liderar la innovación: 9 aprendizajes clave &nbsp;&nbsp; Gestión",
-        "source": "Gestión",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVElickVobE9LM1B4N242VXhZb3JYX01XVXJFMklfQmNhWFhpdTA2cHZLenJ5SEZiR2hKcVVkWGdZQUIyV3U3MjNCX3pkN0JoX21UUW5Nc0JWSVFkeGZ5Um53bUxlblJLSWRkOXdFYTNFZWQzcVVodno0UUd1X1ljM0ZDck96X0hIeGljN1lHQlpJaVVWdnVBenJ4cERMT2U0Y1ZQcHluaVRkSE0zVWFtcE4xWlZCYVFBOFZXNHhYVmkxc3FMWkdOMVBXZHlmQWNhOHN1TFF0MmZDQjlWZENXWFdhTW9iUXRNS29sMXJSOXVyZw?oc=5",
-        "publishedAt": "2026-10-05T07:00:00.000Z"
       }
     ],
     "ia": [
-      {
-        "title": "INFORM proyecta crecer en Perú y Latinoamérica con IA para optimizar procesos en 2027 - Serperuano",
-        "summary": "INFORM proyecta crecer en Perú y Latinoamérica con IA para optimizar procesos en 2027 &nbsp;&nbsp; Serperuano",
-        "source": "Serperuano",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWEdOMnZUcV9lZnYzal9vTzRLVTEzVTBhMU9fSE43b1pPdnVuNFZFbUhWRElSWWdHY0JldS1HaThjR3ZLZkxSODZmYW8tXzBLc1ljXzJrd0JySnJtVk9vbWw1SWdVTmVBZk5ULTdPNFpOakd6dGlUbUJoNUVFY0lmcnh5OVlfLVBVOUJiR3pialAxN0VMOWxuQzhoTXlZd1E4TEFIR2YwMGlPa2dVRHJ4c3MwS3dTSndK?oc=5",
-        "publishedAt": "2026-12-17T00:25:02.000Z"
-      },
       {
         "title": "Genius Mining AI: IA espacial para minería autónoma en Perú - El Ecosistema Startup",
         "summary": "Genius Mining AI: IA espacial para minería autónoma en Perú &nbsp;&nbsp; El Ecosistema Startup",
         "source": "El Ecosistema Startup",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbHlHaGpHUUQ2NE5KWFRLREl5QW9NWktpc2o4NENBZEVLLWhiUk5OYzcwd01XT0ZjSVByeUtyN295MXJXOHMzdmxaeTU4TmNRemRhMzE5NnhUUERHU1JOTzdFVmI5ek5VbmRIUllaS3lKeDRNNWJLQk5BZXpIbGRiRzhpV3hiVzl6WUJpTGk0cUlUNTQ?oc=5",
         "publishedAt": "2026-12-16T19:21:48.000Z"
-      },
-      {
-        "title": "Startup peruana desarrolla IA espacial para una minería autónoma en la Tierra (Exclusivo | Video) - Revista ProActivo",
-        "summary": "Startup peruana desarrolla IA espacial para una minería autónoma en la Tierra (Exclusivo | Video) &nbsp;&nbsp; Revista ProActivo",
-        "source": "Revista ProActivo",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLWlGaWcwU2c5ZHJUMHNNeHpOdnBidUJ3WHRTYTRQU0F3YUk3NjY4UWlYU1NSZlBQRXgxOGlnQ3lKQnVqaV9OTl96R0ZieUQ4TW5sR3RzYjkxMjhaWVFCclpEb3Fndk50UzQtbE1nelpVLXZJOFNtaEJBeHQ0YVJwRmVRRUEtM21jYWVpLUo3OTJ3c0Fp?oc=5",
-        "publishedAt": "2026-12-16T17:37:28.000Z"
-      },
-      {
-        "title": "SONDA: la demanda por servicios cloud en Perú crecerá 26% anual hasta 2029 por la IA - Serperuano",
-        "summary": "SONDA: la demanda por servicios cloud en Perú crecerá 26% anual hasta 2029 por la IA &nbsp;&nbsp; Serperuano",
-        "source": "Serperuano",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYmM0YjAxMkJHM1dpaEI4WUxiSVVQVmlCcHRFdzE0NnhZM1VsUDB3LWc0RFdZYXlobnNYNU8zdFpSYkoxWV9HSUM1OTZOekczUUd6UUJKMkt5U0U5dHg3VFR2WXR3cTB4MkZzUTBSU2NGeEFZSjRkeURIZ0pSOG1tWXFoUzdNY0FJRjZhOW9XZFdhVTVZTVFYUm5NZmJXdG9BRTNYVm13a3oyTVRzQ0cyMUYySVQ?oc=5",
-        "publishedAt": "2026-12-16T16:55:04.000Z"
       },
       {
         "title": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para pr",
@@ -350,6 +329,27 @@
         "source": "La República",
         "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOT2w5MFRPejhkNjZNblFiY2ZEeElTendTMDlsS2dCWnM2X0cwT0IzZGwxbTZ2WGU0SkNnYWd4N1U1akZUZ202YWRNUVR4eWFxYUJ0a0lBVFE3UWp5V0gzQTBHOUJob3ZuakpjellxQlNSSnBubFZtVG9LRGpNSnVmV1E3dEFKUDFOZDl5RkdWcEtxNWVrYXRFMjBEYnlOQ1E4bm9QNDR2bDB6UHpORDBxTkxQT2RnYXFodFVYSHl2TThSWFNEd3ZtRm0tSmlLdFZwWTgwRTQ0R2VXdE9MN3hlVk1YQTFfOHNDQXBra3NzZERkeFZMSGh1RUdPTWNZWlhUNFh1WDhqQlJjMTA0WXBxNml1TDc4MmM?oc=5",
         "publishedAt": "2026-12-15T18:01:19.000Z"
+      },
+      {
+        "title": "Macron subraya que la inteligencia artificial marca un nuevo capítulo bélico y urge a Europa a modernizar sus fuerzas - La República",
+        "summary": "Macron subraya que la inteligencia artificial marca un nuevo capítulo bélico y urge a Europa a modernizar sus fuerzas &nbsp;&nbsp; La República",
+        "source": "La República",
+        "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOa05wZ3ZnNlRtZlhBUEp3M3RrNU12SnVRNDBjYzhPNGM3Q2xqWE1yeFpDb2VPc05yY3h0ME5SSU1yNkJnakpQSG84MHZaaWdkSjNaZkoxUzVFY3ZDWk15MFBlTXh2d1RrREloUU9NdThMRldxOTJ3RmFXcVQtb2hvbXNwM0p6M2RJMEFkSzd4ZjFtNmNfQ1lzRzk1aFR5d3pyVy02TEQ5UWdMVDhXNTBwcVRaOURwUE5yTjg2OGkwdHZJdmxMQl83MXE0Y2JDRm1qME9uV2pQOVN5UHo2QWZNY1VlTGpjOXF0MWd1NXlKV041T0pkSGtpV0tNUmVZa2JzS2U2QnY5TTZybVBuRFNXZV93VC1Pbm4xdEtRN3NLOGp3WkFV?oc=5",
+        "publishedAt": "2026-12-10T19:28:50.000Z"
+      },
+      {
+        "title": "Inteligencia artificial para resistir | Marcelo Cornejo - Perú 21",
+        "summary": "Inteligencia artificial para resistir | Marcelo Cornejo &nbsp;&nbsp; Perú 21",
+        "source": "Perú 21",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSnRMYzFIbk9JQmI5Vmktc2dDS29MVnJTZkJFdEZsLWNuaXplNUNDU3JsZ3VoUmNmNGlCbkUwOUFwMERHdzlibWIxWmExSjNfdjJ0U0dfS1piXzBWTmZ3TDQ1ZkxlOTJtQld0QmNmZ2NkbVA2bHN2TURlWFhjU2s2cldSTTJOSEHSAYwBQVVfeXFMUEpGRjBXUHBjaWE4aTdTelNMWVFibnU2Tk4yeHBxT09QWDVJSlYzejJ1WDEzMVJuNWJGQjVubWd5Z0VWQ1hvOTV3ZEFiQ0JiV2RTcXJROXg4S3VocU9MWjlkTGJwcUl2VlNiN3RPYjZKU0stanRPV1BKMm1YUURfQkpMVGN5LU43RFBGNlM?oc=5",
+        "publishedAt": "2026-12-09T23:01:36.000Z"
+      },
+      {
+        "title": "Autoequipo implementa tecnología AI-BSD en cargadores frontales Holcim Perú - Rumbo Minero",
+        "summary": "Autoequipo implementa tecnología AI-BSD en cargadores frontales Holcim Perú &nbsp;&nbsp; Rumbo Minero",
+        "source": "Rumbo Minero",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTWZON21hYXAzeGs5MWpya2JjZ3dRaEVhdkFQWmdUWlNKV0NBX1RVS2VSVFpxbnJKd21UUHAyTExJX2pPT1FmVFRjcHN2X2lhN3VJYzlVNTlMUGk1bHplbmVDb1dIYzJLeVJCZWtnMjN5Q3RzTkVlSWk1Yk9nSUJYWU4wdTJSVC15c01FdzZackx1QUxwQWVYQjdn?oc=5",
+        "publishedAt": "2026-12-07T08:00:00.000Z"
       }
     ],
     "tendencias": [
@@ -512,18 +512,18 @@
         "publishedAt": "2026-11-09T08:00:00.000Z"
       },
       {
-        "title": "Lima 2027: IPD y Ministerio de Cultura desarrollarán acciones que integren deporte y cultura - El Peruano",
-        "summary": "Lima 2027: IPD y Ministerio de Cultura desarrollarán acciones que integren deporte y cultura &nbsp;&nbsp; El Peruano",
-        "source": "El Peruano",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ3JSRERKd2VoUmxUc0F3RnRvWWpoT2piUGhfYXd2MkRIZ05kMkdJNmh0TWNmNXYxRmc4SzE1LTQ3YnkzaG1xbk9Hb3kwcnlseUhnSktvUXNIWXpsbTdBVDNrODNMRE80OVBRRTVjbWZxbFRYVGVyNEtROTNEWXpCTXFVMFdmU1lVS2xVaW5qc2tSam82TldkS3NrdjdUMXNsNXFUN3RMZWh5VHNJNDBGaVEwQmdncG9uSi1ZZVpxcG5xSUU3UXc?oc=5",
-        "publishedAt": "2026-10-28T07:00:00.000Z"
-      },
-      {
         "title": "Anime Perú Fest reunirá música, cosplay e invitados internacionales en Lima - tvperu.gob.pe",
         "summary": "Anime Perú Fest reunirá música, cosplay e invitados internacionales en Lima &nbsp;&nbsp; tvperu.gob.pe",
         "source": "tvperu.gob.pe",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSlgyQTlFOTA4WTBFaUozWWt1Y2VyZXNkZWdPNjRjalRPLXVUdF9pYzEwdDBkNjIycFE5YmhOQ0ZBekdQZEg2RkJDZFVFZnpsT2pzS05lTGFoUE00MTB2TUtVWThLVUdWRFNienRsWnNRWXh6ZEJvTncyWXRVZHZlNkUxZVo4R0tGU2QxN25HcUxISVYyVTFqbnM1UjRvZHhrQzZMdmNSUXl0MEczUTE0dVJJaTI0VHdGeGc?oc=5",
         "publishedAt": "2026-10-27T23:01:47.000Z"
+      },
+      {
+        "title": "31 Minutos llega a Lima con “Radio Guaripolo Tour 2026”: humor, música y canciones que ya son parte de la cultura pop - Blog Joinnus",
+        "summary": "31 Minutos llega a Lima con “Radio Guaripolo Tour 2026”: humor, música y canciones que ya son parte de la cultura pop &nbsp;&nbsp; Blog Joinnus",
+        "source": "Blog Joinnus",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYnVpRFk0NGJFekRIb01OR3E0ZlM3ZVFlWmcyZmdKVThzdUlSejRReF93bV9YVGtCRzVjOTMybjZCWDZCT1RkWFROUmxWZkhnbk9uRGMzajNmU2RFMFd1clJuVGpOTGFlXzctXzJ0aGxkNlc4aV83X2t0aUlMeWh3SG45c0hFVS1RWUs0YzR4aUhOS0NYcnFQdEZ5UmphZkx4SHJoYmZGanpJdkdDTVFEaUxPZFl1RTQwYW5JcFNJMmp3UGFQd3ViLVhjd1RBaXExSEFjdDNB?oc=5",
+        "publishedAt": "2026-10-19T07:00:00.000Z"
       }
     ]
   },
