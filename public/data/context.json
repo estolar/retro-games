@@ -1,68 +1,39 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T21:29:47.070Z",
+  "generatedAt": "2026-12-22T03:05:01.222Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "topics": {
-    "politica": [
-      {
-        "title": "Carlos Espá sería el primer ministro de Keiko Fujimori censurado por el Congreso, advierte Juntos por el Perú - Infobae",
-        "summary": "Carlos Espá sería el primer ministro de Keiko Fujimori censurado por el Congreso, advierte Juntos por el Perú &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcGM0TXRNUjM4Sjl4dDdMc01GTFE1OEphd0d0NWh3emppUmxKSWY4cWxHTVRQeXRza0RJSGhxR3ZzWHNMNTJvSXkxeGJQNVBSMWx1SnBXeHNaLUlYYVVFZzJDbnV6dHdyRXdBeTJnVnFkRE1ySnU2SmxfNWlNWmMzMDBKeHZpOXVTUl9sX0JTdkRCUjN2a3MzSjJVNlp2OU1SRWlMLWM0SGJIVmlMd2lhbjZ0blo4UEZkMjhXTXFtMGU2ZlU2RUM4TWVrclVqU1hlTldKNlhJdjdSM2NpMTUyX0Eyd9IB_gFBVV95cUxQNmhISUJMN0pVb3NidkxHTkw4SVFPLS1HX0sxVFFDREdNXy03bzFWTi1nVDZIUF9sNDdjSzkwV3J4aVZPNHE0S085cDdvQUVzOFRJZW04VlFrSDRlWjViYnpkNFBFcmpfQ3N5OG5Bay1jdzRnQUxOT1RURGctTGpXOXZmcDkxM1VjQWdoWmY3V3JtclJjZTNubWRqTEhqWENKeUpsQTZUN0xiT0RBY25uVHhNaW15aHVoY0hOdEJLb3o3TGgwanREaWVIX3hYbnlXcFpFLUFzY19OSVh2SVR1TkxNOFpfcWxydWxZQXdPN3dUQnhVUEwzYmJRLWtPUQ?oc=5",
-        "publishedAt": "2026-12-01T08:00:00.000Z"
-      },
-      {
-        "title": "Papa León XIV llega a Palacio de Gobierno: Keiko Fujimori y sus ministros lo reciben en su visita al Perú - La República",
-        "summary": "Papa León XIV llega a Palacio de Gobierno: Keiko Fujimori y sus ministros lo reciben en su visita al Perú &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWk1YVERwNC1IbzB6Zk9jWG11d2o1allHdTN0LU1mWWtQOHRVY1lsdUo5SUNyaDF0VGQtSXJzZTl3a1gtZDFpdG1pWXQtVHpTazFaRG9wWTBkNU52YkhKSHVxbF9xUGotZTVrX2hNbWdzNmdGTG9vNHJDV0VOamhIeVFiRnZ3V3VCQnU4ODlsQnJ2UXkycXZQUWNLMWZwTnhieWhGRXVTc09wLW1Mam80b0VJMzJ6aThpVFRnb3l6VmVjckpfRWltU2pQdVhpWGRQcXR4b2t3T3VDM25MbW5MaFRxMFNfQ19jdzlBSG0xSTRhZ9IB9wFBVV95cUxPeVdxOWdxRVMzSlY0eHF4TzJDdUc1cm0xR0JqNHhNY051azIzdF82WExiVHJvQTlkN3ByTXBPU2pKRXlVZ1Q1N2lzXzhTUDF5a3g0eXFoMlNTaHpMLV9VaWNqMTczU0I0cm5ReG9xRXR4QldsQkM5X0wwbDVsMXJtdDFaSjBaaTlwN1B5Z244bE0yYngxaVgtczhlQzJnX1oxUnBkdWNOb1ZhUmMwVGtIU2QtVFBnblBTRVN5cS1QdXdHcXRhc0VzVFhDUkJKdjJVdW5uN09pR3B3cGJnM3FPb2E0Q21GVVo5RXZ1cG1GRGl1cFJDaE1J?oc=5",
-        "publishedAt": "2026-11-11T08:00:00.000Z"
-      },
-      {
-        "title": "Ministro Sheput responde a críticas al Gobierno de Fujimori: Hablan por consignas y lemas - Gestión",
-        "summary": "Ministro Sheput responde a críticas al Gobierno de Fujimori: Hablan por consignas y lemas &nbsp;&nbsp; Gestión",
-        "source": "Gestión",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOT0VQTWJyQ0tVZWdYVUpWY3BDbGpYQldBQUlZZTVyYXF6SE5JaFRCYjJpUnpIdjV4c3lKdzI5WDRfN3hXa3c3dERNZW5ZRFUxYVhxUkIwTF9HaG5rYnhfWk9nZDM2THNVaFVUSkFnNUdqRjlDcGVSZVRqMDlBYXU3THBLRGhqX3I3MWY4WlpSY0RBQ014N3ZfN3pvM0cwdFpYYkRpbVJBWjVtWFY4RjdsX29zRVZkN2gxY3JPdXBHNHd6UXNNSDVoTHNrQUduRnpzeHdjRGlqVURKc2JhaG1MUU1ZR3BFLWRqb2c?oc=5",
-        "publishedAt": "2026-11-04T08:00:00.000Z"
-      },
-      {
-        "title": "Keiko Fujimori evalúa sacar a Galarreta de la PCM - La República",
-        "summary": "Keiko Fujimori evalúa sacar a Galarreta de la PCM &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1pKcWtNZVc4blg0N0lPdkk3bjQ5V3VXZkRfV2RRNm91T3V6bkZGNnc4d2N6ZmZtLVMyM2VsMi1Tb2paM0pTLU1NUUdFc0tXNTVKdjA1b3ZpYV9aUFduUENwQWl2VFZ4c1dzV29ySU9vOXVPOV8xM3cxNVJaMHhsQlhNU29xcWFIcE1rYzdxY0pDdmdfNWZOX3hGMkkySnBBSE5nMEpUcTNUUdIBrwFBVV95cUxPVXpjZnJFMFNJMjlOVE5WeVpYbTVKQnFLVncza3VCdmxsVXY3elVnbDRTTXJTMEN4T0hXdkd4ZExUVmJtclEzaVhIVGpnQjhBN1JseGptVmxSZ2p0X3ZfQlFodkhZLW91WHJwWExuNF9HQ3JTVm9FMUIzVDlTb0V3Sm5leUwwdS1vRDBRQV9SU1JxaVNaWjNULUNzX2NkRThKX1RCLVh4SUt4cHZTdzJr?oc=5",
-        "publishedAt": "2026-10-27T07:00:00.000Z"
-      },
-      {
-        "title": "Keiko Fujimori advierte al Congreso ante posible negación de facultades: \"Están poniendo a prueba nuestra paciencia\" - La República",
-        "summary": "Keiko Fujimori advierte al Congreso ante posible negación de facultades: \"Están poniendo a prueba nuestra paciencia\" &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUW9CRGQxUjE5aDVCU0Y1UHBkb1NXdkk2ZWJBLWNvOG5fNEtZLUt3elZRSk1pemJzVXJLcVpFZXNrMjlIckV5WEJLZEdtWTBncnozbVFFbnVvcWYtUldGbjV4bURESEVRcDIyeE5BRG5EV1MtZkZYcFVWek9EbmJyRE40S1dDMTlYSGU3ek9RaWRPQnR6bkg3VmRTVTZRN2FDeDBBWlIzYXpOWko4cmtzWkhKZUJLQS1OcldjUTRjcTJqbU5pSGpSOWNXd1VHTk5LaVdjM3RMZlY1M3hfQXNxYmFxNzRFOEF2UG1qT2J5QlB0NGVCT2VNcEZicWNmRHPSAYQCQVVfeXFMTmc1Yk5jZ29kMFM0VWcwRGh0TkJoa2FMOTNueXdiaVhCTlAtUFg4N3BVNjltUXYtRElCSWVKbG9YMGh5V2dfcDFZNzlxNjh2a0xJS0QxRHFPdU4tdXh4OUJuZExhZnlEc2RNWE8xc3dlS3Y2WFA4V1Z6anBhckNscDNJYWFsOFctUVF6S3d3QXd2RlJ2ZzluLWc3czJ6RXQxWVI5bEZXNmo2bGlERjYxSXpUQUw1REY4TnR3SHE5aFZWeUlfbmpad1p2bUhvSXhKQks2T3JiU1JnQ21aM2RpRHdlV1hzQU1vU1VEc2FaMFp5Sml4X1lGVTJXU3FrVk92aXVSRm8?oc=5",
-        "publishedAt": "2026-09-30T07:00:00.000Z"
-      },
-      {
-        "title": "Presidenta Fujimori respalda a ministro del Interior ante eventual censura en el Congreso - tvperu.gob.pe",
-        "summary": "Presidenta Fujimori respalda a ministro del Interior ante eventual censura en el Congreso &nbsp;&nbsp; tvperu.gob.pe",
-        "source": "tvperu.gob.pe",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMjBqTVNtWWc0RlBQaXF0NWdDWlNPY1V1QnJoNkc0R0JJS2VkS3NrTFgxdmZ0dEhmLWhPYkJXalpJX3dJOG43eVB2ZDBkZm03clplYUVnY3RROWJjWThyVEdDcHd5NnZQWl95alcyWU00VjZqSFNaRnJLMXJJcVczenMycTcxd1V3T0NidzROLW9iczhid25RNVJlS0UwOEQyV2owaFVEbVRVRUtRaVloRlQ1Z2RaY0UwVkNuYXl2VDZ1aEFJY3Nyd2VyS094UQ?oc=5",
-        "publishedAt": "2026-09-29T21:13:05.000Z"
-      },
-      {
-        "title": "Luis Galarreta amenaza al Congreso: “Ojalá recapaciten, porque hasta ahora hemos mantenido paciencia y actitud republicana” - Infobae",
-        "summary": "Luis Galarreta amenaza al Congreso: “Ojalá recapaciten, porque hasta ahora hemos mantenido paciencia y actitud republicana” &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPX0hKaW5YdzRsejZCbkU2cENkajZQRGQxZ0x2cjF3ZFc2Y3dqbkhkMjU3TjBFSHFLZG5Fc1E2ZjJNd0pfSjRKT2s4UFY1cGdrRWx5ZExCOUZuYjZjYzRIZl9LbHM1Z19ldU1jNHJSZXc0bU94MHdOYzVsclY3QmtMYk84bF9tZm41eG1PYVhwY3B0ZFhqQ1QtNlRMSW9RLUEyc0E0N1hUWUtBZ1dWUFhHVmJYX3FEUlVpdUNvZlpZZF81MlhKYzA4RnZLYXV0SUpJWFpVQVk0aWlEdVNlRkxrZVFQWUMtNzTSAYICQVVfeXFMUDBVeV9hSzg0Mm1sS2JZQzcwdW5OelJaMmtEY2tDNDRvajdSbDRvS2NRSTI1X3k3am8xTzlSMEp4Ui14RHhFa2JqZF9DVnFsSzhrWkFPM050Tm9qa2RHY2VrM0Y5ZGpVeUtOaHJLMXFLNjNMVklkMThkZ05iaHRhUGFzTU1GUWFyTDRWbHQ4Y0xxdmtuQjd0anhPMGhLQ3pQdHl2ODBJVjNkY05PRHZPLW1veEdGTFFMX2dXT29faURHT0hYRnp2bExMRXZmVGQxQnJ2Z3VUZUFjUTZRSnNVM3BmOC03X0hnOTlHQ2ppR3VQSEJrQUY4Q2ltU2JXcF91b1FB?oc=5",
-        "publishedAt": "2026-09-29T07:00:00.000Z"
-      },
-      {
-        "title": "Gobierno de Keiko Fujimori recurrirá a decretos de urgencia si el Congreso no le otorga facultades, afirma ministro - Infobae",
-        "summary": "Gobierno de Keiko Fujimori recurrirá a decretos de urgencia si el Congreso no le otorga facultades, afirma ministro &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcjN2SVRHOHE5b3hiZEF1SlAyYlRwV3c5YzRSWElOSEV1Qi1IZjJUSHdBTEhfRmwyNmRsdWI4eExvYVdHQUNWZWIxcVRoZ0dBNUJhTTM1YUF4R0IwM3pQUENuUWI0b3ExZ3pSZHg4VWgyaG5fcnd1N1BkeXAzblN0dEhvenhoamFTWHRiZ2RVLS1OV2tua2s0N0tNV2FhYU5aLXBYWFhtZnlpcGxFUHIzVjFEeGpleUhrbW8tQjVQUEgwUVlwOUcySnVLSGxHRXhnbFNvQlJ6R1NQWERSdHZoSnZodWFYQWZMRVJv0gGGAkFVX3lxTE5ndnpqZ1BYZ09IbjdlWkVIV3MyLUdXSk1KQ1FnMnFRaDZ1a2hFRnZwdERnQU5kb3ZOUVRVZGlhbFJGSjQ5ZnBTSU9IRTkzcjZuWXpxRHkwU3MtVGNqNldJSk1BNjhCdFNjNWF6N3lyX1ZzTHV2OXFEX3dqcHNCX3V5ZXp5TDh6bmhQQTdKX0hLUGFLMW11YVVKdGo4S1J1Y1JDNWlrUUJ2TjJ0d1MzMTBLdzU1ekxPdVJON3poY2prS2txS3M2SUJxeF94XzNTc2lWakNucFo0R1lXUnlQXzROWUdaOW5FRHZBd2hDRl9VeFYxN05YSXpFTUdfa29vVzFaVFZLaGc?oc=5",
-        "publishedAt": "2026-09-21T07:00:00.000Z"
-      }
-    ],
+    "politica": [],
     "economia": [
+      {
+        "title": "BCR reduce a 3% el crecimiento de la economía peruana para este 2026 y el próximo año - El Comercio Perú",
+        "summary": "BCR reduce a 3% el crecimiento de la economía peruana para este 2026 y el próximo año &nbsp;&nbsp; El Comercio Perú",
+        "source": "El Comercio Perú",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVHM4ZHBQZWpzYUtDWjJLYzhlUFdXaVdXSnJOTkNMaDdsZ2o4XzBGMWRSSWNEcXVVTGlzZU8wb1F5RzRDZ1FEaEY3dWRRbEJ6WW5MejBFMkhFcFBUV1dueDFyNDRaZHF3NkFhX3pIaUtEWk1CT2dNclg3alN2eFFsOWtWUHNSRHNyb1NMd3lGbS1oRTUxRWFuMnZYTWRzOUFYNmdHYnlCcDhPd21RUGR1MzVKWGpqM3dTcVlrV0ttQ1FYU3FRYlFtRWYzSWR3SzBKdm1DQjVn0gHqAUFVX3lxTE5yVERUcFh2YmxHdG9CWWtma1FubXBJTG1pcno1aThEZGRJODliWEwyWXFlS0x2NmJ2SGh0Wm1FbkZGUE1OM0lOMzRjUnd2QmpYMXctX0JQM25zVUVuY2FBNDRVZmlOZ2lBT3Jrbm5tR1R3dm5rWU8zT2l5VTJYd3V6cVA0bE9DM1Rid1pqVEJXM0Yxb1J4RFJPNUxMWDB5blNNQ1RZRFQ3SjBQUXJDYno1UnFMa2psVHFJeFVXRlI2WEZfOEVxWENZMmNSRTV1QmhVUE04QVhCNE9sMnJHRWZIWXE1YVZQM0pVUQ?oc=5",
+        "publishedAt": "2026-12-22T01:13:36.000Z"
+      },
+      {
+        "title": "Álvaro Vargas Llosa asume como embajador del Perú en Estados Unidos y fija prioridades en seguridad y economía - Latina Noticias",
+        "summary": "Álvaro Vargas Llosa asume como embajador del Perú en Estados Unidos y fija prioridades en seguridad y economía &nbsp;&nbsp; Latina Noticias",
+        "source": "Latina Noticias",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaDZlVm1NOXFOZU9wZGV3ZXk4cmRZSklzTno0dzBwVmFiSjA4eWtIVDJvc0lnQU1KenNrOHNmZ1FOUXFoZ3MzWjhhekNOZy13cVJRQjdPY2diQXZfYlNTYno3MkxVU0NmZWNmaVE5UXVsS3BLTlNBbHdLVVpqNU1aaTdYeEFHdU5VVmczMXhuRGRLLTI1bnA3NkdhaXJZdWVkVDBWRG1rTllVY0FwN3JLUjVwN3d4VlpmRVBRdHc5YkJGYnBYNGIzb2VzMFJrLUJ4cDVySDRtd0ZEOEllV1ZRLTF6Nzlyd2dTYVZN?oc=5",
+        "publishedAt": "2026-12-21T22:54:04.000Z"
+      },
+      {
+        "title": "Precio del dólar subió hoy en Perú: Así cerró el tipo de cambio este 21 de diciembre - Infobae",
+        "summary": "Precio del dólar subió hoy en Perú: Así cerró el tipo de cambio este 21 de diciembre &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT2IwcUlsaU9VRmlaQzU5MlRzb3BfdVdYRThEd3VuRjV0UWpXQV9TQmtUQjNLRWtPOVNBZDQ5S2lqZzhwWWJlUmVCQW0zdk1XSXluQmVwNzYwWnFaTHRac25MMkJLYTJjSGpoQUF2cDVfLUhnQ3RaNzFLdzN5YW5UdmpGUGc2ZDR3bXZEc3lXZXhjNEJSVDRvV2lyLU5BYXFvX3Mw0gG-AUFVX3lxTE44czl5UjdnLUg0RnBhU1NTX2xpNTF4STFMUDBmZS1qbEhJUUtBbE9BZlU2T1MtQy1UX2VpZ0VQUVNoaE9ZZkROeVd4ckZhbjZzdmp2V2ZzeFRrSG85NWp3QXh2NnFXZVRNam1ydjN5ODd1Wm8zOVlwWWJhSjlxWnhWeFVFM3FEUlg3TWR4OUxzVkFOcENOVjB3Vms2c3ZzQUl5VmYySFVnN3hoams2LU11ZHA3X1p5ZXAxUVFvd3c?oc=5",
+        "publishedAt": "2026-12-21T21:55:00.000Z"
+      },
+      {
+        "title": "Perú.- BCP proyecta que la economía peruana crecerá 3% este año - notiperú",
+        "summary": "Perú.- BCP proyecta que la economía peruana crecerá 3% este año &nbsp;&nbsp; notiperú",
+        "source": "notiperú",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS0N0UnpyT3hSUmhCVXNqQXJSNXB6ek9Db3dSYlBaZVJrRm53Z2FyOFZTdnpHVnZ6R21VY1R4ZjVHVmJ4U1Z0bjVtaERZV19RX3FZQ0toSlFPRUREMHEyMGVmY0ZQODlZZlR2ZGxnYmw2WUFkOUlGZFdNcW9nRTJmNGdOS2Z6LUxWeC1RMjI1OWFTZFZtc29Ram00X1Zycno1cXZPcG9zUXpjYy1KcmY1Mg?oc=5",
+        "publishedAt": "2026-12-21T18:20:28.000Z"
+      },
       {
         "title": "El Niño extraordinario le restaría 2,3 puntos del PIB al Perú en 2026 y 2027 - LaRepublica.co",
         "summary": "El Niño extraordinario le restaría 2,3 puntos del PIB al Perú en 2026 y 2027 &nbsp;&nbsp; LaRepublica.co",
@@ -81,7 +52,7 @@
         "title": "Perú sigue importando plantas de arándano de Chile: Autorizan ingreso de 30 mil para enero de 2027 - Infobae",
         "summary": "Perú sigue importando plantas de arándano de Chile: Autorizan ingreso de 30 mil para enero de 2027 &nbsp;&nbsp; Infobae",
         "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUGJFLW00TDRmMzFNTW9uY1VjbkcxVFowUEJ6VVZkTmRqSURNWngyaUhSZGJzbVZLZ1dUbnhEOU9SdG1OZ2xqSXBYdlNLYzFMRU92WmN2WnI2WjFPNmRsTno0bXJjMWZGcjBSdDBaTklZcENpUmdvM3JndHBFSWJzYTBHSkhZclRlRXNxaENKcmRXS1p2YjJpLXVNUk9yVlBZVjVob0MtM2E2SC1kTndoemJUSmtIeS1tMl9QTGRZc2NSN3NQbnNyWHMteUhKaDlrbENIM9IB7wFBVV95cUxNSjBCRjZRNnhNWHlCeEFsRTJkdzdqOWlYeHJITnJrS28tckNhSU9CUHBWaG1Qc2xjdWJMWW13T3dNOGFQa2JCd3BYVGU4bDdkMVo4YlVXeWxTLV9UblVDWDNQWndSOF84QjhJeHdrRk9rUkhvd2ZvZTF3NllhTU9qZzRBeXJvMHJHaTJTSnR6S1BINm1HRDlwYjM0YzRHaHV3Wm5NWkl3enRoSzJwYnBzUmZIeFBPYmEwQ2RfeXhQR2F6LUo3MW82eUpic3FNc1o3QjJrRm53N3Fmd0w3dXBwSm1KMXFoN0dCNFVORksycw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUGJFLW00TDRmMzFNTW9uY1VjbkcxVFowUEJ6VVZkTmRqSURNWngyaUhSZGJzbVZLZ1dUbnhEOU9SdG1OZ2xqSXBYdlNLYzFMRU92WmN2WnI2WjFPNmRsTno0bXJjMWZGcjBSdDBaTklZcENpUmdvM3JndHBFSWJzYTBHSkhZclRlRXNxaENKcmRXS1p2YjJpLXVNUk9yVlBZVjVob0MtM2E2SC1kTndoemJUSmtIeS1tMl9QTGRZc2NSN3NQbnNyWHMteUhKaDlrbENIMw?oc=5",
         "publishedAt": "2026-12-19T18:17:00.000Z"
       },
       {
@@ -90,34 +61,6 @@
         "source": "Revista Economía",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNOXlRcFl0Y2VfbFN1T2ZhZU92SXNUMVg5YnctRG1oczJvWktqVzU0LW0zTllSck1aYXd4MGtpS0pWOGF6UEVVbW1wWDRjQmlIOGRDcUZDZXFLeGlPYUltQXBpZ2xjN1NXMmIwVmJMclJWUG9rTXpVYTNONVpxSHN3MXB1ZklUZmlGeDZOSUtkVTZWU1NkdHB3WG1Gd1ZEZm9lTzJ0ZE9SQVdHVmdiVGFJbkxhOHVkSzZIOUhiSnMtbnZXVFNPV01BRkJzY1lfTkxIaDZQeFAyU2xIZkhKbFA3cHJVSVdNZW9SRklMbnpENmRjdXc?oc=5",
         "publishedAt": "2026-12-19T17:25:55.000Z"
-      },
-      {
-        "title": "BCR reduce a 3% el crecimiento de la economía peruana para este 2026 y el próximo año - El Comercio Perú",
-        "summary": "BCR reduce a 3% el crecimiento de la economía peruana para este 2026 y el próximo año &nbsp;&nbsp; El Comercio Perú",
-        "source": "El Comercio Perú",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVHM4ZHBQZWpzYUtDWjJLYzhlUFdXaVdXSnJOTkNMaDdsZ2o4XzBGMWRSSWNEcXVVTGlzZU8wb1F5RzRDZ1FEaEY3dWRRbEJ6WW5MejBFMkhFcFBUV1dueDFyNDRaZHF3NkFhX3pIaUtEWk1CT2dNclg3alN2eFFsOWtWUHNSRHNyb1NMd3lGbS1oRTUxRWFuMnZYTWRzOUFYNmdHYnlCcDhPd21RUGR1MzVKWGpqM3dTcVlrV0ttQ1FYU3FRYlFtRWYzSWR3SzBKdm1DQjVn0gHqAUFVX3lxTE5yVERUcFh2YmxHdG9CWWtma1FubXBJTG1pcno1aThEZGRJODliWEwyWXFlS0x2NmJ2SGh0Wm1FbkZGUE1OM0lOMzRjUnd2QmpYMXctX0JQM25zVUVuY2FBNDRVZmlOZ2lBT3Jrbm5tR1R3dm5rWU8zT2l5VTJYd3V6cVA0bE9DM1Rid1pqVEJXM0Yxb1J4RFJPNUxMWDB5blNNQ1RZRFQ3SjBQUXJDYno1UnFMa2psVHFJeFVXRlI2WEZfOEVxWENZMmNSRTV1QmhVUE04QVhCNE9sMnJHRWZIWXE1YVZQM0pVUQ?oc=5",
-        "publishedAt": "2026-12-19T12:13:41.000Z"
-      },
-      {
-        "title": "El Banco de la Nación tiene nuevo presidente: Erick Lahura entra por Germán Boza - Infobae",
-        "summary": "El Banco de la Nación tiene nuevo presidente: Erick Lahura entra por Germán Boza &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYS1XbVpSdE13WjRPeXdUclFfRzd6Z2pMMUhsNUJwSDRKXzhZbkFpNk9TX2tTZUxvTnltajU3cTkwU19Vdk50eVU2TjJxeHJlQ05jUnlVZUVIcUFnZ3lOdkp1azlrMXh6OFFwcFpPVmJ6bTFTMEM4cW41dGN2T2NkN0NORWlFbXplVWxsbWtWMXpIaFNvOG9MTGFUMjAwR1lPVTc5eVBlZVE2MEx3Rm10M3pObEZiM0lxUmdRWtIB1wFBVV95cUxQMm9samJ1djlzVFBvODlSb2x1bjVsb0gxcFVOc3NtRXhsYzJ3d29oTnNrZldzc3BQVm5XX1BVRW1IWHZ4aE4waklObkJDWThBcV83Q21KT3U1NW94aXBZRjJ1amk1SmV4bFI0eGtIQ2Y3eFJpSHNCSWRCcHJ0T1JnZTVJbnlqdGhzXzFsa2N6ZHcwQ0NhV1hHeEwycUVKOThzQlZuR1A0czdRSTlFT0pJZ19hUEcxTnc3Q3lORWlGZ2txQWpuRVhVTmRlbmhQSU5DZURvYXp6VQ?oc=5",
-        "publishedAt": "2026-12-19T00:25:00.000Z"
-      },
-      {
-        "title": "BCR proyecta que la economía peruana crecería en el 2026 y 2027, un 3 % - El Peruano",
-        "summary": "BCR proyecta que la economía peruana crecería en el 2026 y 2027, un 3 % &nbsp;&nbsp; El Peruano",
-        "source": "El Peruano",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYUR5VGlsNkRMWU11RE9LODl1M1hDODNySlctUlJUanBmZ0xTZ18teGZ3ekFxakpSMGJvNHgweFhpYXJicnFwb3VYYkVvMkFrWnhEeWt3SGRoYWtpdFF6eFBUc3RWQ2FrbEpwdUJkbDNaZmh5S2l6dVJxaWo0dkVaT1FiWV9CeUpnd0pKWlhGWENhd0QyYnRoc3ZlTVhtU2VHZDcxajFiTQ?oc=5",
-        "publishedAt": "2026-12-19T00:03:00.000Z"
-      },
-      {
-        "title": "BCRP ubica el PBI en 3,0% para 2026: ¿En qué sectores está cayendo más la economía? - Infobae",
-        "summary": "BCRP ubica el PBI en 3,0% para 2026: ¿En qué sectores está cayendo más la economía? &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVDB5b1lLYzJpVkdxLWlMQUlZOUQ4UEpQc3VzRk5MSVU5cF9vcmFjODdfMjNrWHZ3MDZ0VE1TQlJZTlhTQ3Rfa2pVR3Q2MVNSY3FwSDdCWXpVRnJGNFJBWmRLV0FyTGZCZE9MUHhQRWtCbDNjQnhMYzRxQ3VDMGRacFZhQV92dDNOTGpOZFZFSjZINTFsdkhLU1dHUnVaamFWeVp1ZzF4d0lCZlNGNWd5XzM3VEhuWHpsdXk40gHWAUFVX3lxTE5MblNja3F4ZnpwaE1vajU0TWxHcElvOVF2dXd4OGNzRTd3MnJZbUZ1Y0I5OXpoSjFXQ0lzM2FLOWk5VnRXTTRvLUstaDEyMW44OEZnQ0UycHJULUlfckpEUjZYa1k3eHhwMjU2OWNMQ0gyMXhYVzFKMmJiejQ4Y1ZzWWpGVUZ4cy1GSnZ6aENPRnIwV2N0aFB5LWJYRFVISUdIVnp6NGx2eTRPc0tkdmpKS1RFSUFzM2ZyRmNKdURhZEFQMlF2a1NRRmFRZU9CTWcwRXJldEE?oc=5",
-        "publishedAt": "2026-12-18T19:45:00.000Z"
       }
     ],
     "sociedad": [
@@ -164,18 +107,18 @@
         "publishedAt": "2026-11-21T08:00:00.000Z"
       },
       {
-        "title": "Gobierno aprueba Política General 2026-2031 para recuperar la seguridad y destrabar el crecimiento - tvperu.gob.pe",
-        "summary": "Gobierno aprueba Política General 2026-2031 para recuperar la seguridad y destrabar el crecimiento &nbsp;&nbsp; tvperu.gob.pe",
-        "source": "tvperu.gob.pe",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWFhmTkxTV0lrX043M2FjQ2pwU25kVzJVNWZaYVlacVhCcVdYcVpwdGMyd1dRN19td1dKRDVhRU1WZUlBWHdZRTItTWFmNHRVdFlrTHJQZXgyNy1nVUFIcU5vZ2REZWpaVi1iemd0M2RhS0c4N3d6bUtKSXc4X2F3c2xSX2hWUVlON2JUNVJ0Ry1Lci1YZllXRTF4cXJuV3dnaHZORE93NXZma3oxbjVhaHZ4aE9jVW5mWkt3eDlaYlBaZC0taVQyTzJNMkVuU0tOR3dBWHF6T0ZPZw?oc=5",
-        "publishedAt": "2026-11-12T16:22:08.000Z"
-      },
-      {
         "title": "Keiko Fujimori agradece invitación de Nayib Bukele y destaca agenda sobre seguridad, salud y educación - El Comercio Perú",
         "summary": "Keiko Fujimori agradece invitación de Nayib Bukele y destaca agenda sobre seguridad, salud y educación &nbsp;&nbsp; El Comercio Perú",
         "source": "El Comercio Perú",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOUdqY3h2WlZWdWJ0TXc5d2JveHZDOFF4SjRGclA5YUJBcmp4c3l4WkRkMUF5TlFCOG5UUWJPOHN4RXdGdEZVSWJiWjJSRXdxVUZzdVZLSVRrV2NwVmN2UkQ5X091eXFGam44TTZ0WmNmazJFVWJaODItWDVBMWdnNG9xZjJqQ2NrTDZHQzVrMnoxVks4NU1lOWYtX1N0SFBraW96WEJIb0Nxb1ZqMUREZnRFVER1b3NiZDI1WWcyemNRRmZvSEtpWFNnMEFCYkpGUnVXOXRzV2szSTNwQmNlRUhFNNIB9wFBVV95cUxQSUpjZ3A3XzB1Q01jcFo4NGViaEl5WnVadkpTZE1DRUNmMHQ3NGV1WlY5eEpDak05R3o4YjhiSmdwNXd3LVNJQmljVkZxa0hRM3BvcUN2SnBCYk9vYzhNZEUzckpxMkVpYWZTU1d0bUdJbVFZbEsyQnF3TUtaMTd2U29rcEwxWUVPSldCOTEtb0c2T1Q0Wll2OUhuN3ZNYy1MMFZNTUVUTEZRd3BkUzc3NlhqSDV1bHFOd082ZGl4ZjNQODY2T1RtSjZjZndra2pWWFllR2xDMTlTWlQ0UDFFQ05XZDAwSTkxcDRpbVVKRVFvZmViYTlB?oc=5",
         "publishedAt": "2026-11-01T07:00:00.000Z"
+      },
+      {
+        "title": "El Salvador y Perú acuerdan cooperar en seguridad, salud, educación y comercio - La Prensa Gráfica",
+        "summary": "El Salvador y Perú acuerdan cooperar en seguridad, salud, educación y comercio &nbsp;&nbsp; La Prensa Gráfica",
+        "source": "La Prensa Gráfica",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY2l2dVl6YkJ4SDhtNndkQnNMM3hQVnhTOXRrSnhTc0plTG9Iak5nak9SUVB0SWNuNkdYdzVrbkI0YWVDV3h0SFBpTXJaSG85OUxEWXBaWEMxUUZZeHc1VGtkUWpiLXVvSk5ka0RoUFZQT2I1ZVVxWk9QZW51bnN0LV9lb3lWVzJPT2NPTHJ0Ym82WFhqX3l5Rl9iWmw1WnFETXYtSFBUVUxPbl9GaGQ1YU5TZ1N3bzQyUmxpenBpalNtVnRUS0FJ?oc=5",
+        "publishedAt": "2026-10-30T07:00:00.000Z"
       }
     ],
     "negocios": [
@@ -185,13 +128,6 @@
         "source": "Business Empresarial",
         "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVTdWbnZoTmtYZmJyZjNsZnVRa0xaS3BXMjQ3bGZfMVZGZnd0ejBCRnBiVFRZWXFUSm5PejE4QnBSNVR2YjNtVy13bFhGeW1NWEpuOENodWhLbjY0eV9vSndYSnRfbEZnZVI4Sl8tQUtqaTBiRGV4b1BLSy15N09IUDBFVkV1TmVPOG1BdFJXQ3M5TEZRMUpZWDVUSUljNlhWZTRFRDdyUG9OM1hWcktJMkJER0NMR090S2hFMDJmeFBKREVsbE9fU1JOUGl5R1o3dFBweE9HTS1XR2s?oc=5",
         "publishedAt": "2026-12-17T01:48:41.000Z"
-      },
-      {
-        "title": "Emprendimiento silver: cinco formas de aprovechar la IA para hacer crecer sus negocios - Gestión",
-        "summary": "Emprendimiento silver: cinco formas de aprovechar la IA para hacer crecer sus negocios &nbsp;&nbsp; Gestión",
-        "source": "Gestión",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWDFlVmlNcU9PdDBlZTJUZlIyenU0RTdxU2RvbGFNcDFIRFdzTUJYdnRwRHNNYlZpNWpEd2RHTE4tZ0hXTm04TXFvOFM4REdTWldCbWVmUGNGNzU3bmR0Q2JhLXo4ZkM3MFNYUFpvWTkyMlNIcXV5S3hUSHRCRlJWS09PRWdxdWplSld5cVNUcHY4bkhIRXNVeGxmSFliUFRrWDVWRnN4SFd6YWlZdzhzQkNRWVByMjRjTzh1djIweDNmb2R6akVpbkpaTQ?oc=5",
-        "publishedAt": "2026-10-30T07:00:00.000Z"
       },
       {
         "title": "EE.UU. ofrece becas con todos los gastos pagados a emprendedores peruanos: postula hasta el 8 de noviembre - Infobae",
@@ -215,9 +151,9 @@
         "publishedAt": "2026-10-13T07:00:00.000Z"
       },
       {
-        "title": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima - Latina Noticias",
-        "summary": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima &nbsp;&nbsp; Latina Noticias",
-        "source": "Latina Noticias",
+        "title": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima - latinanoticias.pe",
+        "summary": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima &nbsp;&nbsp; latinanoticias.pe",
+        "source": "latinanoticias.pe",
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVFJjYzhEVGVBdGJDdUdsaGMwa2FmT3RNeDdyanh2UVI5VG5Scko0ay0weGFwY1FnZGpPOGxOYTk5UXRFWHd2ZnRjWmJYOHRBTUdSWjd4TFdZenI4Nkd0ZEYtSW9yM3F3Vi1rRDV5MXZydW1nb2FnTVBac0lqWWRQbkFCX0RXUkczcFNoamtfWXFRVndkWDUwUDFQOHRVUWdDNVJTNGlwb1RSNDR0VUd6d29ScHh3R25MNEZraHl4alUzb0dXVFpxaXNGMThCV2dlQVh2WWpyY0FVbU9wb2c?oc=5",
         "publishedAt": "2026-10-13T07:00:00.000Z"
       },
@@ -234,6 +170,13 @@
         "source": "Radio Oxigeno",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM2QxaWkwV1dtOGpYZzJpNVF2UWNRZVRCeGpRSFZaQ1FuUVFsUmQ0N1MxTjlDclluNUJDc1hTODhKMTZURjd5STZTemFxRXhMSDNoUEd2U0x5VEFqNlFFQ2s4QkJfeVVzcjAtZWNLTWNPQmpsd2VyeDRlSkpCT3doQVlnc0ViYzVRUHJCUjZ3XzFMUEJSSVZYVmw5ZldhVGdaV2xTUEdZdzJUMFVnR21MaHVRQ2tSU1lCdnVVbm1Hc0x6U1U?oc=5",
         "publishedAt": "2026-09-30T07:00:00.000Z"
+      },
+      {
+        "title": "¿Qué necesita un emprendedor para hacer crecer su negocio en el Perú? - El Comercio Perú",
+        "summary": "¿Qué necesita un emprendedor para hacer crecer su negocio en el Perú? &nbsp;&nbsp; El Comercio Perú",
+        "source": "El Comercio Perú",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUzdvYWJIdWZBNDhlVFBoU3VJUy1OaVA1bWowMGVGUUdVUllmMWVEbF9TbkZ6bnRzaU13czN1ZnNuSzdXYU1zWElWbjVRRVlEVnBBQlhWT0R4YVRKYkJmU2Q5ZFk3V3ZOTGhESmhEU2tXbDNmZHVqeERTcnBreElnQVNTMGRpRDVqVzRfQ0FhSkVydVpXQVRMLWl2TTVrZEExbEo1aGxfX3NPNmo1aVhvb0ZvcTBfZ0E2RnEyR0RZQ3NkTExJR09iV0g2N0lHWmJ5UkNCOHhmNGlUWDNNVFl0a1pUMDNBMDdES2NNU0V6bGxyUGhnU2NVYWRCQdIBjwJBVV95cUxON3R1b0k3a2M2TE8yZXVKUTFVM2xLMTNGRzFrN25PNGR5cVRWNi1RY3dDc0hmZW5PcHUzVldjOVlaOXk5RlE2d0QyVlF3TTZ3UzVBdERTSzg4QVFkZWk0b3B3dU9ISjdId3QzX1FYNGFyT1FISUVILUhnREJFdkJYMWNJR3RDX1k1YXJxNllWMnFKQ3MxMGdjX0RjQUdmVFF5T0VBTnlEWG9GZC1kVXliSFlVVG5oSzAxbkNpUHVfN2hPaWZSTG9JZS1vSTljN2R4RlZocEEycmt4MzczdGNYSmFiWmJVSW5RNEliRi1vMDk2NXNDMERfQmJRcHpQTlVLQ3d2UWg3VTdUUG9TeENR?oc=5",
+        "publishedAt": "2026-09-29T07:00:00.000Z"
       }
     ],
     "ideas": [
@@ -296,6 +239,20 @@
     ],
     "ia": [
       {
+        "title": "Tecnología e IA en 2027: cinco tendencias que priorizarán las empresas peruanas - Serperuano",
+        "summary": "Tecnología e IA en 2027: cinco tendencias que priorizarán las empresas peruanas &nbsp;&nbsp; Serperuano",
+        "source": "Serperuano",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObG5yY3h6Q1BVN21paVdpWTdPbHJ4b0RsNEFUeEl6YUtzeDRZY0ZSTzJPb0dBczFFVzRpd0lyQW5pVjVibHoyZVJqVkxrS1kzM0dVRTdFaDkzd2o3elpQaHVZTUZzXzB2VGk2YVVkN0c5bExuVFZYWFJrR1V3QzlHanJHU0FuNVBJd25LQ09Mc3RhTjNiVlhZcU9oTzhxMHY3TV93TWlDdURGcm1ubTVZ?oc=5",
+        "publishedAt": "2026-12-21T21:59:00.000Z"
+      },
+      {
+        "title": "Peruano crea startup de inteligencia artificial que automatiza llamadas de empresas con agentes de voz - La República",
+        "summary": "Peruano crea startup de inteligencia artificial que automatiza llamadas de empresas con agentes de voz &nbsp;&nbsp; La República",
+        "source": "La República",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQM2tBSDBST2VKdUJpNm12NFh6dXdSdWx3RFk5WWswejA0QVppNEZwbDZUSk9tcjRoaEFMOVVKMDhUZndVTWZvZk1lTXRWdld5WjA2RXhtekNjRFZEQnBSZVJXQTJwNG1hejduZHVGcXRWblNDcHJwOGxFUjhBOE1jblRPX2NKUEhWNF8tRTZhdkViOUVHQVRycVc5aEE4NEFPNXhkNGNCLUI0Q0Z3NFRTWFlfUGhZS01LSk1kNTBmY1pSWnZuLWNSRDdNRUlHWnNqSlhIejI2YmVHYVh2LTNqbzgyNHJ2WnpydHFibU5QeWYxWkxo?oc=5",
+        "publishedAt": "2026-12-21T21:18:55.000Z"
+      },
+      {
         "title": "Centros de datos en el Perú: ¿estamos preparados para la creciente demanda de inteligencia artificial y conectividad? - lacamara.pe",
         "summary": "Centros de datos en el Perú: ¿estamos preparados para la creciente demanda de inteligencia artificial y conectividad? &nbsp;&nbsp; lacamara.pe",
         "source": "lacamara.pe",
@@ -317,13 +274,6 @@
         "publishedAt": "2026-12-18T16:33:58.000Z"
       },
       {
-        "title": "La IA no reemplaza al profesor: sin orientación, los alumnos no pueden sacarle el máximo provecho - tvperu.gob.pe",
-        "summary": "La IA no reemplaza al profesor: sin orientación, los alumnos no pueden sacarle el máximo provecho &nbsp;&nbsp; tvperu.gob.pe",
-        "source": "tvperu.gob.pe",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0hIX1k2b1F4RGlNMGlwR0U0UnJRTlNLRnZCRlRHeVFDM1JmUFN6X3BFN1N6cXZQSEJzRTlkc2F6NzB3MUdieHdFLWlMQm1aOHU3bnRvRDVvakpiNnZJVVJPSGlVLUx2bjJaaUplVkhZbDZocS15ODNJNEJnZ2c5UXl1bkpZdkZFY2lvSHc3Z0hoaXktaTlIdG5fT0JDOXVLMXhyTTM2Z0xERTdzSktTLU1PaDkxOVBkOG8wN0RaOWZjalk?oc=5",
-        "publishedAt": "2026-12-17T23:00:00.000Z"
-      },
-      {
         "title": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para pr",
         "summary": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para preparar a los jóvenes ante las nuevas demandas del mercado laboral. Asimismo, planteó implementar un plan piloto en una institución educativa",
         "source": "Facebook",
@@ -343,13 +293,6 @@
         "source": "AgroLatam",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSFdzOVNpeS1CcVNSeGk4ekJuSkxrX3ZUakhJbVNZX1FraUFvX0p5a1ZPV3J1NVgzX0x2c09Lc3JhLXdvNk1PVTJ6ZldzdEhORF9xcjk4NmJ1WHhheVlEeV84N0JfN2pBMTRjaVQ4cHlqYzk2MUJBakdkTU1qcTdjWjg4NUF6bExXdjlvR1NDd1BTbExoaEdHcXlQQ0RRbnZDZXZZc0hhWTZja2lMdmZFaVl3T2ctMnJxbVJ4RlBEYmlYZW5LV05hVXdBWFFFX05FZWlET3lR?oc=5",
         "publishedAt": "2026-12-15T21:10:54.000Z"
-      },
-      {
-        "title": "Inteligencia artificial contra el dengue: así buscan científicos peruanos impedir que el virus se reproduzca - La República",
-        "summary": "Inteligencia artificial contra el dengue: así buscan científicos peruanos impedir que el virus se reproduzca &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOT2w5MFRPejhkNjZNblFiY2ZEeElTendTMDlsS2dCWnM2X0cwT0IzZGwxbTZ2WGU0SkNnYWd4N1U1akZUZ202YWRNUVR4eWFxYUJ0a0lBVFE3UWp5V0gzQTBHOUJob3ZuakpjellxQlNSSnBubFZtVG9LRGpNSnVmV1E3dEFKUDFOZDl5RkdWcEtxNWVrYXRFMjBEYnlOQ1E4bm9QNDR2bDB6UHpORDBxTkxQT2RnYXFodFVYSHl2TThSWFNEd3ZtRm0tSmlLdFZwWTgwRTQ0R2VXdE9MN3hlVk1YQTFfOHNDQXBra3NzZERkeFZMSGh1RUdPTWNZWlhUNFh1WDhqQlJjMTA0WXBxNml1TDc4MmM?oc=5",
-        "publishedAt": "2026-12-15T18:01:19.000Z"
       }
     ],
     "tendencias": [
@@ -433,6 +376,13 @@
         "publishedAt": "2026-12-10T08:00:00.000Z"
       },
       {
+        "title": "🔴🔵Dolor en la farándula peruana: fallece Jim Maelo tras permanecer varios días internado en UCI👇 - Facebook",
+        "summary": "🔴🔵Dolor en la farándula peruana: fallece Jim Maelo tras permanecer varios días internado en UCI👇 &nbsp;&nbsp; Facebook",
+        "source": "Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSDdBaU9OczNqNXlTN0djaHVuMjgxdXpVNlpzMmxzSG45WXdIb1FkRnQ5UGhUV2VnVFk4ak9CbHdYclYzVW9yd3ZMRVhDS3BmRDVkSEFUMDJfazJyV0lWTGU1VzNXQ3l5dHF6REkwRThLMzhGZndNNk1qZlk5WG1VTDBZakdTVUJSdmlYT0M0R2RvbGNmMDlDalhoVFNPZjB0YkFDNG80VHJuWWxqdnZUMFEtRmJnYlRnRDBkdXktQ2ZETXYyNDFGSzVSbGxlVVdNcG9hYWV1UEh1SDdhcEl6LWg3UTYxZ3FRSTY0?oc=5",
+        "publishedAt": "2026-12-08T08:00:00.000Z"
+      },
+      {
         "title": "Entretenimiento online: cómo la tecnología está transformando las experiencias digitales en Perú - El Men",
         "summary": "Entretenimiento online: cómo la tecnología está transformando las experiencias digitales en Perú &nbsp;&nbsp; El Men",
         "source": "El Men",
@@ -445,13 +395,6 @@
         "source": "Trome.com",
         "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSEstT2tDMnBuZDRXd01zVlZhV3JNTWh5blV3eXdVaGVDUmt4YmpFWElEVHVwQjJjcnF3LWJYMnVqenBhX3dsUzczU2xwUl83U1hxZXVsd1c1Rm5pMktCVW5vRkU4RUladzN4NXBrc2ZydjQtdW1EUm0yT2hvdE8tcHRmLUFYUEdqUHdnZGZ4WUZCV1JWMF9jb0xRdWpNX2ZiMGVYbWdxeUR3cEx6RkE1ZU0wX1BYUW9HUGp5Y0stSTFBa3dsZThjMU5TbDBLcWVlMTdmSWRTdktJZUluRFRJZEUyRGFtTDlsd1HSAf4BQVVfeXFMTVhpUFprMVd5Yi10UTBEU2FFckY4MlNTNHRCa0g1NERLSFBWMG5USlpYSUowZ2J3UERTRE5hZmNrWWJLQWRjeGhEaEJ1ZlZ4TkhaT18yY2NWSmx4M2JJUklhTXU0QVFPOF91a2lVaEhIbXJFaG9LQmFWS1U0VGtWWi0yTFdBNlFBVEZVakw3NzFiNlhaLW9MNjBYOUhRdFRVeWpnS0pESDB4YUliU2dndzVieVlKVVB6SU56LUxGaXN0TWtaQmNwMXQ0SjAtYThKdzJVanNiczY5RmkxRVdHUDA2QzctRWtPSVJMdDZXTk13ZVRwVks3d2FnZlZxSWc?oc=5",
         "publishedAt": "2026-12-07T08:00:00.000Z"
-      },
-      {
-        "title": "¡Orgullo peruano! Camila Domínguez conquista Colombia y se corona Miss Teen Supreme 2026 - Trome.com",
-        "summary": "¡Orgullo peruano! Camila Domínguez conquista Colombia y se corona Miss Teen Supreme 2026 &nbsp;&nbsp; Trome.com",
-        "source": "Trome.com",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdEU5bEtFdy1mSXNjajRkS1hhdkN4NjRsVkQ4dC1hZDY1alZaY3daMjBlYWZscVZvVEdvNDhuYl9VYThScFhlS2xmTTgyWFNJUjRTRFRNcFVTZ1ZLRk5fR29oVk50WmVqLTN1aVk1OEgta0NfWEN3c1NiX2l1LWdZOEJRVUdKMTBtamF3Q3U1d3UtNnhXRmlKdG4wQXM4WDRUVENXaGZFbkMxQjBlLUEwUWFnNNIBxwFBVV95cUxQeWxmMXlVMFNRYjZsTV83Uk5VbkdfTTE4NUJZcXVGcDV2T1FxTXZ4ZmIycWdxVjNRU0I1SDNVdGZWYlhzdmNCaGdhdTFmVUtxMzhKMVdldFlEeURuLVhkejlxRnZRS1lLZXVuRGh6M3NYQ2RfVkMtRFB5aWl6YVF5X3BUa2xmU2lIczNic1h4VTRNeGlYek5SNzVNX0F2bHVfRGdJNnAwakxpMEdvaHFYUzBmUHRFRUxGXzJNQWFSX1p1aW1BMjlJ?oc=5",
-        "publishedAt": "2026-12-01T08:00:00.000Z"
       },
       {
         "title": "Un reality de adultos mayores, un concurso para Corazón Serrano y más: América anuncia sus nuevos programas y los espacios que seguirán en 2027 - Infobae",
@@ -469,6 +412,13 @@
       }
     ],
     "cultura": [
+      {
+        "title": "Agenda cultural en Lima del 11 al 18 de diciembre: conciertos, teatro y ferias navideñas - Infobae",
+        "summary": "Agenda cultural en Lima del 11 al 18 de diciembre: conciertos, teatro y ferias navideñas &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWHhDQkJFd1drVGJYdUN3am5LM0lENHRWbjQwLVg5RDlmLVpLSlJDbWhETW53VGgyYmpLUmNhMlRzRXJya0RtX1dyTnc2WnhyUW1GM1NvVDYzZ3FEaEpNd0I0am5mVjFTVjQtMDFaVTdDM1ExUmxMT3BfTVJBUlVMS1ktdzlUMlpUOTFLTjdJNHQ2WWxCY0hxcGlCbGF5MkwtV3NObjM3OFNqejlaQnBxV0VCWEpFQTNsNGNEUGN5UmhvZUFSX3fSAeABQVVfeXFMTkJmMzljVF94bkJFemgzTnFJZXFhejUwMjlDckJYQW5NcEFLYzhvVEJTREJUb1NiV1NaT3FhRUFIY1otODNMWWo0WlR5bDFqSEkxWi15dlRsX3BYM0VkS0FuSTIxS250c1NZNTcyeERnbGgyZEwwU01QR0FjNGZNdmNlZjZ5RkY5Y09aTGJsOGFqS1RRRnlnMkVnVFJMZDVXMzF2ZEFjWFRjX3c4S3FuNGx6anRwVGVsVnlLaWR3eWdHdThWQ1g1SnIyRlVYUUFyNjBLbktOMlViSTFkV05uRi0?oc=5",
+        "publishedAt": "2026-12-11T08:00:00.000Z"
+      },
       {
         "title": "Marissi Campos inaugura nuevo espacio en Lima y consolida su proyección internacional - Serperuano",
         "summary": "Marissi Campos inaugura nuevo espacio en Lima y consolida su proyección internacional &nbsp;&nbsp; Serperuano",
@@ -517,13 +467,6 @@
         "source": "tvperu.gob.pe",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSlgyQTlFOTA4WTBFaUozWWt1Y2VyZXNkZWdPNjRjalRPLXVUdF9pYzEwdDBkNjIycFE5YmhOQ0ZBekdQZEg2RkJDZFVFZnpsT2pzS05lTGFoUE00MTB2TUtVWThLVUdWRFNienRsWnNRWXh6ZEJvTncyWXRVZHZlNkUxZVo4R0tGU2QxN25HcUxISVYyVTFqbnM1UjRvZHhrQzZMdmNSUXl0MEczUTE0dVJJaTI0VHdGeGc?oc=5",
         "publishedAt": "2026-10-27T23:01:47.000Z"
-      },
-      {
-        "title": "31 Minutos llega a Lima con “Radio Guaripolo Tour 2026”: humor, música y canciones que ya son parte de la cultura pop - Blog Joinnus",
-        "summary": "31 Minutos llega a Lima con “Radio Guaripolo Tour 2026”: humor, música y canciones que ya son parte de la cultura pop &nbsp;&nbsp; Blog Joinnus",
-        "source": "Blog Joinnus",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYnVpRFk0NGJFekRIb01OR3E0ZlM3ZVFlWmcyZmdKVThzdUlSejRReF93bV9YVGtCRzVjOTMybjZCWDZCT1RkWFROUmxWZkhnbk9uRGMzajNmU2RFMFd1clJuVGpOTGFlXzctXzJ0aGxkNlc4aV83X2t0aUlMeWh3SG45c0hFVS1RWUs0YzR4aUhOS0NYcnFQdEZ5UmphZkx4SHJoYmZGanpJdkdDTVFEaUxPZFl1RTQwYW5JcFNJMmp3UGFQd3ViLVhjd1RBaXExSEFjdDNB?oc=5",
-        "publishedAt": "2026-10-19T07:00:00.000Z"
       }
     ]
   },
@@ -532,8 +475,8 @@
     {
       "id": "politica",
       "label": "Política",
-      "ok": true,
-      "items": 8
+      "ok": false,
+      "error": "HTTP 429"
     },
     {
       "id": "economia",
