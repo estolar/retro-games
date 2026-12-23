@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T23:42:24.422Z",
+  "generatedAt": "2026-12-23T05:09:11.100Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "topics": {
@@ -64,6 +64,20 @@
     ],
     "economia": [
       {
+        "title": "Empresas afectadas por el fenómeno El Niño podrán postergar el pago de impuestos y reprogramar sus créditos - Infobae",
+        "summary": "Empresas afectadas por el fenómeno El Niño podrán postergar el pago de impuestos y reprogramar sus créditos &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTTJ3M01FdDV1bTFYRXhQTUl5R2pvSFZoYlFycER3VjlIY0RHbVl3LTJOam1VVl9tMENEYkt1SWtiUFhqRGo4UFJIeHV3VmRHSzJMLVBlZVZ5c3dMTFB1X21SbEZBWERBMlItR3ZTU1Myb1VIMjNnLU5RSVdCcXUyWTYwX1hXaE1ZOFZWRGZtMm9sYjh5dGJCVFBTaGxtbnU4UFN6ekY2ZF9HN045d0UzMEhBUUQwemZwVnMxa2VzTHFlLTg3OWZCa1FfZUpoaDlTQ3hsVDBEdE5MOHl0dzdwSmxn0gH8AUFVX3lxTFAxcGRKcVpoajluRWNqZ2NIYTBGdjRCRnhRMkxzcW5wemZJT2VsZzV1ZzNqcTc3V2preEt0QjFzY2xXcFNUeEZQX3lsRzA5dk1KNDBSR3dZd2dyU1lJWm5aSXpPckVReGk2ZUpMNFlfX2k4cW1LbHdRajl5XzU5YkJuakZhdkRYYUdVWEJrNUZFQzY5M2F6OGxBUXQxSWFSV0NuWXd6bXgxQWJYTmxVYjJVcld2NllNdzhrLVNhRmNldHEwOFR3UWhBYTE3Y1RPZDliSThMa3FKU2YwZnMyYUN0ZmNtWndCcC1HVnBNdU1aTE9FMFlFM1ozM1lDYg?oc=5",
+        "publishedAt": "2026-12-23T01:34:00.000Z"
+      },
+      {
+        "title": "MEF proyecta fuerte repunte de la economía peruana desde mayo de 2027 - Agencia Andina",
+        "summary": "MEF proyecta fuerte repunte de la economía peruana desde mayo de 2027 &nbsp;&nbsp; Agencia Andina",
+        "source": "Agencia Andina",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOHFDaGlxcFZUNzVOUWdnWnhwdEExcktiN2lhWkpsUmt0NlpKc0daM0RVWjZmdTNNZF9QajJPeXpQZWt3MHg5dGo3cnQyWDI5d3FKbVJNMDl1cTFLZmh2TDZJa05PbmZMZ0FDR2h2bUVnQVNEZXZYbVRQalB4Z3pERFFoLW5hS2g2VUkybzV3UVl4ZzZ1b0JuS1JMOW91RXhMeUV5aGI4RnRIQmNOUU5J?oc=5",
+        "publishedAt": "2026-12-22T22:26:05.000Z"
+      },
+      {
         "title": "El Niño en Perú: el ministro de Economía advierte por 100 días críticos y pérdida de 1,2 puntos del PBI - EL PAÍS Uruguay",
         "summary": "El Niño en Perú: el ministro de Economía advierte por 100 días críticos y pérdida de 1,2 puntos del PBI &nbsp;&nbsp; EL PAÍS Uruguay",
         "source": "EL PAÍS Uruguay",
@@ -71,11 +85,11 @@
         "publishedAt": "2026-12-22T22:01:42.000Z"
       },
       {
-        "title": "Perú supera a Italia en consumo de panetón: receta es originaria de Milán y los peruanos comen 1,1 kg. per cápita - Infobae",
-        "summary": "Perú supera a Italia en consumo de panetón: receta es originaria de Milán y los peruanos comen 1,1 kg. per cápita &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNWpSbEFDd0k1N2VBSVpHWHRuVktDdWNnVjdDRGFBUTdCSS01MUZlc052dGp4R3hrMkNGMXNUZ2plNmllSF9hYUF5dFhQZnlHeVlicUsxUUNVV3Njd1N1dGZPWlplM2hybjVHUDRpaF8ybllEZHYwaXI1NDNIeTZjbHMxdlBRazU4U0tUM1gtS2wyLVkycE5VUXdpaU1TSFB3UHEwcWNKWGpLNjg5YVRlMnZiM2dZeDJBRmZTb2ZYZ0N6R09aNWZCQ2RLMlUtX2ZTRjNDU0hnSlJCWnA5TVZtMG5VNDExZ9IBgAJBVV95cUxNSmZ3ei1WWGJTbTUydlpaM1dwaHc2R2pqZGcwSTNick9hbGNsOWhQVG9waEVyQ2cyU2pCcEZOMjJCQ3FtOGpFQzhDQWcxTGhlNDJkbnBOY3JOMldmTmVPX3c0QVo5M1E4WDJMdkhKaUs5X1YzdHlIOWJxcmJta0ViSERhVHNJT2ZOTXJUdGVvaGdkNW9LT3EyR3hZRnJDUjQ4R3A3bi05a1QwNmxOM2tXcThUaVFyQmo3SFdRS2pjUWlZaWgzUHpBdHVrMk5YdlVWclktM2VMMTNwT2ZwcHN1aXVMaGVYVHJJVnpaVGs5aWxQamI2MUp4a1UwSURNU1U0?oc=5",
-        "publishedAt": "2026-12-22T21:52:00.000Z"
+        "title": "Economía peruana: El Niño restaría 2,7 puntos al PBI durante 2026 y 2027, según el MEF - Perú Retail",
+        "summary": "Economía peruana: El Niño restaría 2,7 puntos al PBI durante 2026 y 2027, según el MEF &nbsp;&nbsp; Perú Retail",
+        "source": "Perú Retail",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejJDcDlPdW1UWVJaZl9xRjdrRlNOejBJWTJSY1hYQndMOVBMRk01Qmp1ZFJGeTlFNTV0aHIwOWdNcXA1UnBTWXVfc28tTjltd0pXajRJZ2EzLUV6S2lyLW10eTNwRXhBd1Z3U1FkNENOWkVzdzgyWkdGdkpjeDdGaUtyMG94MnBqaEhLZ1J5Zm1sN0JZZjBaaS1wVlpnbFZ4T3ZiUDFvMU44b2M3WXVuUDFB?oc=5",
+        "publishedAt": "2026-12-22T21:01:05.000Z"
       },
       {
         "title": "Bono de S/ 500 por Fenómeno El Niño: Midis confirma subsidio económico para familias damnificadas - Infobae",
@@ -92,13 +106,6 @@
         "publishedAt": "2026-12-22T19:47:51.000Z"
       },
       {
-        "title": "🔴🔵El ministro de Economía y Finanzas, Elmer Cuba, sostuvo que la economía peruana habría alcanzado un crecimiento de 4% este año si no hubiera sido afectada por el Fenómeno El Ni",
-        "summary": "🔴🔵El ministro de Economía y Finanzas, Elmer Cuba, sostuvo que la economía peruana habría alcanzado un crecimiento de 4% este año si no hubiera sido afectada por el Fenómeno El Niño. Asimismo, la autoridad descartó que el país atraviese actualmente un proceso de sobrecalentamiento económico. 🌐Más información en: exit",
-        "source": "Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYVliWmFiWUFlWGN3RXVCbDhlOUE3SU1EYXJNMUxzdEJRbnNKSGNBM2g1Y3cwakZQdkp6U3dtd3kyRzUwd3lLbUZnZUxvNmxLMldTVjVPcGJ1RnRVWnBmcU1kQ1Z3TkpKbmVVYk9XckVRRmQ4Nkh6ZjZKT1M2bkd0RjZ4a0ZHemFqV0p3QTlrUEpWdFRYNmp0RWdxbWVoQ0tLeWtGSUM2NDdGQWd0VkNjNzBKZHR4QWVtZFNfVFZIbHBzZnZ1MDNLR2d1ZXR6WVpzRHZ1WGVMaXFHX0xRNS14UzZmb2pLVldPMng0UQ?oc=5",
-        "publishedAt": "2026-12-22T19:31:52.000Z"
-      },
-      {
         "title": "MEF: en abril se espera fuerte rebote de economía con normalización de patrones de consumo - notiperú",
         "summary": "MEF: en abril se espera fuerte rebote de economía con normalización de patrones de consumo &nbsp;&nbsp; notiperú",
         "source": "notiperú",
@@ -106,18 +113,11 @@
         "publishedAt": "2026-12-22T19:01:36.000Z"
       },
       {
-        "title": "Perú y Corea del Sur fortalecen relaciones en defensa, economía, minerales y tecnología - ABC",
-        "summary": "Perú y Corea del Sur fortalecen relaciones en defensa, economía, minerales y tecnología &nbsp;&nbsp; ABC",
-        "source": "ABC",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSmhFZXBCc0RIRGpxZHNyc01DWVVZLUY0OGp2Y3ZnX2tmeGpIOGFsaENjdmJDbXlIbktFd29UZDFaR3lVR1BUX2hRaFhtTmxiN2V2bHh5dHhseWZtSkY4SzQyQ0M2VEVCLVhOcGxGcDc3Vm0tVDRWdmlhUDVtWHh2NXd0N0tuam9QMnc2YzEtdE8weTN3SlRJQVdsYkhIWVlPYV94aVhjSWlsQzVLUFE?oc=5",
-        "publishedAt": "2026-12-22T17:57:48.000Z"
-      },
-      {
-        "title": "MEF actualiza impacto de El Niño: restará 2,7 puntos a la economía peruana hasta el 2027, más que lo previsto por el BCR - RPP Noticias",
-        "summary": "MEF actualiza impacto de El Niño: restará 2,7 puntos a la economía peruana hasta el 2027, más que lo previsto por el BCR &nbsp;&nbsp; RPP Noticias",
-        "source": "RPP Noticias",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOT0tmT2o1RHlSelhicGVGdUEyNVZ3VmhIejRGeXB0cU4tTTJxbGxTM3l3ZGg3WTF3NjJjNFFBZ0lSREdWQXVPZmExbWZLdVBCdkQzS0RlMGhDXzlfSUhvUWVrR2R3b0xGcVVxaXhtNWN6UzBobEE3d1V0c1hUdFpQMlFwREszR1VGUU1RRFhCemk0RzZtcTh1MFZJS2NFSXNwTnVLUWFITXVEeFQzc3lwV19wc3poUDVYcl9HUktERU9ZV083TFNxUmx0OWNPS1NsNUd0SUw2ckRlQkMxaWJHejR0cGwyN3lHT3ZVQkpVWHc5eDdBQ081NGpn?oc=5",
-        "publishedAt": "2026-12-22T17:45:17.000Z"
+        "title": "Precio del dólar con alza hoy en Perú: Así cerró el tipo de cambio este 22 de diciembre - Infobae",
+        "summary": "Precio del dólar con alza hoy en Perú: Así cerró el tipo de cambio este 22 de diciembre &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT2IwcUlsaU9VRmlaQzU5MlRzb3BfdVdYRThEd3VuRjV0UWpXQV9TQmtUQjNLRWtPOVNBZDQ5S2lqZzhwWWJlUmVCQW0zdk1XSXluQmVwNzYwWnFaTHRac25MMkJLYTJjSGpoQUF2cDVfLUhnQ3RaNzFLdzN5YW5UdmpGUGc2ZDR3bXZEc3lXZXhjNEJSVDRvV2lyLU5BYXFvX3Mw0gG-AUFVX3lxTE44czl5UjdnLUg0RnBhU1NTX2xpNTF4STFMUDBmZS1qbEhJUUtBbE9BZlU2T1MtQy1UX2VpZ0VQUVNoaE9ZZkROeVd4ckZhbjZzdmp2V2ZzeFRrSG85NWp3QXh2NnFXZVRNam1ydjN5ODd1Wm8zOVlwWWJhSjlxWnhWeFVFM3FEUlg3TWR4OUxzVkFOcENOVjB3Vms2c3ZzQUl5VmYySFVnN3hoams2LU11ZHA3X1p5ZXAxUVFvd3c?oc=5",
+        "publishedAt": "2026-12-22T18:49:00.000Z"
       }
     ],
     "sociedad": [
@@ -187,6 +187,13 @@
         "publishedAt": "2026-12-17T01:48:41.000Z"
       },
       {
+        "title": "Emprendimiento silver: cinco formas de aprovechar la IA para hacer crecer sus negocios - Gestión",
+        "summary": "Emprendimiento silver: cinco formas de aprovechar la IA para hacer crecer sus negocios &nbsp;&nbsp; Gestión",
+        "source": "Gestión",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWDFlVmlNcU9PdDBlZTJUZlIyenU0RTdxU2RvbGFNcDFIRFdzTUJYdnRwRHNNYlZpNWpEd2RHTE4tZ0hXTm04TXFvOFM4REdTWldCbWVmUGNGNzU3bmR0Q2JhLXo4ZkM3MFNYUFpvWTkyMlNIcXV5S3hUSHRCRlJWS09PRWdxdWplSld5cVNUcHY4bkhIRXNVeGxmSFliUFRrWDVWRnN4SFd6YWlZdzhzQkNRWVByMjRjTzh1djIweDNmb2R6akVpbkpaTQ?oc=5",
+        "publishedAt": "2026-10-30T07:00:00.000Z"
+      },
+      {
         "title": "EE.UU. ofrece becas con todos los gastos pagados a emprendedores peruanos: postula hasta el 8 de noviembre - Infobae",
         "summary": "EE.UU. ofrece becas con todos los gastos pagados a emprendedores peruanos: postula hasta el 8 de noviembre &nbsp;&nbsp; Infobae",
         "source": "Infobae",
@@ -227,13 +234,6 @@
         "source": "Radio Oxigeno",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM2QxaWkwV1dtOGpYZzJpNVF2UWNRZVRCeGpRSFZaQ1FuUVFsUmQ0N1MxTjlDclluNUJDc1hTODhKMTZURjd5STZTemFxRXhMSDNoUEd2U0x5VEFqNlFFQ2s4QkJfeVVzcjAtZWNLTWNPQmpsd2VyeDRlSkpCT3doQVlnc0ViYzVRUHJCUjZ3XzFMUEJSSVZYVmw5ZldhVGdaV2xTUEdZdzJUMFVnR21MaHVRQ2tSU1lCdnVVbm1Hc0x6U1U?oc=5",
         "publishedAt": "2026-09-30T07:00:00.000Z"
-      },
-      {
-        "title": "¿Qué necesita un emprendedor para hacer crecer su negocio en el Perú? - El Comercio Perú",
-        "summary": "¿Qué necesita un emprendedor para hacer crecer su negocio en el Perú? &nbsp;&nbsp; El Comercio Perú",
-        "source": "El Comercio Perú",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUzdvYWJIdWZBNDhlVFBoU3VJUy1OaVA1bWowMGVGUUdVUllmMWVEbF9TbkZ6bnRzaU13czN1ZnNuSzdXYU1zWElWbjVRRVlEVnBBQlhWT0R4YVRKYkJmU2Q5ZFk3V3ZOTGhESmhEU2tXbDNmZHVqeERTcnBreElnQVNTMGRpRDVqVzRfQ0FhSkVydVpXQVRMLWl2TTVrZEExbEo1aGxfX3NPNmo1aVhvb0ZvcTBfZ0E2RnEyR0RZQ3NkTExJR09iV0g2N0lHWmJ5UkNCOHhmNGlUWDNNVFl0a1pUMDNBMDdES2NNU0V6bGxyUGhnU2NVYWRCQdIBjwJBVV95cUxON3R1b0k3a2M2TE8yZXVKUTFVM2xLMTNGRzFrN25PNGR5cVRWNi1RY3dDc0hmZW5PcHUzVldjOVlaOXk5RlE2d0QyVlF3TTZ3UzVBdERTSzg4QVFkZWk0b3B3dU9ISjdId3QzX1FYNGFyT1FISUVILUhnREJFdkJYMWNJR3RDX1k1YXJxNllWMnFKQ3MxMGdjX0RjQUdmVFF5T0VBTnlEWG9GZC1kVXliSFlVVG5oSzAxbkNpUHVfN2hPaWZSTG9JZS1vSTljN2R4RlZocEEycmt4MzczdGNYSmFiWmJVSW5RNEliRi1vMDk2NXNDMERfQmJRcHpQTlVLQ3d2UWg3VTdUUG9TeENR?oc=5",
-        "publishedAt": "2026-09-29T07:00:00.000Z"
       }
     ],
     "ideas": [
@@ -296,6 +296,13 @@
     ],
     "ia": [
       {
+        "title": "IA y trabajo: el reto de las empresas peruanas es capacitar, no solo automatizar - Serperuano",
+        "summary": "IA y trabajo: el reto de las empresas peruanas es capacitar, no solo automatizar &nbsp;&nbsp; Serperuano",
+        "source": "Serperuano",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU3NOcXhieUoxN2tMWWhCeFJPODF5bGtpSGMwZDFGd2E5eW9aM29fa2VIbWVtRjNyYnAyZXdnZGppZVJvVVhseWVrVk9aNU5Sa3cyZmYxVktxNGt4ZTlkVjhXX29xRm9CRHVwVmtlRGg1azlPRGNsSUpjakdHQlFOQzd5a0VJUzh0RWJzRWktQ2pzUzV4ZHp6WDlmdThIYkUwRE0ydXFhUk9YZnVVd3Vj?oc=5",
+        "publishedAt": "2026-12-22T20:15:03.000Z"
+      },
+      {
         "title": "Drones, videojuegos y lentes con IA destacan entre los regalos tecnológicos de esta Navidad: ¿qué otros productos buscan los peruanos? - RPP Noticias",
         "summary": "Drones, videojuegos y lentes con IA destacan entre los regalos tecnológicos de esta Navidad: ¿qué otros productos buscan los peruanos? &nbsp;&nbsp; RPP Noticias",
         "source": "RPP Noticias",
@@ -343,13 +350,6 @@
         "source": "Facebook",
         "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZi1oRGJaTDdvOHJrMmwwUTh2a29RREhEbVREcGluc0FBVmxuLUt0TUFkTjNzdDZHUndqYk1CUkVUS3lBUnNLR2RLUUgzRjF6dEpKX3BaazB6NXpSanNXajlHTS1odmRBQmkyUlFOY21XaVhkQTVBTmM3eVB2eHowaEw1ck9lQXA0YXlqLTdVOVp2VERCVk1DSHpiNXV6NFBjd3llQ0VqQ2JTWTdKc1lMdi1YRTJNaktHUTZkYkk4MjVGX0I2MF90SEtOVmJkTjZxdmwzTEdITlF1MS1vQ004S3p3U1JEeU9R?oc=5",
         "publishedAt": "2026-12-16T16:07:45.000Z"
-      },
-      {
-        "title": "Inteligencia artificial en Perú: ¿qué sectores tienen mayor potencial para aprovechar esta tecnología? - El Peruano",
-        "summary": "Inteligencia artificial en Perú: ¿qué sectores tienen mayor potencial para aprovechar esta tecnología? &nbsp;&nbsp; El Peruano",
-        "source": "El Peruano",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVDZjSC1DV2lIUzUzbEdwTTlJM2pKSjMxVUxsOTIxVHBPTFFrTERQVFgwUWIwUUN3aE9MTEdZQTJ0YS11SFFwZ3QtVVF3S094bEpaZ1pDS3hhbFc3R3FLR2JGTUtxVXI2eUEwQVdaZDFFanZXNlhsNUItTDc1N2Q3TlhLRVcwWEhXaHhuNEhobV9OT1JUVFcwUWplalZvejVyTDViaDdKNEdiUHJIRHNqY2RYZTNjUUZvQlpZc3NnMEh2QVBsdFlZZldmTWNZcDlq?oc=5",
-        "publishedAt": "2026-12-16T10:00:00.000Z"
       }
     ],
     "tendencias": [
@@ -468,64 +468,7 @@
         "publishedAt": "2026-11-19T08:00:00.000Z"
       }
     ],
-    "cultura": [
-      {
-        "title": "Agenda cultural en Lima del 11 al 18 de diciembre: conciertos, teatro y ferias navideñas - Infobae",
-        "summary": "Agenda cultural en Lima del 11 al 18 de diciembre: conciertos, teatro y ferias navideñas &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWHhDQkJFd1drVGJYdUN3am5LM0lENHRWbjQwLVg5RDlmLVpLSlJDbWhETW53VGgyYmpLUmNhMlRzRXJya0RtX1dyTnc2WnhyUW1GM1NvVDYzZ3FEaEpNd0I0am5mVjFTVjQtMDFaVTdDM1ExUmxMT3BfTVJBUlVMS1ktdzlUMlpUOTFLTjdJNHQ2WWxCY0hxcGlCbGF5MkwtV3NObjM3OFNqejlaQnBxV0VCWEpFQTNsNGNEUGN5UmhvZUFSX3fSAeABQVVfeXFMTkJmMzljVF94bkJFemgzTnFJZXFhejUwMjlDckJYQW5NcEFLYzhvVEJTREJUb1NiV1NaT3FhRUFIY1otODNMWWo0WlR5bDFqSEkxWi15dlRsX3BYM0VkS0FuSTIxS250c1NZNTcyeERnbGgyZEwwU01QR0FjNGZNdmNlZjZ5RkY5Y09aTGJsOGFqS1RRRnlnMkVnVFJMZDVXMzF2ZEFjWFRjX3c4S3FuNGx6anRwVGVsVnlLaWR3eWdHdThWQ1g1SnIyRlVYUUFyNjBLbktOMlViSTFkV05uRi0?oc=5",
-        "publishedAt": "2026-12-11T08:00:00.000Z"
-      },
-      {
-        "title": "Marissi Campos inaugura nuevo espacio en Lima y consolida su proyección internacional - Serperuano",
-        "summary": "Marissi Campos inaugura nuevo espacio en Lima y consolida su proyección internacional &nbsp;&nbsp; Serperuano",
-        "source": "Serperuano",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRDhHUlpCZjdFSWJnWWNnUmI2dWx2TmtkdURrOXdYWEx5RFFlcE1CU1NLU0M5dndXQ2NxdHA5WGZRNE5VMzRsNlNOeW9CY1lDN19RUzU0SDJ1VTFyYWZUMEpBcm9TRWNMT2dvX0xqd0lfVHN4cG1hc0l2NnJ2QnJ5V0E4Nk5RZFZrejZleE1vZHhnT1ZPVTY3ZGRpaE90cnZneG5UcWN3Vjl2S3JRNFRHalRUYThUUFpx?oc=5",
-        "publishedAt": "2026-12-09T08:00:00.000Z"
-      },
-      {
-        "title": "Candelaria en Lima: pese a cancelación de evento, titular de la Federación Regional de Folklore y Cultura de Puno fue ratificado - RPP Noticias",
-        "summary": "Candelaria en Lima: pese a cancelación de evento, titular de la Federación Regional de Folklore y Cultura de Puno fue ratificado &nbsp;&nbsp; RPP Noticias",
-        "source": "RPP Noticias",
-        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPbjUwbmgyanpGWHE4ZVBwdFN5bG96Rzh4dzlNb3dOclNZWlBOTlFtTTBKNUNzNDBYZk44Rk1mWFJqTUdmT01ZdWRmTUdiank5U29ReFBoMGt3bnBZZGtKYUc2QmFGNkVQR1dkdTlUN2dRRlp4YjhRQjZZUzdPTVh1V2w0aVhDUmFJUUk3U3lPNHg0N21ocXZ1a2F1aHZGbm1JNXhuTll4WFk2STI2amsyZTdQZGpxQlJoNktIOVo1MUFPRHZRUzEycWpaekdUZjl6X3pvUVlMMmRzRS1GckRkMmdDYnJhem96dkh3blZqTTVVV21Yd082VFB4MF9uMGx6bnI2SnpKOXg?oc=5",
-        "publishedAt": "2026-11-28T08:00:00.000Z"
-      },
-      {
-        "title": "Lima recibe por undécima vez a la Expo Argentina con rock, cumbia, parrillas y mascotas bienvenidas - Infobae",
-        "summary": "Lima recibe por undécima vez a la Expo Argentina con rock, cumbia, parrillas y mascotas bienvenidas &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORC1Tak45QWU3UExsNHVkbDJJREFwbjRQbzlnenZ4bUdzU2tuQWN1dFFXRUtOV0w3eVVRSXlSLWlwRi1zeEdTZTd3czRYRk5waldUbkRUODNTWTZiTURldkRrcElucW9UdGNOdHM5S3JmNThxb0htTWNWNzluc2dCS0l4QnMzTm5BdXJSdXQ5a3UtVGF1bWNaa2R5d2MxcklBX0tjNnB1Z3ZrTFFqamVJYndxR0NTR1dneEhzTVlVQjQ2emhKeTh3akpVRWJaS3FWS1ZiS9IB7wFBVV95cUxNYXJBREpRQTNoX3FTVmJDLS05ZV9OMzdINm1nMmptdDdHamE1RWRjckhkOGpVdnZhOVZhbkJmX3dKbFhMdm5Gc1JERm0yNHhXSGZtNDlPcTc5NURMRVZpSHZNU3VDYlhsOVBsYnYxQzVxdHl0UEFWc3F0b2NDREpzU09sTlNoOE1YaWxMd3c3RzJqZy1CN01zdnFLazJZZlZEU1p6cG9VNEVjOVZrRWlvRzVndFhLeFdScE4tZjI5a3hoN1IzeXNxdTkyTmJNSF95dEJWSFphZXdaby1FaVNqUWxqWlVWM19mUUNDZjdEUQ?oc=5",
-        "publishedAt": "2026-11-23T08:00:00.000Z"
-      },
-      {
-        "title": "Municipalidad de Lima: evento de la Virgen de la Candelaria en el Estadio Nacional no tenía autorización municipal ni permisos del Mininter - Infobae",
-        "summary": "Municipalidad de Lima: evento de la Virgen de la Candelaria en el Estadio Nacional no tenía autorización municipal ni permisos del Mininter &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNWkFEV1hUUzZrWW1pQVN5M2FzYXRaWjRURlZqWktVY005RFNQLVhkMmxIWEJYRU1RQ0NpTlZVSkpGTm80ZDcyM1l1cDlmVUJvdUdTX1JJNXdqV3NpRTJkNmZGS0FBNS1xN3BETnJhR3hzT0VLWXZsTzdSN1RmWThKeFB0NXB0aG5YYVhFSkNUa25nX1Q3Vy12U3JtX1RHQ1d0emRoRVVYSHBUT1VQQXZPSGtXb2Q0X0xWRFN6MEZhV2dXdlFwOEZ3WU9TMkZrUDVWN2xBb0VOR2gzSXRfQ0pjZndwRGVFd1lYRl9PRGtnYkNoblVBMWhMMHg1dFNYaVM4QnN4b1BMem50R3PSAaYCQVVfeXFMTU51NEo1V3NIMzRKaUlKQnpRcWFyM25mMUhaN3BmUEtwVjE4YnY2VFF6STROZWplbGllTXhZLWFlN0JUdHlJbWlMVjh5dVBXdjRvalNFNzZvZjJlZXRRc2VGY1lSblZfMzF3Mjd0a05nTmZBUjRmZnUzbFA5NmtIczgxX3NCWkVBYUk1V2xVbGhOR3NMOUc3RWpmQUsxUDJpNkJFR0FSR0ZWaG9HVG5XV05ndzJTbjE5cFhxQWd6Q2x4S2xNcWl3Qkk1ekxxbC00VF9zdVJxOUJyZ3BFbkVnMTBrSm1tQXlleTVtQ1o3eGtEcXpfc2pZb1RORm1xQkdxdHRyQ3lJalRuQy1KTlE4VzUwUFUzcmNsVV92NlBnNHhfMGk5bDFR?oc=5",
-        "publishedAt": "2026-11-22T08:00:00.000Z"
-      },
-      {
-        "title": "Cancelación de la Candelaria 2027 en Lima: dirigente puneño denuncia presiones para contratar productora y acusa presunto trato discriminatorio - Infobae",
-        "summary": "Cancelación de la Candelaria 2027 en Lima: dirigente puneño denuncia presiones para contratar productora y acusa presunto trato discriminatorio &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQTlltRloxVHVhMHJXcU94RTR6NWVBOGNEdHNPU1llazlCYnd4cFVBUExwOF9kQlMwTDBEVXI3bm45Ym5GQllEQkNLLUNGV2RBUFhfd0JYWEhKVHZWTVlXSkxWY2FDNzU0N25xOC05X004Z2NkNzQ3SVBHSHE0SE1GdXBuaDREb2xEdTgzWFpvb1BXSWM3VVpVZUJseFdWUTdKaUxBZzAwT0lwMDdPT0tpbUt1d3pUcmoyUU5hX3dxM1F4eVEydWNHUndfMVVRMVJ1YkptSjdjVDJXOVVfeGl2cWFRSFNRYkI5Vjk1dXM4UlB6VFgyU05QWHJtTHR5VEtoWG9xZzhCWUFqR3B5NnRyZNIBqwJBVV95cUxNV2hCWUhEbElKQndEenducTF1QzlDckhLX1ZsYi1wQTZjNnZ2elRaU0NFZFFoaG5sRTZveWdwamZMTV9PSEJ3YWlLSHgwaTlzWXR6RDNGcTY4Wm9zX19kOGh5cWZIaHp0c3dqYW1qS3pHcDJ4NTRZOW5rRGJTX1FwYWl1ZmFLUTRjQVBwQmRLaFUybUt1c1EzeDFPakl5TmlNaVV2TUozRnlnWDdXSGU1NHVwLXZMZldoUktGX3hXeEM3blptbG40ekQyY2dfQ3RyaG95ZzJFOFhEMVhYem13SUU2YU9QQ0lxWHNMQ3MyV2V5bzNaN2JXU2pQc3VKZDJrUndhVTNfbWtmNmdyaGp1VjdhMFhrNjh6QWZOWXN6d1lqcUEteFVVQk1icw?oc=5",
-        "publishedAt": "2026-11-22T08:00:00.000Z"
-      },
-      {
-        "title": "Estación La Cultura del Metro cerrará este miércoles 11 de noviembre por actividad del papa León XIV - Infobae",
-        "summary": "Estación La Cultura del Metro cerrará este miércoles 11 de noviembre por actividad del papa León XIV &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdTNkd0ZBVmN4TmhTRHIxTGNQckZQaXpEMDJzYlM5SVhIaWVnMGlEemwwcFRwcUpCeTRyNzVkQm5KWEtPSTdMN0dtY3RvblBvNjNrMDVHc3NzcVBoT015YnZ2OFZULWdWTE84R011SU9iTmR4SmUzZjI3bk1QVlR2MGhpZjlDeE0tMVFObUxmbGZ5aEcwVHR6UFpfbHVlR1dNWm5YdVJWdVlYQWJPcHNLWFRxWFhXY05SREpHVTltRnBJWEHSAd4BQVVfeXFMUENPaTh4WVpFRDg1ZjFseGdlbThTY2RaREpJQVZRWkg3NWZwS2x4c0JiMGhCS2tndWtpa0pmZW1iOTZma3RtSHdSUTdpejdrZ3cwdGRvV0hRV1pFQ29wbm5COGZFcTB2WUtDbTczT1NNcHF6cnFhQXZ1ZlVEWUhkVFk4MEl1aXNCclJhUGhCWnZPanFORVVXYjBnc3pDR1d0T3FOWjZYT1V1T2VLdWJ4ZWhxSEFHcHVleWwtb0Fhblp6TFZjV1Nvb2hxd1ZSSmVkX2VFTFZTMW5LQS1lcC1R?oc=5",
-        "publishedAt": "2026-11-09T08:00:00.000Z"
-      },
-      {
-        "title": "Anime Perú Fest reunirá música, cosplay e invitados internacionales en Lima - tvperu.gob.pe",
-        "summary": "Anime Perú Fest reunirá música, cosplay e invitados internacionales en Lima &nbsp;&nbsp; tvperu.gob.pe",
-        "source": "tvperu.gob.pe",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSlgyQTlFOTA4WTBFaUozWWt1Y2VyZXNkZWdPNjRjalRPLXVUdF9pYzEwdDBkNjIycFE5YmhOQ0ZBekdQZEg2RkJDZFVFZnpsT2pzS05lTGFoUE00MTB2TUtVWThLVUdWRFNienRsWnNRWXh6ZEJvTncyWXRVZHZlNkUxZVo4R0tGU2QxN25HcUxISVYyVTFqbnM1UjRvZHhrQzZMdmNSUXl0MEczUTE0dVJJaTI0VHdGeGc?oc=5",
-        "publishedAt": "2026-10-27T23:01:47.000Z"
-      }
-    ]
+    "cultura": []
   },
   "recommendations": [],
   "feedStatus": [
@@ -580,8 +523,8 @@
     {
       "id": "cultura",
       "label": "Cultura y actividades",
-      "ok": true,
-      "items": 8
+      "ok": false,
+      "error": "HTTP 429"
     }
   ],
   "instructions": [
