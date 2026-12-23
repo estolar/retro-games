@@ -1,68 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T05:09:11.100Z",
+  "generatedAt": "2026-12-23T13:16:17.759Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "topics": {
-    "politica": [
-      {
-        "title": "Carlos Espá sería el primer ministro de Keiko Fujimori censurado por el Congreso, advierte Juntos por el Perú - Infobae",
-        "summary": "Carlos Espá sería el primer ministro de Keiko Fujimori censurado por el Congreso, advierte Juntos por el Perú &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcGM0TXRNUjM4Sjl4dDdMc01GTFE1OEphd0d0NWh3emppUmxKSWY4cWxHTVRQeXRza0RJSGhxR3ZzWHNMNTJvSXkxeGJQNVBSMWx1SnBXeHNaLUlYYVVFZzJDbnV6dHdyRXdBeTJnVnFkRE1ySnU2SmxfNWlNWmMzMDBKeHZpOXVTUl9sX0JTdkRCUjN2a3MzSjJVNlp2OU1SRWlMLWM0SGJIVmlMd2lhbjZ0blo4UEZkMjhXTXFtMGU2ZlU2RUM4TWVrclVqU1hlTldKNlhJdjdSM2NpMTUyX0Eyd9IB_gFBVV95cUxQNmhISUJMN0pVb3NidkxHTkw4SVFPLS1HX0sxVFFDREdNXy03bzFWTi1nVDZIUF9sNDdjSzkwV3J4aVZPNHE0S085cDdvQUVzOFRJZW04VlFrSDRlWjViYnpkNFBFcmpfQ3N5OG5Bay1jdzRnQUxOT1RURGctTGpXOXZmcDkxM1VjQWdoWmY3V3JtclJjZTNubWRqTEhqWENKeUpsQTZUN0xiT0RBY25uVHhNaW15aHVoY0hOdEJLb3o3TGgwanREaWVIX3hYbnlXcFpFLUFzY19OSVh2SVR1TkxNOFpfcWxydWxZQXdPN3dUQnhVUEwzYmJRLWtPUQ?oc=5",
-        "publishedAt": "2026-12-01T08:00:00.000Z"
-      },
-      {
-        "title": "Papa León XIV llega a Palacio de Gobierno: Keiko Fujimori y sus ministros lo reciben en su visita al Perú - La República",
-        "summary": "Papa León XIV llega a Palacio de Gobierno: Keiko Fujimori y sus ministros lo reciben en su visita al Perú &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWk1YVERwNC1IbzB6Zk9jWG11d2o1allHdTN0LU1mWWtQOHRVY1lsdUo5SUNyaDF0VGQtSXJzZTl3a1gtZDFpdG1pWXQtVHpTazFaRG9wWTBkNU52YkhKSHVxbF9xUGotZTVrX2hNbWdzNmdGTG9vNHJDV0VOamhIeVFiRnZ3V3VCQnU4ODlsQnJ2UXkycXZQUWNLMWZwTnhieWhGRXVTc09wLW1Mam80b0VJMzJ6aThpVFRnb3l6VmVjckpfRWltU2pQdVhpWGRQcXR4b2t3T3VDM25MbW5MaFRxMFNfQ19jdzlBSG0xSTRhZ9IB9wFBVV95cUxPeVdxOWdxRVMzSlY0eHF4TzJDdUc1cm0xR0JqNHhNY051azIzdF82WExiVHJvQTlkN3ByTXBPU2pKRXlVZ1Q1N2lzXzhTUDF5a3g0eXFoMlNTaHpMLV9VaWNqMTczU0I0cm5ReG9xRXR4QldsQkM5X0wwbDVsMXJtdDFaSjBaaTlwN1B5Z244bE0yYngxaVgtczhlQzJnX1oxUnBkdWNOb1ZhUmMwVGtIU2QtVFBnblBTRVN5cS1QdXdHcXRhc0VzVFhDUkJKdjJVdW5uN09pR3B3cGJnM3FPb2E0Q21GVVo5RXZ1cG1GRGl1cFJDaE1J?oc=5",
-        "publishedAt": "2026-11-11T08:00:00.000Z"
-      },
-      {
-        "title": "Ministro Sheput responde a críticas al Gobierno de Fujimori: Hablan por consignas y lemas - Gestión",
-        "summary": "Ministro Sheput responde a críticas al Gobierno de Fujimori: Hablan por consignas y lemas &nbsp;&nbsp; Gestión",
-        "source": "Gestión",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOT0VQTWJyQ0tVZWdYVUpWY3BDbGpYQldBQUlZZTVyYXF6SE5JaFRCYjJpUnpIdjV4c3lKdzI5WDRfN3hXa3c3dERNZW5ZRFUxYVhxUkIwTF9HaG5rYnhfWk9nZDM2THNVaFVUSkFnNUdqRjlDcGVSZVRqMDlBYXU3THBLRGhqX3I3MWY4WlpSY0RBQ014N3ZfN3pvM0cwdFpYYkRpbVJBWjVtWFY4RjdsX29zRVZkN2gxY3JPdXBHNHd6UXNNSDVoTHNrQUduRnpzeHdjRGlqVURKc2JhaG1MUU1ZR3BFLWRqb2c?oc=5",
-        "publishedAt": "2026-11-04T08:00:00.000Z"
-      },
-      {
-        "title": "\"Son una tira de inútiles\", criticó Jaime Quito a los ministros designados por Keiko Fujimori en los 100 días de gobierno - La República",
-        "summary": "\"Son una tira de inútiles\", criticó Jaime Quito a los ministros designados por Keiko Fujimori en los 100 días de gobierno &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUE16Sm1ZaFBJQW9oVUVxR01qd3Q2bmZuWDhWZDN6Ui1VcDh4N1JFN3hKUHRHeGVManNSUVF4SmNYaFNYRDBOZ2ItVXMxd3Z5RUR0ZWxOSXhCeE5odG5kWGdCdUdZbVNCd2VxbFBQaDdxTVNjUmxaQmx4ajdtRGFaa3RQTEwyb3pwMzBfQ0JfcjBGVWc5ZWxONjMxWWRjUkF0R0c0MDJuQklQMmJDVFB3RTNRRldJUGFiaWlEcHNSTzk1UkI2aFc5Ull1Y2d0c1U3N19aVnhteG5JcTNCRGtTVFdVbVNPOUJteDVvc1hCdG1tVU1hOXFRWmIyUDZDQWN5bldheNIBigJBVV95cUxPbWYySUNEaVNSaXF0N3loMER0WkRZZVctY2lYNFZiVXZTb0NoSm9qVFJiUllzbV9nM0VrVk44MXNkQkhxQnNzTGx1TmZQX0FQWjFiY1Q0bkF2RlpMeUZOZ0V0ekxzTHVJOURmZmhvUVZPZGt0U0xfWlhDeW1DT1YwZ1pxeEhQQlk0ZjVrcDRabHNmWFotR1RJVEVyVHZ5MVozektpUkpOZ19xNG51MTFWVm5QS21zbE5haUhMZloxVDJkc29qWFVNcXVnOFNIOS1PYmlrdGRldmFmY24zdFMzTWtZTnh1em5iRU1KUy1ELTRqVW4zWEVTQzFDX1lER25vVDVaWnVaUVZzdw?oc=5",
-        "publishedAt": "2026-11-04T08:00:00.000Z"
-      },
-      {
-        "title": "Keiko Fujimori evalúa sacar a Galarreta de la PCM - La República",
-        "summary": "Keiko Fujimori evalúa sacar a Galarreta de la PCM &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1pKcWtNZVc4blg0N0lPdkk3bjQ5V3VXZkRfV2RRNm91T3V6bkZGNnc4d2N6ZmZtLVMyM2VsMi1Tb2paM0pTLU1NUUdFc0tXNTVKdjA1b3ZpYV9aUFduUENwQWl2VFZ4c1dzV29ySU9vOXVPOV8xM3cxNVJaMHhsQlhNU29xcWFIcE1rYzdxY0pDdmdfNWZOX3hGMkkySnBBSE5nMEpUcTNUUdIBrwFBVV95cUxPVXpjZnJFMFNJMjlOVE5WeVpYbTVKQnFLVncza3VCdmxsVXY3elVnbDRTTXJTMEN4T0hXdkd4ZExUVmJtclEzaVhIVGpnQjhBN1JseGptVmxSZ2p0X3ZfQlFodkhZLW91WHJwWExuNF9HQ3JTVm9FMUIzVDlTb0V3Sm5leUwwdS1vRDBRQV9SU1JxaVNaWjNULUNzX2NkRThKX1RCLVh4SUt4cHZTdzJr?oc=5",
-        "publishedAt": "2026-10-27T07:00:00.000Z"
-      },
-      {
-        "title": "Ahora Nación cuestiona a Fujimori por respaldar al ministro Astudillo: \"Debe rectificarse y pedir respeto para el Congreso\" - La República",
-        "summary": "Ahora Nación cuestiona a Fujimori por respaldar al ministro Astudillo: \"Debe rectificarse y pedir respeto para el Congreso\" &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQem5Lc2FiS2djUWdBUGlaWDgxdEZfeHRkcTNXZkV5S2djU095X2ExSHltZ0pzaHJUVWRoTDdFRTBEYk1zZnRMbkJObWh4cDF2NDJKTEY5ME1GdHpiTzBoeEN3dXpudkIxZ2dsWmVwRVgzdGNPVUQ1MkxHemowaXQ5NHRCeWlMbXFyYUpjOVVjMzcwbTRQaWZoVEtEV2lZcWhZUldzWDFHQ09lbVR5eUZZQ2ZQV1daVFdER3R6MmxtaEw5TFNWWnl2SWRKZ2gybjBmZVJpU0xqMTlzVlljQ0xWNFYxMERzVGxzclFNOFR5R285dHdNcWZ2Zy1adG1lYnNNaUNPUmN30gGLAkFVX3lxTFB2LXprR1FaVUdoZkE4NUg1QkY5dFgwNGl2enhEZHJfam5IRkY1WFAzQ3FPOE9lenlnX3pWTGk0V1ZSd3R2SFVNWDNBMENoRkw1NXc2Nzl2SXMyd3FmR0N0MmxHY1ZmSk51QzJGY2hUM2FtaUJmUnRYaU9UVi1sMXpQMGp6MEdwTWZrTElMSC11a0lpc1hsazlETjlfSHBaMFI5T0V5eVlZSFg1bVh1enFhdUtDcUwwd1ZGUmhBZXAwWURiZU1QRHJyV2Nad1BzOU5zWGJpNmtuR1ZiQkRHSVJjc1JKN2RTTjY0Z0ZNTnVFV0FhLUFHTEFMa2JWOVhsamZjbVUwZklpRVFWVQ?oc=5",
-        "publishedAt": "2026-10-12T07:00:00.000Z"
-      },
-      {
-        "title": "Keiko Fujimori advierte al Congreso ante posible negación de facultades: \"Están poniendo a prueba nuestra paciencia\" - La República",
-        "summary": "Keiko Fujimori advierte al Congreso ante posible negación de facultades: \"Están poniendo a prueba nuestra paciencia\" &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUW9CRGQxUjE5aDVCU0Y1UHBkb1NXdkk2ZWJBLWNvOG5fNEtZLUt3elZRSk1pemJzVXJLcVpFZXNrMjlIckV5WEJLZEdtWTBncnozbVFFbnVvcWYtUldGbjV4bURESEVRcDIyeE5BRG5EV1MtZkZYcFVWek9EbmJyRE40S1dDMTlYSGU3ek9RaWRPQnR6bkg3VmRTVTZRN2FDeDBBWlIzYXpOWko4cmtzWkhKZUJLQS1OcldjUTRjcTJqbU5pSGpSOWNXd1VHTk5LaVdjM3RMZlY1M3hfQXNxYmFxNzRFOEF2UG1qT2J5QlB0NGVCT2VNcEZicWNmRHPSAYQCQVVfeXFMTmc1Yk5jZ29kMFM0VWcwRGh0TkJoa2FMOTNueXdiaVhCTlAtUFg4N3BVNjltUXYtRElCSWVKbG9YMGh5V2dfcDFZNzlxNjh2a0xJS0QxRHFPdU4tdXh4OUJuZExhZnlEc2RNWE8xc3dlS3Y2WFA4V1Z6anBhckNscDNJYWFsOFctUVF6S3d3QXd2RlJ2ZzluLWc3czJ6RXQxWVI5bEZXNmo2bGlERjYxSXpUQUw1REY4TnR3SHE5aFZWeUlfbmpad1p2bUhvSXhKQks2T3JiU1JnQ21aM2RpRHdlV1hzQU1vU1VEc2FaMFp5Sml4X1lGVTJXU3FrVk92aXVSRm8?oc=5",
-        "publishedAt": "2026-09-30T07:00:00.000Z"
-      },
-      {
-        "title": "Presidenta Fujimori respalda a ministro del Interior ante eventual censura en el Congreso - tvperu.gob.pe",
-        "summary": "Presidenta Fujimori respalda a ministro del Interior ante eventual censura en el Congreso &nbsp;&nbsp; tvperu.gob.pe",
-        "source": "tvperu.gob.pe",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMjBqTVNtWWc0RlBQaXF0NWdDWlNPY1V1QnJoNkc0R0JJS2VkS3NrTFgxdmZ0dEhmLWhPYkJXalpJX3dJOG43eVB2ZDBkZm03clplYUVnY3RROWJjWThyVEdDcHd5NnZQWl95alcyWU00VjZqSFNaRnJLMXJJcVczenMycTcxd1V3T0NidzROLW9iczhid25RNVJlS0UwOEQyV2owaFVEbVRVRUtRaVloRlQ1Z2RaY0UwVkNuYXl2VDZ1aEFJY3Nyd2VyS094UQ?oc=5",
-        "publishedAt": "2026-09-29T21:13:05.000Z"
-      }
-    ],
+    "politica": [],
     "economia": [
+      {
+        "title": "Perú cerrará 2026 con un récord exportador apoyado en el oro y el cobre, pero El Niño y la precariedad laboral amenazan 2027 - Infobae",
+        "summary": "Perú cerrará 2026 con un récord exportador apoyado en el oro y el cobre, pero El Niño y la precariedad laboral amenazan 2027 &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNEJwYWVYMTNDYmtxVjBNanlzbkxCc05YVWNWRVZjcXhxSTlRclJWWjBwbkp4dXd0b19VTWE1SHlfM0g0bjJnUGpMYjZNM0xyQTJoaE9vZTRiTzJwU3lZbUJjUlJJTHBiVUQtdjRsOEpMZ01JcEM3QXI1cHN2R2xVdzJ3SUJOcUNyV1g2LXZQdlI1X0VocFVrbkJSMkUxd25hODNZRWE2akJDODhMVi1ESTBDazNFUkhydk1DTFhDZGkyVmVOVE9vNjJpTG1ibnoxRW1HNGtxdzVMQmlfODNRY2RVUXJZeVlkNm1DdEFKZElTQ3FSN2dN0gGSAkFVX3lxTE80WE9zVm1WNHU1NUhsdU1fRlJsVG9SdjdqWWNwU3lEOUlUTDMxVng2Vkc3VmZZZlo5RW41Y0o2bTN5TloxQWd2U3ptNWlybUJBWWIwbGFyMk4tdG5tNm04N19lY0FWUmZlaGFFdmFyQ29mak45R2duZmFuZDJFUFZkVkdzSGxwUlBDbmtpMF8yTlAwNjNjV1FhVlZYeWZ6VWljTjV3WVRHVjctWXBZcTd6M3oyRjczR2UwRnBVOUp3aGRLSGM3d0FJeC1FeDhsZFFFekNHM1JCMWdrVDQ1X2xjUEllcmpBU3ZBSFVDcm9URFVxa1gxOXdlS28yc21WVDk1TXktVmdEUHZqNG1DaVFFLVE?oc=5",
+        "publishedAt": "2026-12-23T11:57:00.000Z"
+      },
+      {
+        "title": "MEF proyecta fuerte repunte de la economía peruana desde mayo de 2027 - Agencia Andina",
+        "summary": "MEF proyecta fuerte repunte de la economía peruana desde mayo de 2027 &nbsp;&nbsp; Agencia Andina",
+        "source": "Agencia Andina",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOHFDaGlxcFZUNzVOUWdnWnhwdEExcktiN2lhWkpsUmt0NlpKc0daM0RVWjZmdTNNZF9QajJPeXpQZWt3MHg5dGo3cnQyWDI5d3FKbVJNMDl1cTFLZmh2TDZJa05PbmZMZ0FDR2h2bUVnQVNEZXZYbVRQalB4Z3pERFFoLW5hS2g2VUkybzV3UVl4ZzZ1b0JuS1JMOW91RXhMeUV5aGI4RnRIQmNOUU5J?oc=5",
+        "publishedAt": "2026-12-23T10:26:05.000Z"
+      },
       {
         "title": "Empresas afectadas por el fenómeno El Niño podrán postergar el pago de impuestos y reprogramar sus créditos - Infobae",
         "summary": "Empresas afectadas por el fenómeno El Niño podrán postergar el pago de impuestos y reprogramar sus créditos &nbsp;&nbsp; Infobae",
@@ -71,11 +28,18 @@
         "publishedAt": "2026-12-23T01:34:00.000Z"
       },
       {
-        "title": "MEF proyecta fuerte repunte de la economía peruana desde mayo de 2027 - Agencia Andina",
-        "summary": "MEF proyecta fuerte repunte de la economía peruana desde mayo de 2027 &nbsp;&nbsp; Agencia Andina",
-        "source": "Agencia Andina",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOHFDaGlxcFZUNzVOUWdnWnhwdEExcktiN2lhWkpsUmt0NlpKc0daM0RVWjZmdTNNZF9QajJPeXpQZWt3MHg5dGo3cnQyWDI5d3FKbVJNMDl1cTFLZmh2TDZJa05PbmZMZ0FDR2h2bUVnQVNEZXZYbVRQalB4Z3pERFFoLW5hS2g2VUkybzV3UVl4ZzZ1b0JuS1JMOW91RXhMeUV5aGI4RnRIQmNOUU5J?oc=5",
-        "publishedAt": "2026-12-22T22:26:05.000Z"
+        "title": "Euro hoy en Perú: cotización de cierre del 22 de diciembre - Infobae",
+        "summary": "Euro hoy en Perú: cotización de cierre del 22 de diciembre &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb293aHRSTWF4SGItbVVodndzRHhibjhLUnRfVDIzSGNTZWdYVHN5eE1HLTdCYkFhRXlDWWNkTlR1MHBPOFUxc3dzLU5FVzJsdFpPcnZhYWJTQ3AzSi16d0tVakdKOWl2RDVZYnlTUUtxRVJsNG1MMGFKeUctVUdHVzh1WTluVTRoVldXMGJ5X09PUmpJYWZlVGhydkhnWHPSAboBQVVfeXFMUDlIMF9GLUR3d185VWNrdmg3NGYwSVBia0ZwOGd3WDZhSko0V0dGaElqWTZuZmN3bUVJZ2NETzkyXy16RWJhY2xCNl9WV3hPb0NXMG0xZ1RFdGRqd3cyYmFXcEF4Ums3UnF3bk1VQm5SZlV4TklDWTRnc3hvcm5EaFpxci1oME5FSTRVLS11aXE2ZFVrdExibDc2SHowdVhXM2lxM2VBU3R4QTBrOHlxUDN6WE9kdkVMRG1R?oc=5",
+        "publishedAt": "2026-12-23T00:38:00.000Z"
+      },
+      {
+        "title": "Mientras el empleo agrícola cae en 16 000 puestos, el PBI no primario crece 4 % en Perú - Canal N",
+        "summary": "Mientras el empleo agrícola cae en 16 000 puestos, el PBI no primario crece 4 % en Perú &nbsp;&nbsp; Canal N",
+        "source": "Canal N",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMU5FTmFDbzNvYVV1Q0RnZmxtVlBsSDNscWk2UmJJU1V6bVAtS1VEY1hJUGh5eVBQUF8wMzV2YkIzMXVBV1BDZ1ZqMFdLeWFyU0M0eGpxLWloWHBCOTZkNndoNzVkS1ZRTldaeVMtdjkyTzJKb296blVJZklEdVpWZkZmT01kV1BUenhQN0xvNHZrNkJX?oc=5",
+        "publishedAt": "2026-12-22T22:48:52.000Z"
       },
       {
         "title": "El Niño en Perú: el ministro de Economía advierte por 100 días críticos y pérdida de 1,2 puntos del PBI - EL PAÍS Uruguay",
@@ -97,27 +61,6 @@
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMmJXYl9TMkJjczlIOW1jcVJoeXdROS1YaWQtQk8wUHdhNWxGbjJHaUoxV2hTUTR4X1J5T2VWeFFLSW5FbjdQWmM0ZXZxSDBfZmV0Nmw4TGJNNTYyd1NGb0xnOW5wVGJmTndadkJoNExCQ2hfVFhRX1pseUJ2SjhEYW9WWGx6SWUyUl9yeUxSVWZwb2ptYXZUTVd4eUlFelVURUVBQ2VkODJvOTl1aEVhdkJqdWJyX0llUTRWSmVxSExBWHktX091RkJiZW15Y0psS2fSAewBQVVfeXFMTjZzaWd6YWxOY1VobTlOWnpyMTd2Z0VhVHhWUXFEWHdBZnhMb1ZyMFI4a3A5SG9oallEUGNvRWluQWtkNWY1Uzk3S0xHeWxaUThyRlRDTmhGUlFEZFBsQ180aXRTMzRveF9mRW9RVXdMZDVIZXhHNGd4Mm1Idk05YlUxZV9YN3FpMVM2Y2F6cFRLMUFibXlrYWNnY3lmZERvQ2d4d05ZVVBOTkx3eTBwTjBLX2ttYlZ3eFpWSXNLcU5IalZhQVBKcG9kTkVIc3k5bVY0MjlKNDlla3ZoYlRpYXViTmNoTlZhWFlFR0o?oc=5",
         "publishedAt": "2026-12-22T20:55:00.000Z"
-      },
-      {
-        "title": "Impacto económico no solo en Chile: la pesca en Perú sufre desplome histórico por El Niño - BioBioChile",
-        "summary": "Impacto económico no solo en Chile: la pesca en Perú sufre desplome histórico por El Niño &nbsp;&nbsp; BioBioChile",
-        "source": "BioBioChile",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPaktRcFFpNkpJTEhEX0FKY042dWZGOUs0V2tmWFZRYlhxcW9QUlNPeEdHQVhVanNTSkpzYTRTQnpFcDd2U0tjWkFxSmhKMnVXSkg0TzFWY0tqWE1heUJGeWtBekZZTDI1LUlMdEgtd1JFZGJFSmxqVE1TSjkxaTNScU1hVlNVbjUta19RUnBQM1NzT3B2TWh3WmFhX3paZGVUYjdOQjFVZEE5MWN3ZUJrX1o4cnhJLTBxREhYTDJ3WmZBTjE0eWpQaTdqMlVnYWxCckJWX1k3QkJWX2RfNmRBclpyQ3g3OTBOQUpiVGRfdWpEU3pkY0lpUWpwVFR1bUNB?oc=5",
-        "publishedAt": "2026-12-22T19:47:51.000Z"
-      },
-      {
-        "title": "MEF: en abril se espera fuerte rebote de economía con normalización de patrones de consumo - notiperú",
-        "summary": "MEF: en abril se espera fuerte rebote de economía con normalización de patrones de consumo &nbsp;&nbsp; notiperú",
-        "source": "notiperú",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNDZ5MUU2cURSU3FJQ0MtcEpPNXdscDhjLV9uZHp3bE5yOW0wZ3ZHaVdyaDljdXNlT1pZbTNIR0JsT1FXaEo0dFJQMHo0VjJkbkdlamp2ekhHV2dkOFJHNWxkdW1xSjlucUUwSWFtdWZlLUpBNFUteklFNWU2SmFhWUY4TXpRTVFyME9ublBjZk5RaTYxUjBwMlZmQU54QjZ6MnVmSFFKVThvY0Zwdko0Vlltcm9CcWpNYXNZMFFrTXFVNlFaSHpmSHVCR29uTFRwcHRYR0VXaw?oc=5",
-        "publishedAt": "2026-12-22T19:01:36.000Z"
-      },
-      {
-        "title": "Precio del dólar con alza hoy en Perú: Así cerró el tipo de cambio este 22 de diciembre - Infobae",
-        "summary": "Precio del dólar con alza hoy en Perú: Así cerró el tipo de cambio este 22 de diciembre &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT2IwcUlsaU9VRmlaQzU5MlRzb3BfdVdYRThEd3VuRjV0UWpXQV9TQmtUQjNLRWtPOVNBZDQ5S2lqZzhwWWJlUmVCQW0zdk1XSXluQmVwNzYwWnFaTHRac25MMkJLYTJjSGpoQUF2cDVfLUhnQ3RaNzFLdzN5YW5UdmpGUGc2ZDR3bXZEc3lXZXhjNEJSVDRvV2lyLU5BYXFvX3Mw0gG-AUFVX3lxTE44czl5UjdnLUg0RnBhU1NTX2xpNTF4STFMUDBmZS1qbEhJUUtBbE9BZlU2T1MtQy1UX2VpZ0VQUVNoaE9ZZkROeVd4ckZhbjZzdmp2V2ZzeFRrSG85NWp3QXh2NnFXZVRNam1ydjN5ODd1Wm8zOVlwWWJhSjlxWnhWeFVFM3FEUlg3TWR4OUxzVkFOcENOVjB3Vms2c3ZzQUl5VmYySFVnN3hoams2LU11ZHA3X1p5ZXAxUVFvd3c?oc=5",
-        "publishedAt": "2026-12-22T18:49:00.000Z"
       }
     ],
     "sociedad": [
@@ -171,71 +114,14 @@
         "publishedAt": "2026-10-02T07:00:00.000Z"
       },
       {
-        "title": "Trabajo Social: nuevas reglas definen funciones y requisitos para ejercer esta profesión en el Perú - El Peruano",
-        "summary": "Trabajo Social: nuevas reglas definen funciones y requisitos para ejercer esta profesión en el Perú &nbsp;&nbsp; El Peruano",
-        "source": "El Peruano",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQjR6NXg1U2JOMGdQSkp6N3kyTVNYcFRtVzhudnVuRFYwM2k1eDFwb0ROMElwbkMteWN0N2JOX0FTZ0xzSFphMmxPNl9VbTJoVnl0SGt3dGo0MTJhTnBULUFpOHpDcUdGOWlqUnI2bVVGbGRXaTVJbUdvNEdITjluNGdCamVaMFhUNVpXaE1rM0YwYm9uVHpWVngwVzN1TjZvUmQtLUhwNFJ1OGxRc19iRGZlMjg0eXpLNU50Ry0zNlFnc2MyLTZzbjFINzJOU1paNUhyVw?oc=5",
-        "publishedAt": "2026-09-30T07:00:00.000Z"
+        "title": "Resultados a boca de urna en Carabayllo: ¿quién sería el nuevo alcalde del distrito? - Infobae",
+        "summary": "Resultados a boca de urna en Carabayllo: ¿quién sería el nuevo alcalde del distrito? &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb2x4NndiTVA4bUlRNXVjbHlRQVhsZmF6ZVlNTDQ3eFlzLUd1YTFGTDllMFlSOG1kdlllNFFDM3ltcThJbXJVbXJlVWV1amhzV05CTzZTcmxkczg3TlY1bW5JLUVWWVR0UktOWVp0dTcwR3hHSkxBWVFnbC1iTmJ2MlQzcjRJZjBfQkZ5RS12Qm9hVWdQNU4ydExiU2huSDIxVmlYb3BlUjVOZkg3YXhHTVBBQzV2WU1SRmlGbzZnN3l1Y0tPTDdCU0w0S2FxNDVFeGUtcnA4OXk2RlJ3NlVrX9IB-wFBVV95cUxQb3hrbHpSeVhpankxdWdERnpPNlpPOV9MS2ZPZjFKd0w0el9xS25jSld0akJJdkhiZ3BoNFVTME5fOHplb3ZnczdGNXVhSkkwSGhSSk9MZEM0N3lseVc3dVZvUjZRX3dnMUVKTGY4UlhaSk9sZERUMnkwSXo1MkpNdVd0T3ZoeVMxMTN2QVo1S2w1X3Vpa25GU1lEMmRTTHB0T2Y3dm9GUTZVMk9jNmR0UFdiNUVuYldpNEp6dFZoTFpIZVh3Yi1pQy0tWldDYldXbjlFWXlPM2JQVHVxTFZNOTczNzRaT1lHSDFoWUdySWtuR2lsM1FSRzVhOA?oc=5",
+        "publishedAt": "2026-09-21T07:00:00.000Z"
       }
     ],
-    "negocios": [
-      {
-        "title": "Bold inaugura sus primeros dos hubs en Perú para acercar sus soluciones financieras a los emprendedores - Business Empresarial",
-        "summary": "Bold inaugura sus primeros dos hubs en Perú para acercar sus soluciones financieras a los emprendedores &nbsp;&nbsp; Business Empresarial",
-        "source": "Business Empresarial",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVTdWbnZoTmtYZmJyZjNsZnVRa0xaS3BXMjQ3bGZfMVZGZnd0ejBCRnBiVFRZWXFUSm5PejE4QnBSNVR2YjNtVy13bFhGeW1NWEpuOENodWhLbjY0eV9vSndYSnRfbEZnZVI4Sl8tQUtqaTBiRGV4b1BLSy15N09IUDBFVkV1TmVPOG1BdFJXQ3M5TEZRMUpZWDVUSUljNlhWZTRFRDdyUG9OM1hWcktJMkJER0NMR090S2hFMDJmeFBKREVsbE9fU1JOUGl5R1o3dFBweE9HTS1XR2s?oc=5",
-        "publishedAt": "2026-12-17T01:48:41.000Z"
-      },
-      {
-        "title": "Emprendimiento silver: cinco formas de aprovechar la IA para hacer crecer sus negocios - Gestión",
-        "summary": "Emprendimiento silver: cinco formas de aprovechar la IA para hacer crecer sus negocios &nbsp;&nbsp; Gestión",
-        "source": "Gestión",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWDFlVmlNcU9PdDBlZTJUZlIyenU0RTdxU2RvbGFNcDFIRFdzTUJYdnRwRHNNYlZpNWpEd2RHTE4tZ0hXTm04TXFvOFM4REdTWldCbWVmUGNGNzU3bmR0Q2JhLXo4ZkM3MFNYUFpvWTkyMlNIcXV5S3hUSHRCRlJWS09PRWdxdWplSld5cVNUcHY4bkhIRXNVeGxmSFliUFRrWDVWRnN4SFd6YWlZdzhzQkNRWVByMjRjTzh1djIweDNmb2R6akVpbkpaTQ?oc=5",
-        "publishedAt": "2026-10-30T07:00:00.000Z"
-      },
-      {
-        "title": "EE.UU. ofrece becas con todos los gastos pagados a emprendedores peruanos: postula hasta el 8 de noviembre - Infobae",
-        "summary": "EE.UU. ofrece becas con todos los gastos pagados a emprendedores peruanos: postula hasta el 8 de noviembre &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZzA2b01wR1BJaTJsN08xN2hEa3JtczFNOUlkQlZPNGZMNW41M3Q3THFJWjlyRlBwMWNna1NHZTg3UnZQTkJnMENlbEpsZkh2Z2VPR0JyWEZfN0JIYnVqLXlSR1BlX1VfeHZsVmc3NU9KN19UT3FERklkelhiOXFYaTBxZ1NTYjB5VmhIc0pmdTZXRnRuTjhfelZ3c1hKX1BqRG9zTTh2WHFBNVppSTEyWGRpZnlqY2I3VUhHR3cxa3o1a1dtMHJFeXVoRC1KaS1vSEMxdGxWQTBPTHY00gH3AUFVX3lxTE51TEhLQzhPbkVxUl9wVldwZXBISkx2aUdac2ZXbUlUUXZ0T2ZOek0tZ0l5WVdlMHgyQjZhTTZOdVFOTW1qLWpmVFVqdmplNUY1NzI4ZktTbDVmNXhzSGNqR0FaZXJOSEg1b211VlNkeThQR2Z6Uk1wcTJZaDRhZTZJckZRdUZhRWdKRjJJeHlmT2E4dUVsRTBWeGI5ajVyVzJDSzB4Ri1oWTBYQ0RGaTB6ZUdHeHJYWFRyNkdMMTdMY3hKa0xwbWFNaUxTdktGbjB4MmpzdnphaHpzelJHc2lPOFd5NXhKdjRla2pfbDh5YnpSMmlNcGM?oc=5",
-        "publishedAt": "2026-10-28T07:00:00.000Z"
-      },
-      {
-        "title": "Egresados de Administración de Empresas ganan en el Perú Business Fest - Universidad de Piura - UDEP",
-        "summary": "Egresados de Administración de Empresas ganan en el Perú Business Fest &nbsp;&nbsp; Universidad de Piura - UDEP",
-        "source": "Universidad de Piura - UDEP",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOHhKWlRtTHJpVWtMOU80RUxGNXl3UGJDMmI3QTd2dXBpbDduM29xSUVVd1l3cXFJMjI5N25Cc1JpLWhkSTFOYl9RRkdQNHpXeHVXX0VlU2RHZm9FYUcyWGtRNzM2Zm1ZTWFRa1Z4Tm5oT2VrNWp2TlY1NWQ4YlBrRkdsaV9CZjhpdF9Rd01HWjlKQ1czS0lib0ZZNW8zdzVXX1lnVi10U0RFQ1k?oc=5",
-        "publishedAt": "2026-10-19T07:00:00.000Z"
-      },
-      {
-        "title": "Perú Business Fest 2026: cómo acceder a financiamiento, asesoría y tecnología para hacer crecer tu negocio - Trome.com",
-        "summary": "Perú Business Fest 2026: cómo acceder a financiamiento, asesoría y tecnología para hacer crecer tu negocio &nbsp;&nbsp; Trome.com",
-        "source": "Trome.com",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORk04NFNkNFAzWTFTRTBmaXBPZ3VTY3pSelpWRjF0Rnh4Y3dJbDl2RVB2U05CSmdBcnJDdUE5U2tqVVpNQmxTMjJUbmNHdm1nem1EYUdMWlRvNEhGU2d0Q3lvUExOZ29CSVMyM01KSEwxak5GazBzekl2cTF5dXI5YmZ0RFFDWW1iOGgzaGUxaFVrQmM3RE9vWVQyOVRibDNvRHphYkpjVjNWWXpzS05VRnV2czExNXdoRTVaMlViWjJvMnJoRkNQTGRTbzQySjBLWXM0WVQ3al9xSkJrdU96OE9yVlQ0NVdfamZHUzc5cXluR0hfLWfSAYoCQVVfeXFMTlB6cm0wQnFpcnl6NTRqdS1hME1DV2lOSUsxSzYzWUV0LUxNU0NPZFJYTG1VdkVmTGxOd1FKaHlGTjctSnlKdWF1c1liZjdYdHJKeU0xZUhxYWY1Z3FoZTZQV2pxQ1Mwak0teXg4S3E4QW9LVkROdzg2cllCeWhoS1EyQzhjTDdvdEJTc2ZLVXpHUFZDQjc3ekYxUVQtcDYtd0wzRkpORnBoY0FoLVhhSVQ1SEdxWmtMbU5wdDR2aGd6T3pNaC1wUm5uX2hOa1dkeU1wejR0dWNwRm56eVcxS1g2bDdkeVFHZmRHRTFaR2dpMXMxc2M5SmU2aWFxbFRWMnZMeDdJTkxjdHc?oc=5",
-        "publishedAt": "2026-10-13T07:00:00.000Z"
-      },
-      {
-        "title": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima - latinanoticias.pe",
-        "summary": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima &nbsp;&nbsp; latinanoticias.pe",
-        "source": "latinanoticias.pe",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVFJjYzhEVGVBdGJDdUdsaGMwa2FmT3RNeDdyanh2UVI5VG5Scko0ay0weGFwY1FnZGpPOGxOYTk5UXRFWHd2ZnRjWmJYOHRBTUdSWjd4TFdZenI4Nkd0ZEYtSW9yM3F3Vi1rRDV5MXZydW1nb2FnTVBac0lqWWRQbkFCX0RXUkczcFNoamtfWXFRVndkWDUwUDFQOHRVUWdDNVJTNGlwb1RSNDR0VUd6d29ScHh3R25MNEZraHl4alUzb0dXVFpxaXNGMThCV2dlQVh2WWpyY0FVbU9wb2c?oc=5",
-        "publishedAt": "2026-10-13T07:00:00.000Z"
-      },
-      {
-        "title": "Perú emprende, pero le cuesta escalar: por qué pocas empresas logran dar el salto y crecer fuera del país - Infobae",
-        "summary": "Perú emprende, pero le cuesta escalar: por qué pocas empresas logran dar el salto y crecer fuera del país &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSHllRDRMOGRoQzh2R0E1UEJ6VVBVWFlMOTVxM0dFQjdSblpNQ3NhQUkxQjB1TjRRV216UHFMbk42NVB6b2NMUnlJODZpX3lNWGdKRkd6bVZYbno1VnRqN250eXlYWXdSZDlrb3hDeENSRDVxdFdvcVVFZDhlNWZBUGRuUHNocnBkV1Q2OU1iem95SEZ6VFIzWHM0N2xvUk5jLWh0U2RSakhzcXhWWnhha3JINm5QYUg0cW1VYXVPWFg0bFZFTFlFaGlvOElnNlNRRTRMdmpaeEVFRkll0gH3AUFVX3lxTFB2U0JzMldwQ0NwalFlME5FSWZjRl85Y29ZQW5ZNmJBTWRCY2FFb193M1BUekd0RzE0MGkzeUgtaVpBUWFnSVVOR1FraEExNlFabTJuVWRnTWI2cy16ZEc1NV9XWG90WE9QZ29BTC1qVVJid01NN2lRSFdxUl9weDZvQmd6M3lWT3NNOGlQQ0ozYmZGRTdXdUFwYzhKUk1fQXJmRjNUTVNMV2stV0ROdmxUaTIyZ21mT21ISnZrc1RmWk51Qlh4YTFLbnhTMHd0NXRKMTE1dGVqeFBSUjVURGhENFB5cnozV25tYnp2enBULThQNlVhSWs?oc=5",
-        "publishedAt": "2026-10-09T07:00:00.000Z"
-      },
-      {
-        "title": "Perú Business Fest (PBF) 2026: Financiamiento, Tecnología, Gestión y Conexiones - Radio Oxigeno",
-        "summary": "Perú Business Fest (PBF) 2026: Financiamiento, Tecnología, Gestión y Conexiones &nbsp;&nbsp; Radio Oxigeno",
-        "source": "Radio Oxigeno",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM2QxaWkwV1dtOGpYZzJpNVF2UWNRZVRCeGpRSFZaQ1FuUVFsUmQ0N1MxTjlDclluNUJDc1hTODhKMTZURjd5STZTemFxRXhMSDNoUEd2U0x5VEFqNlFFQ2s4QkJfeVVzcjAtZWNLTWNPQmpsd2VyeDRlSkpCT3doQVlnc0ViYzVRUHJCUjZ3XzFMUEJSSVZYVmw5ZldhVGdaV2xTUEdZdzJUMFVnR21MaHVRQ2tSU1lCdnVVbm1Hc0x6U1U?oc=5",
-        "publishedAt": "2026-09-30T07:00:00.000Z"
-      }
-    ],
+    "negocios": [],
     "ideas": [
       {
         "title": "Innovaciones tecnológicas y bioeconomía para la Amazonía de la UTP - Perú 21",
@@ -266,6 +152,13 @@
         "publishedAt": "2026-11-17T08:00:00.000Z"
       },
       {
+        "title": "INIA llevará innovación tecnológica a regiones del norte y sur del Perú para enfrentar el cambio climático - Business Empresarial",
+        "summary": "INIA llevará innovación tecnológica a regiones del norte y sur del Perú para enfrentar el cambio climático &nbsp;&nbsp; Business Empresarial",
+        "source": "Business Empresarial",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeHI4QXlRYndGdnF3NEc3bEQtYXFHdzNqYmJSaEQzWTZUSTQ4cVhnT1c5bXFkcXNFcmxSejlSeEdITE1uQThMNllSeVBHR0U4OGV0MjVrNU8tY3BLTkFxRm11VzZKS2xNZmo1TncydlVyeEs5dVlxbG9iNUdPOHV5aGRzT1lrdnNDTDVmWExPU3hfVjZPU242Zk9rTlp4Q3c1dnJDcTRaaDVGaWZMRnVKeDRCdE41Sy1PdEs2V0dVLUxvZXhmb2ZPS2VaTVNBRDNRYUJDLUtLbWM3YngzeFhr?oc=5",
+        "publishedAt": "2026-11-08T08:00:00.000Z"
+      },
+      {
         "title": "Perú Business Fest 2026: innovación, inteligencia artificial y oportunidades para emprender - Trome.com",
         "summary": "Perú Business Fest 2026: innovación, inteligencia artificial y oportunidades para emprender &nbsp;&nbsp; Trome.com",
         "source": "Trome.com",
@@ -285,23 +178,9 @@
         "source": "Gestión",
         "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVElickVobE9LM1B4N242VXhZb3JYX01XVXJFMklfQmNhWFhpdTA2cHZLenJ5SEZiR2hKcVVkWGdZQUIyV3U3MjNCX3pkN0JoX21UUW5Nc0JWSVFkeGZ5Um53bUxlblJLSWRkOXdFYTNFZWQzcVVodno0UUd1X1ljM0ZDck96X0hIeGljN1lHQlpJaVVWdnVBenJ4cERMT2U0Y1ZQcHluaVRkSE0zVWFtcE4xWlZCYVFBOFZXNHhYVmkxc3FMWkdOMVBXZHlmQWNhOHN1TFF0MmZDQjlWZENXWFdhTW9iUXRNS29sMXJSOXVyZw?oc=5",
         "publishedAt": "2026-10-05T07:00:00.000Z"
-      },
-      {
-        "title": "De los Andes al mundo: Dheivis Jara, el becario que convirtió sus ideas en tecnología de alcance internacional - diariouno.pe",
-        "summary": "De los Andes al mundo: Dheivis Jara, el becario que convirtió sus ideas en tecnología de alcance internacional &nbsp;&nbsp; diariouno.pe",
-        "source": "diariouno.pe",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMjYxUUxNV1dqcXRBRzRyY1BNcm5UZE5abG00MVNLSWNWd2xkMVVhUkhTQVMyQ3U1dEFKeWdyTG5NX1hRRlJiTXJjRWppU2hmMnFKdXJkZHVKNW5GZWR4V1ZfZ2pBZW56T0d4Yk4zR3FJSHZEU1hYblNoZm1VQXFUYUN4RFpoRTloVF84OEt0VEtNcjBwM3JjemdQTnQtQ1dpa2tDZ0haTjg3OHNrNmtsMXdaaVBwaFpfUWhRbS04UWRFRFo5UDF2UjZGNGd4WFEwYkJLWW5GUzE?oc=5",
-        "publishedAt": "2026-09-19T07:00:00.000Z"
       }
     ],
     "ia": [
-      {
-        "title": "IA y trabajo: el reto de las empresas peruanas es capacitar, no solo automatizar - Serperuano",
-        "summary": "IA y trabajo: el reto de las empresas peruanas es capacitar, no solo automatizar &nbsp;&nbsp; Serperuano",
-        "source": "Serperuano",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU3NOcXhieUoxN2tMWWhCeFJPODF5bGtpSGMwZDFGd2E5eW9aM29fa2VIbWVtRjNyYnAyZXdnZGppZVJvVVhseWVrVk9aNU5Sa3cyZmYxVktxNGt4ZTlkVjhXX29xRm9CRHVwVmtlRGg1azlPRGNsSUpjakdHQlFOQzd5a0VJUzh0RWJzRWktQ2pzUzV4ZHp6WDlmdThIYkUwRE0ydXFhUk9YZnVVd3Vj?oc=5",
-        "publishedAt": "2026-12-22T20:15:03.000Z"
-      },
       {
         "title": "Drones, videojuegos y lentes con IA destacan entre los regalos tecnológicos de esta Navidad: ¿qué otros productos buscan los peruanos? - RPP Noticias",
         "summary": "Drones, videojuegos y lentes con IA destacan entre los regalos tecnológicos de esta Navidad: ¿qué otros productos buscan los peruanos? &nbsp;&nbsp; RPP Noticias",
@@ -350,66 +229,16 @@
         "source": "Facebook",
         "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZi1oRGJaTDdvOHJrMmwwUTh2a29RREhEbVREcGluc0FBVmxuLUt0TUFkTjNzdDZHUndqYk1CUkVUS3lBUnNLR2RLUUgzRjF6dEpKX3BaazB6NXpSanNXajlHTS1odmRBQmkyUlFOY21XaVhkQTVBTmM3eVB2eHowaEw1ck9lQXA0YXlqLTdVOVp2VERCVk1DSHpiNXV6NFBjd3llQ0VqQ2JTWTdKc1lMdi1YRTJNaktHUTZkYkk4MjVGX0I2MF90SEtOVmJkTjZxdmwzTEdITlF1MS1vQ004S3p3U1JEeU9R?oc=5",
         "publishedAt": "2026-12-16T16:07:45.000Z"
+      },
+      {
+        "title": "Inteligencia artificial en Perú: ¿qué sectores tienen mayor potencial para aprovechar esta tecnología? - El Peruano",
+        "summary": "Inteligencia artificial en Perú: ¿qué sectores tienen mayor potencial para aprovechar esta tecnología? &nbsp;&nbsp; El Peruano",
+        "source": "El Peruano",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVDZjSC1DV2lIUzUzbEdwTTlJM2pKSjMxVUxsOTIxVHBPTFFrTERQVFgwUWIwUUN3aE9MTEdZQTJ0YS11SFFwZ3QtVVF3S094bEpaZ1pDS3hhbFc3R3FLR2JGTUtxVXI2eUEwQVdaZDFFanZXNlhsNUItTDc1N2Q3TlhLRVcwWEhXaHhuNEhobV9OT1JUVFcwUWplalZvejVyTDViaDdKNEdiUHJIRHNqY2RYZTNjUUZvQlpZc3NnMEh2QVBsdFlZZldmTWNZcDlq?oc=5",
+        "publishedAt": "2026-12-16T10:00:00.000Z"
       }
     ],
-    "tendencias": [
-      {
-        "title": "Mujer es captada presuntamente robando un pollo entero en Perú - Gastrolab",
-        "summary": "Mujer es captada presuntamente robando un pollo entero en Perú &nbsp;&nbsp; Gastrolab",
-        "source": "Gastrolab",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3BGSE1CV1hzTHhVVUE1bFlheThWekJzSnlVZ05SUDRTdXhNOU9UZ3lKaHJ4XzRIREczX090eUhqUlRPYmhTcHZmVjd6Ung0V0V3VEpuckJYdkNsY2xadGhzWG9UWHFZMDJROFRTWnVWVVVOY1pWMzFGdkFpWDhXcXhhbmdLbmlEMS1peHdjbEhFd2Y3YjhfazVUNDlaU2c2dHZyNGVXdkZuUkIyU1lEdU42Q2o1TXpuUXZWazE3Tk0tQQ?oc=5",
-        "publishedAt": "2026-10-26T07:00:00.000Z"
-      },
-      {
-        "title": "¡EL TREND QUE DA LA HORA!: ¿Cómo hago el video de la historia de amor zombie con IA? - Perú 21",
-        "summary": "¡EL TREND QUE DA LA HORA!: ¿Cómo hago el video de la historia de amor zombie con IA? &nbsp;&nbsp; Perú 21",
-        "source": "Perú 21",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaWw3N01nTkUxV0tKenJJekIwcFZrMVBDR3g0dENOQTZibTB0bjQ0dzczUEQxZ0ZwaTNGUVoxZGhEbmN3UUhLWjgydUEyRlpQdUpuLWpWVFlwRS1oM3NMdkxTVWJhWDNLTE5jNXBHOW9fN0ZiT2d3MjRvNzRuWmxoRklQR1RDVE80YUQ2X1N3RGhnQk1YUWc?oc=5",
-        "publishedAt": "2026-10-14T07:00:00.000Z"
-      },
-      {
-        "title": "¿Por qué se regalan Hot Wheels cada 30 de septiembre? Conoce el origen de esta tendencia viral - https://hbanoticias.pe/",
-        "summary": "¿Por qué se regalan Hot Wheels cada 30 de septiembre? Conoce el origen de esta tendencia viral &nbsp;&nbsp; https://hbanoticias.pe/",
-        "source": "https://hbanoticias.pe/",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb2pxajF1S0ZrYUlvTjBFekZNaVNtM0w2MzZwOWlIS3VOUHRKeGdScmpmVndtVF9FNUVtbWdyWDAxTXZ4RG94TW5FMkZYc0lyakZQMWtTbEQxN1BFZEtRQXhfSDF5VE5JYURGTGJfNHY0d2NmQ3VSRHk1VGY1Q2I0b21Mck9wSUxRSkZMSFNQUFUwbkhDa3hLN2o2aktsQVhGb0R6eWVESE9UbXE1REpDWmlpaGpjeHM?oc=5",
-        "publishedAt": "2026-09-30T07:00:00.000Z"
-      },
-      {
-        "title": "“El reto de las 48 horas”: la peligrosa tendencia viral que impulsa a adolescentes a desaparecer de sus casas - Infobae",
-        "summary": "“El reto de las 48 horas”: la peligrosa tendencia viral que impulsa a adolescentes a desaparecer de sus casas &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVXRuQnUzVFlpak42cWxYOVpfVVpBZDI1czRfY3I4cWpWdEtqOU9FWURLVjBmNjM0VzE3ZThLY0tLWXVaSmI3VDdsNEpqMUhNaUpJblFRX3E2VTBhSmdZcWtISVhFN01GeUhUbnhSVDEwejVpeFc3Wmp0a0ZTT0dXWGVpNkpSdFNDbC1od0xxRVVZbVB4MEZFUkdnQWlaeDNnNERJenpQS0RIQ1VPbDhPSkZjYVFJSDFDQ2h4enMzNzFRRy12MWhOZ1hNb2t5Z21UZXhIaldndkROWmZzb0pmcdIB-wFBVV95cUxPVlU3aUg1a2ZCaGg2c1M2WEV3cmFvNHc1N2UyYnZaRnlBVVR2Wngtdl9rNEEzT1B3YldhUHV3U3JBbnB2QzR3WEEyTVNCa2lpYWtNZ0J0VnM5ZzBCYlZST1lLX0NZb2ZPRVNIb2ZHQ2owLUpKYVFlcWEzMG5QaEo1OGtOVFVFR0d3Wm0wOUIwd1Y2enlYNm5WVXVVUGFSeGtYZ2F6X3Nrb0FSWEdmbWpZbHZBY1A0dWJCZUpTS0JSQy1FeG9kTW1EU2dhTWFvbC1YQ2hVSDVucDFWQ25UTFgtMUVITnpxendkYnpicWNoWHJiZXUyQjNydDJPRQ?oc=5",
-        "publishedAt": "2026-09-29T07:00:00.000Z"
-      },
-      {
-        "title": "Alerta por peligroso ‘reto de las 48 horas’: adolescentes desaparecen, no contestan y ocultan su paradero a su familia por varios días - Infobae",
-        "summary": "Alerta por peligroso ‘reto de las 48 horas’: adolescentes desaparecen, no contestan y ocultan su paradero a su familia por varios días &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMmIyVnNyeG5xYkNaT0VuYXNnbUZOMzkzYUQ2dkt1OHZZVFk3N2xzMWxBT0E0aHVxalZIVnMtSVpzRHZ0RXhSZjdlcmVzQnQxZUxLcmxsTTVISmlMOEhSRWhwTi02SURsdXFId2xodzNseEFySnQwSWNqRzFnVjhMdkNDOWRjVkVXLUtEa1FsMVUxNTVKbDJPcEdoczd4RDlpdWxMR09VanY3MVlMelI5Z3pESUZxenBIenJvQVVBak1yVGpOc3A4M2w2X2ZxdmZlZjZlWUp1ZlVBNFBEN3V3a1ZwZG9pd2dLdVFSczJhbXJxSVZUQXlUMXV0eGRkbzZu0gGbAkFVX3lxTE9iTmJfNHFUdGtSYWViZ3liOEQyQUNGXzJ0N3JYR0RvSnJ0NlNxVHdiMks1Z2lqOVJlR3gyOHBlZWltb0dvelRoUlcxcjYzZC1pWVNiNlRKRFhNbUo5NW1ZalVRbWF4YzdCY3hHbWJra2k3NFF1TXBhNHFiTHpaTmtnOXV0S05ROUdYTGpyWXJtazd1NWVXZ2FkREFiUkxxYWk1ZmhzUXFYNU5CcmRQNzJTNG1tVFZWTHlsa1dCcFZzVFJBczNwQzhHY2VkNVVQYWl0S083R1ItRG1fWUV4akRQZmxtUmhRY1lwRFVnTEh0MFZ2dzFpaERWOVQzcXhnc1ZSUHJmT2JUS2o1ZU1XQXZZNjJIMTFsOEpxdVU?oc=5",
-        "publishedAt": "2026-09-27T07:00:00.000Z"
-      },
-      {
-        "title": "Augusto Thorndike se burla de las críticas en su contra tras estallar en vivo contra camarógrafo: “Así que soy tendencia, jojolete” - Infobae",
-        "summary": "Augusto Thorndike se burla de las críticas en su contra tras estallar en vivo contra camarógrafo: “Así que soy tendencia, jojolete” &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZkl0eXcxNEwyUDZrN1hILXpPcXg5NGtQOEw0OEl1bUVRdGY2Y1ZSQjNIbzY0Unk5czQ0MHRoUk9qRHhKQkJsVjVKMGVWLWx3b0wxYTMwM1ZNQ1NGSDA4dWcxTndOOTRuRW9qcU5WbndpaGpiellyQXlDNndLWU4yUkt0Y1NzX1dyNFYtM2xKRTBoTHQ2WHZzWDFBaXRwZzVKdEtIWW9sTVBTLVRWUEpJWGx1c0hUYWtyOWkxdFNkLXA2Tngya0RsUTNWV3I2Nm40LWpRTmF3TTdUX2pHNUg5NDBuUmlxOFVsNFhtUklFSXlLUFJpblMyY1drZ2bSAZcCQVVfeXFMT1o5dDZIVkxkRW9fa05iczBSeUxGUG9OaFlGaVp4ZmNNbkFpUWotS0ZScVdJNkpieG55VllmcUlscFExVHhYVHdfSjlHZm50SGJuNUp1NmFoOHRkeDR6dDdfOTVISXlodGt1MUcyaXRzNUNhc3o2cU1RVjc3amExb2kwZWl1Z3piMW1UYVNORzNZMFVwRmZneThyYW9WNktDX29SR0hGZUYzMm9JeDNWX0dGYjZCVlBKTWNBdnptSGFtZTI4Y0cxeWU4UGI4RGc3WVl5UXFKaXdyeVk3OWpZX0ZGOXZheU40NGg1b09LUksxRW1INjdLb3VtUmNZbUh2RFdQRU5mV2lCNEtEbzZJSGQ1emc1Z21v?oc=5",
-        "publishedAt": "2026-09-24T07:00:00.000Z"
-      },
-      {
-        "title": "Cómo replicar el trend viral que convierte una foto actual en un retrato de los años 80 |Paso a paso - El Comercio Perú",
-        "summary": "Cómo replicar el trend viral que convierte una foto actual en un retrato de los años 80 |Paso a paso &nbsp;&nbsp; El Comercio Perú",
-        "source": "El Comercio Perú",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZTlFMnQ1b1pJM1dEbTJaWnpNVGZ0T1g4SWpXZ25rWHBsN1hTdmRVTUVfdG9mQXhQOFZZU3F6X3BkQzRXMnFaejgzcmgzdDZZOFk1VEhBZzJsTmQxS3k3aDRBeHRLRnZBTzR0WFU0cjhNal9QUHVoNHY3czFrNGlxN1NpckM1bGVpSFJfVVdNTlp6YnJsRUxURVh2UXZValZzcEJqSkxxSGI4MjdUN3lFNFg0QzlFUmVWc0lCN3A2VzgyN0d6UXZwSG5Bc0xPejhQYkgycDZlblczUlhzekRGTmVEVDFxU2fSAfsBQVVfeXFMT1BhMjJ1RDBTRjF4WnRMdGxmYm90ZUVBWlVLMVRtVDFvc2tkOTdrbUM0UG54OWNMbHJJTmZ2ZHBHZmVmek1EMkVNeFhaZnJtOEZQdlNVME16WW5KbnJvOFBoUzhOU0tzX0Z3WFN1UG5POEFzZ1ppdGEwcE9ZQ21mYWk5RjA5anNPR0RuSk5sZzFHdmNUdlV1V2VGS2Z3UHpSb21TTDZNRU9KRy03cDd1bGFfbWxQWmRsZTQxX2d5LXJVTzAzRmt2N0xQME9sdkdKNVBhbXVMdGRwMUpTZlZfZXVSdEpvVG1LQ1BtMExkdGtLOHZQeWhGV2dVU0E?oc=5",
-        "publishedAt": "2026-09-12T07:00:00.000Z"
-      },
-      {
-        "title": "El trend viral de los años 80 que arrasa en TikTok e Instagram: cómo transformar tu foto con ChatGPT y qué prompt usar - La República",
-        "summary": "El trend viral de los años 80 que arrasa en TikTok e Instagram: cómo transformar tu foto con ChatGPT y qué prompt usar &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQW9fVk51R2xSS1c2X0I5TjFfc2VoT3hDeVJJVEFIbUJSTmItZ0lQUGdocWJvWVA4bjUtWGlfMGtMVExUMnA4TVBBODg1YVJ5VVBYeWc1X1lvYl9MdzFQVGZjVzg1RzQxNjRlb3hNN25CaVd3Y29XWlRPSWJSVmlHQWFtZnV2OURIaFByNGZJT193YklScUl6cEU2X2o2SklLcVdZLU15VklTSnBKQVJaYWVZcGloeXJHM25HUS1aUGNVSEtPaElZenMwcEVvSXB3eE42cFFESzItX2hXckZSNi10YTN2X3BtWjlObWwyc9IB9AFBVV95cUxQUXZkLW0ya0dvbTdNOC0waTg4UGJrVXpmTFB2TXhDc0d2aE5QOEFYU1hIR3VyY0U0WkNPYnVqM3ZJSFlOWndYdzZCdXVUZHE5eXRyQi1TdWw1UHVNZjYxY3pMY3R5TkF6ZFRqTUstYjVZYzdLN1NxZ3VVdTlsc1lBYTZDVnVRYU5QcGJMdDU5OV96ODZMY1hhNG1IdVhtWkVBMkpkQ0xLSTVsU0YzdVZzdFI0YnllR0dyWW5UVFBIQllGRy05b0hOcEZXV0pjeDNPenpNNkp5M3JTYmpoZGxxUzNvR2tYVVpXSktGQXNtcDVHclhD?oc=5",
-        "publishedAt": "2026-09-10T07:00:00.000Z"
-      }
-    ],
+    "tendencias": [],
     "farandula": [
       {
         "title": "🔴 Natalie Vértiz: \"No sé si quiero tener otro hijo\" - Facebook",
@@ -440,13 +269,6 @@
         "publishedAt": "2026-12-08T05:06:38.000Z"
       },
       {
-        "title": "¡Se acabó! Sheyla Rojas confirma su ruptura con Sir Winston tras larga permanencia en Perú: “Terminamos” - Trome.com",
-        "summary": "¡Se acabó! Sheyla Rojas confirma su ruptura con Sir Winston tras larga permanencia en Perú: “Terminamos” &nbsp;&nbsp; Trome.com",
-        "source": "Trome.com",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSEstT2tDMnBuZDRXd01zVlZhV3JNTWh5blV3eXdVaGVDUmt4YmpFWElEVHVwQjJjcnF3LWJYMnVqenBhX3dsUzczU2xwUl83U1hxZXVsd1c1Rm5pMktCVW5vRkU4RUladzN4NXBrc2ZydjQtdW1EUm0yT2hvdE8tcHRmLUFYUEdqUHdnZGZ4WUZCV1JWMF9jb0xRdWpNX2ZiMGVYbWdxeUR3cEx6RkE1ZU0wX1BYUW9HUGp5Y0stSTFBa3dsZThjMU5TbDBLcWVlMTdmSWRTdktJZUluRFRJZEUyRGFtTDlsd1HSAf4BQVVfeXFMTVhpUFprMVd5Yi10UTBEU2FFckY4MlNTNHRCa0g1NERLSFBWMG5USlpYSUowZ2J3UERTRE5hZmNrWWJLQWRjeGhEaEJ1ZlZ4TkhaT18yY2NWSmx4M2JJUklhTXU0QVFPOF91a2lVaEhIbXJFaG9LQmFWS1U0VGtWWi0yTFdBNlFBVEZVakw3NzFiNlhaLW9MNjBYOUhRdFRVeWpnS0pESDB4YUliU2dndzVieVlKVVB6SU56LUxGaXN0TWtaQmNwMXQ0SjAtYThKdzJVanNiczY5RmkxRVdHUDA2QzctRWtPSVJMdDZXTk13ZVRwVks3d2FnZlZxSWc?oc=5",
-        "publishedAt": "2026-12-07T08:00:00.000Z"
-      },
-      {
         "title": "Un reality de adultos mayores, un concurso para Corazón Serrano y más: América anuncia sus nuevos programas y los espacios que seguirán en 2027 - Infobae",
         "summary": "Un reality de adultos mayores, un concurso para Corazón Serrano y más: América anuncia sus nuevos programas y los espacios que seguirán en 2027 &nbsp;&nbsp; Infobae",
         "source": "Infobae",
@@ -466,17 +288,81 @@
         "source": "Trome.com",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb05Ub0h3aEhwODg1TWEwbkhPZS1mQXczb3VUOG9EaWs4M285c29DaUxxVkkyUmU5blI5RzJXWGJUYk9oN2d1Y0VOX2tNaGVHMWo4MTZXMFlfUTZDc295T3JuMllZRU13SXN6Qk5FdXEzZmtxUXR5bmxnMjlwZ01RTS1WMFFBVUJnUUNla3dTREVkb19HWXY3aXM1VDdZV1FzRURnNFFpWmFQWGZJTUc1NXBVbGJnVXQ1TmfSAc4BQVVfeXFMT3lVWGo2bVNHX3pkN1JQLTB4SzZtTHhoWUhFNEFJelJFNGUzS3V3TlhUMkpYZ2NJWVZSWVhSaXduT1ZadWpmNWtiWEZPbElna09rTUtWbWV4a2lRaTdMSi14OGpaTTYzMHo1aFFzc0pYWmkwQ1l0RFRRRldueWZYNlUwVTlGZDlzUnNGMmxJNWZybGFra1U5dFpkTDd4VXA4NVJLOWZ1R0dqekoxQWdYOXdRN0JkUVFQM0V1N1NweEpTR3duSFM4VVJ3MU1QUnc?oc=5",
         "publishedAt": "2026-11-19T08:00:00.000Z"
+      },
+      {
+        "title": "De la farándula peruana a los escenarios internacionales: Pamela López sorprende en los Premios Heat 2026 - Infobae",
+        "summary": "De la farándula peruana a los escenarios internacionales: Pamela López sorprende en los Premios Heat 2026 &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcDdfTHh2VHlHUHJkbkhJVkR5UjRqeHA3U1ZTTVhaZTAtQUgzZ3J6R3FvYm56M2NBS0hjMEpfeGJoVDg1RW1Ja0pxc1NTTjdnRUd4NlRBQzZJc0pXdERCZzRuNXZUSGJ1dDZZUTEwdkR3UzB1SDR5TWFCYjU1Tzc4RE1rZ3JaLVdwNGh4cEljUTN4MWVKbWFicDRIWEx4QWtTbWZaSUJ2aXBtUUxpVWdvZFhkRWtXaG5tNXRMVW9tTlJuZVRpWHVxMTVsSVMtOVdGXzFSQ2l1N1Z6dTdmb0hxaGtRNy04OE04LVFaX1NKQXpnUQ?oc=5",
+        "publishedAt": "2026-11-05T08:00:00.000Z"
       }
     ],
-    "cultura": []
+    "cultura": [
+      {
+        "title": "Agenda cultural en Lima del 11 al 18 de diciembre: conciertos, teatro y ferias navideñas - Infobae",
+        "summary": "Agenda cultural en Lima del 11 al 18 de diciembre: conciertos, teatro y ferias navideñas &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWHhDQkJFd1drVGJYdUN3am5LM0lENHRWbjQwLVg5RDlmLVpLSlJDbWhETW53VGgyYmpLUmNhMlRzRXJya0RtX1dyTnc2WnhyUW1GM1NvVDYzZ3FEaEpNd0I0am5mVjFTVjQtMDFaVTdDM1ExUmxMT3BfTVJBUlVMS1ktdzlUMlpUOTFLTjdJNHQ2WWxCY0hxcGlCbGF5MkwtV3NObjM3OFNqejlaQnBxV0VCWEpFQTNsNGNEUGN5UmhvZUFSX3fSAeABQVVfeXFMTkJmMzljVF94bkJFemgzTnFJZXFhejUwMjlDckJYQW5NcEFLYzhvVEJTREJUb1NiV1NaT3FhRUFIY1otODNMWWo0WlR5bDFqSEkxWi15dlRsX3BYM0VkS0FuSTIxS250c1NZNTcyeERnbGgyZEwwU01QR0FjNGZNdmNlZjZ5RkY5Y09aTGJsOGFqS1RRRnlnMkVnVFJMZDVXMzF2ZEFjWFRjX3c4S3FuNGx6anRwVGVsVnlLaWR3eWdHdThWQ1g1SnIyRlVYUUFyNjBLbktOMlViSTFkV05uRi0?oc=5",
+        "publishedAt": "2026-12-11T08:00:00.000Z"
+      },
+      {
+        "title": "Marissi Campos inaugura nuevo espacio en Lima y consolida su proyección internacional - Serperuano",
+        "summary": "Marissi Campos inaugura nuevo espacio en Lima y consolida su proyección internacional &nbsp;&nbsp; Serperuano",
+        "source": "Serperuano",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRDhHUlpCZjdFSWJnWWNnUmI2dWx2TmtkdURrOXdYWEx5RFFlcE1CU1NLU0M5dndXQ2NxdHA5WGZRNE5VMzRsNlNOeW9CY1lDN19RUzU0SDJ1VTFyYWZUMEpBcm9TRWNMT2dvX0xqd0lfVHN4cG1hc0l2NnJ2QnJ5V0E4Nk5RZFZrejZleE1vZHhnT1ZPVTY3ZGRpaE90cnZneG5UcWN3Vjl2S3JRNFRHalRUYThUUFpx?oc=5",
+        "publishedAt": "2026-12-09T08:00:00.000Z"
+      },
+      {
+        "title": "Candelaria en Lima: pese a cancelación de evento, titular de la Federación Regional de Folklore y Cultura de Puno fue ratificado - RPP Noticias",
+        "summary": "Candelaria en Lima: pese a cancelación de evento, titular de la Federación Regional de Folklore y Cultura de Puno fue ratificado &nbsp;&nbsp; RPP Noticias",
+        "source": "RPP Noticias",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPbjUwbmgyanpGWHE4ZVBwdFN5bG96Rzh4dzlNb3dOclNZWlBOTlFtTTBKNUNzNDBYZk44Rk1mWFJqTUdmT01ZdWRmTUdiank5U29ReFBoMGt3bnBZZGtKYUc2QmFGNkVQR1dkdTlUN2dRRlp4YjhRQjZZUzdPTVh1V2w0aVhDUmFJUUk3U3lPNHg0N21ocXZ1a2F1aHZGbm1JNXhuTll4WFk2STI2amsyZTdQZGpxQlJoNktIOVo1MUFPRHZRUzEycWpaekdUZjl6X3pvUVlMMmRzRS1GckRkMmdDYnJhem96dkh3blZqTTVVV21Yd082VFB4MF9uMGx6bnI2SnpKOXg?oc=5",
+        "publishedAt": "2026-11-28T08:00:00.000Z"
+      },
+      {
+        "title": "Lima recibe por undécima vez a la Expo Argentina con rock, cumbia, parrillas y mascotas bienvenidas - Infobae",
+        "summary": "Lima recibe por undécima vez a la Expo Argentina con rock, cumbia, parrillas y mascotas bienvenidas &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORC1Tak45QWU3UExsNHVkbDJJREFwbjRQbzlnenZ4bUdzU2tuQWN1dFFXRUtOV0w3eVVRSXlSLWlwRi1zeEdTZTd3czRYRk5waldUbkRUODNTWTZiTURldkRrcElucW9UdGNOdHM5S3JmNThxb0htTWNWNzluc2dCS0l4QnMzTm5BdXJSdXQ5a3UtVGF1bWNaa2R5d2MxcklBX0tjNnB1Z3ZrTFFqamVJYndxR0NTR1dneEhzTVlVQjQ2emhKeTh3akpVRWJaS3FWS1ZiS9IB7wFBVV95cUxNYXJBREpRQTNoX3FTVmJDLS05ZV9OMzdINm1nMmptdDdHamE1RWRjckhkOGpVdnZhOVZhbkJmX3dKbFhMdm5Gc1JERm0yNHhXSGZtNDlPcTc5NURMRVZpSHZNU3VDYlhsOVBsYnYxQzVxdHl0UEFWc3F0b2NDREpzU09sTlNoOE1YaWxMd3c3RzJqZy1CN01zdnFLazJZZlZEU1p6cG9VNEVjOVZrRWlvRzVndFhLeFdScE4tZjI5a3hoN1IzeXNxdTkyTmJNSF95dEJWSFphZXdaby1FaVNqUWxqWlVWM19mUUNDZjdEUQ?oc=5",
+        "publishedAt": "2026-11-23T08:00:00.000Z"
+      },
+      {
+        "title": "Municipalidad de Lima: evento de la Virgen de la Candelaria en el Estadio Nacional no tenía autorización municipal ni permisos del Mininter - Infobae",
+        "summary": "Municipalidad de Lima: evento de la Virgen de la Candelaria en el Estadio Nacional no tenía autorización municipal ni permisos del Mininter &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNWkFEV1hUUzZrWW1pQVN5M2FzYXRaWjRURlZqWktVY005RFNQLVhkMmxIWEJYRU1RQ0NpTlZVSkpGTm80ZDcyM1l1cDlmVUJvdUdTX1JJNXdqV3NpRTJkNmZGS0FBNS1xN3BETnJhR3hzT0VLWXZsTzdSN1RmWThKeFB0NXB0aG5YYVhFSkNUa25nX1Q3Vy12U3JtX1RHQ1d0emRoRVVYSHBUT1VQQXZPSGtXb2Q0X0xWRFN6MEZhV2dXdlFwOEZ3WU9TMkZrUDVWN2xBb0VOR2gzSXRfQ0pjZndwRGVFd1lYRl9PRGtnYkNoblVBMWhMMHg1dFNYaVM4QnN4b1BMem50R3PSAaYCQVVfeXFMTU51NEo1V3NIMzRKaUlKQnpRcWFyM25mMUhaN3BmUEtwVjE4YnY2VFF6STROZWplbGllTXhZLWFlN0JUdHlJbWlMVjh5dVBXdjRvalNFNzZvZjJlZXRRc2VGY1lSblZfMzF3Mjd0a05nTmZBUjRmZnUzbFA5NmtIczgxX3NCWkVBYUk1V2xVbGhOR3NMOUc3RWpmQUsxUDJpNkJFR0FSR0ZWaG9HVG5XV05ndzJTbjE5cFhxQWd6Q2x4S2xNcWl3Qkk1ekxxbC00VF9zdVJxOUJyZ3BFbkVnMTBrSm1tQXlleTVtQ1o3eGtEcXpfc2pZb1RORm1xQkdxdHRyQ3lJalRuQy1KTlE4VzUwUFUzcmNsVV92NlBnNHhfMGk5bDFR?oc=5",
+        "publishedAt": "2026-11-22T08:00:00.000Z"
+      },
+      {
+        "title": "Cancelación de la Candelaria 2027 en Lima: dirigente puneño denuncia presiones para contratar productora y acusa presunto trato discriminatorio - Infobae",
+        "summary": "Cancelación de la Candelaria 2027 en Lima: dirigente puneño denuncia presiones para contratar productora y acusa presunto trato discriminatorio &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQTlltRloxVHVhMHJXcU94RTR6NWVBOGNEdHNPU1llazlCYnd4cFVBUExwOF9kQlMwTDBEVXI3bm45Ym5GQllEQkNLLUNGV2RBUFhfd0JYWEhKVHZWTVlXSkxWY2FDNzU0N25xOC05X004Z2NkNzQ3SVBHSHE0SE1GdXBuaDREb2xEdTgzWFpvb1BXSWM3VVpVZUJseFdWUTdKaUxBZzAwT0lwMDdPT0tpbUt1d3pUcmoyUU5hX3dxM1F4eVEydWNHUndfMVVRMVJ1YkptSjdjVDJXOVVfeGl2cWFRSFNRYkI5Vjk1dXM4UlB6VFgyU05QWHJtTHR5VEtoWG9xZzhCWUFqR3B5NnRyZNIBqwJBVV95cUxNV2hCWUhEbElKQndEenducTF1QzlDckhLX1ZsYi1wQTZjNnZ2elRaU0NFZFFoaG5sRTZveWdwamZMTV9PSEJ3YWlLSHgwaTlzWXR6RDNGcTY4Wm9zX19kOGh5cWZIaHp0c3dqYW1qS3pHcDJ4NTRZOW5rRGJTX1FwYWl1ZmFLUTRjQVBwQmRLaFUybUt1c1EzeDFPakl5TmlNaVV2TUozRnlnWDdXSGU1NHVwLXZMZldoUktGX3hXeEM3blptbG40ekQyY2dfQ3RyaG95ZzJFOFhEMVhYem13SUU2YU9QQ0lxWHNMQ3MyV2V5bzNaN2JXU2pQc3VKZDJrUndhVTNfbWtmNmdyaGp1VjdhMFhrNjh6QWZOWXN6d1lqcUEteFVVQk1icw?oc=5",
+        "publishedAt": "2026-11-22T08:00:00.000Z"
+      },
+      {
+        "title": "Estación La Cultura del Metro cerrará este miércoles 11 de noviembre por actividad del papa León XIV - Infobae",
+        "summary": "Estación La Cultura del Metro cerrará este miércoles 11 de noviembre por actividad del papa León XIV &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdTNkd0ZBVmN4TmhTRHIxTGNQckZQaXpEMDJzYlM5SVhIaWVnMGlEemwwcFRwcUpCeTRyNzVkQm5KWEtPSTdMN0dtY3RvblBvNjNrMDVHc3NzcVBoT015YnZ2OFZULWdWTE84R011SU9iTmR4SmUzZjI3bk1QVlR2MGhpZjlDeE0tMVFObUxmbGZ5aEcwVHR6UFpfbHVlR1dNWm5YdVJWdVlYQWJPcHNLWFRxWFhXY05SREpHVTltRnBJWEHSAd4BQVVfeXFMUENPaTh4WVpFRDg1ZjFseGdlbThTY2RaREpJQVZRWkg3NWZwS2x4c0JiMGhCS2tndWtpa0pmZW1iOTZma3RtSHdSUTdpejdrZ3cwdGRvV0hRV1pFQ29wbm5COGZFcTB2WUtDbTczT1NNcHF6cnFhQXZ1ZlVEWUhkVFk4MEl1aXNCclJhUGhCWnZPanFORVVXYjBnc3pDR1d0T3FOWjZYT1V1T2VLdWJ4ZWhxSEFHcHVleWwtb0Fhblp6TFZjV1Nvb2hxd1ZSSmVkX2VFTFZTMW5LQS1lcC1R?oc=5",
+        "publishedAt": "2026-11-09T08:00:00.000Z"
+      },
+      {
+        "title": "Anime Perú Fest reunirá música, cosplay e invitados internacionales en Lima - tvperu.gob.pe",
+        "summary": "Anime Perú Fest reunirá música, cosplay e invitados internacionales en Lima &nbsp;&nbsp; tvperu.gob.pe",
+        "source": "tvperu.gob.pe",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSlgyQTlFOTA4WTBFaUozWWt1Y2VyZXNkZWdPNjRjalRPLXVUdF9pYzEwdDBkNjIycFE5YmhOQ0ZBekdQZEg2RkJDZFVFZnpsT2pzS05lTGFoUE00MTB2TUtVWThLVUdWRFNienRsWnNRWXh6ZEJvTncyWXRVZHZlNkUxZVo4R0tGU2QxN25HcUxISVYyVTFqbnM1UjRvZHhrQzZMdmNSUXl0MEczUTE0dVJJaTI0VHdGeGc?oc=5",
+        "publishedAt": "2026-10-27T23:01:47.000Z"
+      }
+    ]
   },
   "recommendations": [],
   "feedStatus": [
     {
       "id": "politica",
       "label": "Política",
-      "ok": true,
-      "items": 8
+      "ok": false,
+      "error": "HTTP 429"
     },
     {
       "id": "economia",
@@ -493,8 +379,8 @@
     {
       "id": "negocios",
       "label": "Negocios y emprendimiento",
-      "ok": true,
-      "items": 8
+      "ok": false,
+      "error": "HTTP 429"
     },
     {
       "id": "ideas",
@@ -511,8 +397,8 @@
     {
       "id": "tendencias",
       "label": "Redes sociales y tendencias",
-      "ok": true,
-      "items": 8
+      "ok": false,
+      "error": "HTTP 429"
     },
     {
       "id": "farandula",
@@ -523,8 +409,8 @@
     {
       "id": "cultura",
       "label": "Cultura y actividades",
-      "ok": false,
-      "error": "HTTP 429"
+      "ok": true,
+      "items": 8
     }
   ],
   "instructions": [
