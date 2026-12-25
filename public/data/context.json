@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T05:39:43.970Z",
+  "generatedAt": "2026-12-25T13:14:46.148Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "topics": {
@@ -25,13 +25,6 @@
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcGM0TXRNUjM4Sjl4dDdMc01GTFE1OEphd0d0NWh3emppUmxKSWY4cWxHTVRQeXRza0RJSGhxR3ZzWHNMNTJvSXkxeGJQNVBSMWx1SnBXeHNaLUlYYVVFZzJDbnV6dHdyRXdBeTJnVnFkRE1ySnU2SmxfNWlNWmMzMDBKeHZpOXVTUl9sX0JTdkRCUjN2a3MzSjJVNlp2OU1SRWlMLWM0SGJIVmlMd2lhbjZ0blo4UEZkMjhXTXFtMGU2ZlU2RUM4TWVrclVqU1hlTldKNlhJdjdSM2NpMTUyX0Eyd9IB_gFBVV95cUxQNmhISUJMN0pVb3NidkxHTkw4SVFPLS1HX0sxVFFDREdNXy03bzFWTi1nVDZIUF9sNDdjSzkwV3J4aVZPNHE0S085cDdvQUVzOFRJZW04VlFrSDRlWjViYnpkNFBFcmpfQ3N5OG5Bay1jdzRnQUxOT1RURGctTGpXOXZmcDkxM1VjQWdoWmY3V3JtclJjZTNubWRqTEhqWENKeUpsQTZUN0xiT0RBY25uVHhNaW15aHVoY0hOdEJLb3o3TGgwanREaWVIX3hYbnlXcFpFLUFzY19OSVh2SVR1TkxNOFpfcWxydWxZQXdPN3dUQnhVUEwzYmJRLWtPUQ?oc=5",
         "publishedAt": "2026-12-01T08:00:00.000Z"
-      },
-      {
-        "title": "Presidenta Keiko Fujimori solicita autorización para viajar a Colombia - tvperu.gob.pe",
-        "summary": "Presidenta Keiko Fujimori solicita autorización para viajar a Colombia &nbsp;&nbsp; tvperu.gob.pe",
-        "source": "tvperu.gob.pe",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMW5yRlU3TFJVWVdsd044WmF3RHhUVlVFRVBORXk3Q29kNTVxbU5GMXpNcm9UNEZKbDkyX0V2akw4T05qWldfT1JUMDByTFJXU1lPeGVyaGFTWDJlbHdBeUc1WmxMazZQTDZ4WnItbXo0ZnNHZ0U1eFZ2SW90SGFycEc1SXNxRXJWTnJwVGdSY25YbDgxRmZIdk1mUXFwWG1DWFh3QWFhckZXc25pcExyMEVR?oc=5",
-        "publishedAt": "2026-11-25T02:58:30.000Z"
       },
       {
         "title": "Ministro Sheput responde a críticas al Gobierno de Fujimori: Hablan por consignas y lemas - Gestión",
@@ -60,9 +53,23 @@
         "source": "Panamericana TV",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQclhFckhVM0dJdllrSEVEem92ZjFrU3lJU1hrMHF2bEpFZERzMVZzNVp2YU1YTDR5dG9zdDRUWUNFLVl3NjJPc3JnYlh3M3BfVzN5TFpnUE90bXh0WHVPNWZpQjF1azVES2pGd2Uwazd0aFZ2Tkh6WXR6S3UyclR2RVFiZlN1aXNNVXZ0YVk0OUlBbjVhVEhEcUlCZlVMbkxJWUFoZGFkczJZOHk5Y0xVcmNkX0JRWlI0Z0HSAb8BQVVfeXFMTkozcjJ0UGFtcVdUejJlRmJwQmZmaGFYbzhJX1dxVG5hdWNpd1pNNGNIZVJSemRRUFVCVDIyZ3NxSDhzak5sXzRJSWs0MVBadTBoRTZzSWNoNXRReFRJZFB6SGNoZ0Z4eWZDWldmdF9CYTZLWjBnTFdRODRLVzhaOXJRQlYxRkFqUkFrajc3R01MZEJGOEQ1cDZ0NXVfZWV3NWVPejQ3M05OLVk3aXViaTJ1bW0ya3ZOYTZQcTQ0bVU?oc=5",
         "publishedAt": "2026-10-20T07:00:00.000Z"
+      },
+      {
+        "title": "Keiko Fujimori advierte al Congreso ante posible negación de facultades: \"Están poniendo a prueba nuestra paciencia\" - La República",
+        "summary": "Keiko Fujimori advierte al Congreso ante posible negación de facultades: \"Están poniendo a prueba nuestra paciencia\" &nbsp;&nbsp; La República",
+        "source": "La República",
+        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUW9CRGQxUjE5aDVCU0Y1UHBkb1NXdkk2ZWJBLWNvOG5fNEtZLUt3elZRSk1pemJzVXJLcVpFZXNrMjlIckV5WEJLZEdtWTBncnozbVFFbnVvcWYtUldGbjV4bURESEVRcDIyeE5BRG5EV1MtZkZYcFVWek9EbmJyRE40S1dDMTlYSGU3ek9RaWRPQnR6bkg3VmRTVTZRN2FDeDBBWlIzYXpOWko4cmtzWkhKZUJLQS1OcldjUTRjcTJqbU5pSGpSOWNXd1VHTk5LaVdjM3RMZlY1M3hfQXNxYmFxNzRFOEF2UG1qT2J5QlB0NGVCT2VNcEZicWNmRHPSAYQCQVVfeXFMTmc1Yk5jZ29kMFM0VWcwRGh0TkJoa2FMOTNueXdiaVhCTlAtUFg4N3BVNjltUXYtRElCSWVKbG9YMGh5V2dfcDFZNzlxNjh2a0xJS0QxRHFPdU4tdXh4OUJuZExhZnlEc2RNWE8xc3dlS3Y2WFA4V1Z6anBhckNscDNJYWFsOFctUVF6S3d3QXd2RlJ2ZzluLWc3czJ6RXQxWVI5bEZXNmo2bGlERjYxSXpUQUw1REY4TnR3SHE5aFZWeUlfbmpad1p2bUhvSXhKQks2T3JiU1JnQ21aM2RpRHdlV1hzQU1vU1VEc2FaMFp5Sml4X1lGVTJXU3FrVk92aXVSRm8?oc=5",
+        "publishedAt": "2026-09-30T07:00:00.000Z"
       }
     ],
     "economia": [
+      {
+        "title": "Petro-Perú inicia etapa para lograr recuperación financiera mediante estrategia que genera valor compartido - El Comercio Perú",
+        "summary": "Petro-Perú inicia etapa para lograr recuperación financiera mediante estrategia que genera valor compartido &nbsp;&nbsp; El Comercio Perú",
+        "source": "El Comercio Perú",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdVhxcTV1dC1zbGdoMGZ2UmhXaXlxRVQwa21od0wwaGdZOU9rRzF1d19hNUtxSzdNdllpbmM1Q0d6dWUzbWxrS3hQeU9rZjRhR0tQamx3MTV5elFwUTJfQVF3ajdPOE1MVXUwM0NxRGJHMVpRdjNyZ1Zvak1sWWVXYXp0TGQweVdzZC1MZHA1OU5ycHR5eXlaNi1CUVVKRXdxVUFhM3RCejFGVzAxMnduajdQVzhwbUpqTXV5eDlZaXNiU0I0QU9GRG1sWmdRRGFlczJoVW5CUWFwRzJodVZNWTVIbkNCX3ViU3VDX0w5QW1VSkdP0gGIAkFVX3lxTE13YTJTYkFXbzk1cnRqdlgyeE1yN3BBMWw3OEZlZ0ItR1hLTE9GWlEtLVpYSGxtUTIyLWlVNXNWdXZ0TWZ5TnVzbUdndm4yVXMxUFcteEU5eEhnajBqandYa2NTSFE5WHFZY2RTZDJLemVDaV9FcE9OamlkMGl6eVZ6SjJIeWV1UldHdGFLcWNTMWdwWjFrNTUyMWlWTnZWZHkzTTYwNzNVQlJaRm15el8xTVFXRklZVW1XR3l0NTdWVm0wRTZaajhXYkcySlBDWmR6Y1ViVFk1cElTMkl1Rm9wMDVMTzhUazQwTkFoc3JWRTMyZFBvUk9fbEl6WlQxRDVVYkhBbFp3Wg?oc=5",
+        "publishedAt": "2026-12-24T21:31:45.000Z"
+      },
       {
         "title": "Peruanos recibirán bono FEN de S/200 también a través de Interbank, banco que fue amenazado con ciberataque - Infobae",
         "summary": "Peruanos recibirán bono FEN de S/200 también a través de Interbank, banco que fue amenazado con ciberataque &nbsp;&nbsp; Infobae",
@@ -111,13 +118,6 @@
         "source": "Gestión",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3FyS0V3cUQ2d1FfdktjWGxjcFRyblBtZlRJLVFnMFJ0TjZxdWdUemNxNU5WOE5RSFY2anUzWml0Q1FBMG05dFVLY0JyVmpVZzNfdHhudzBXOVJpQ3pMMk12RnRJUkNHa1Itd1FwWE9uNklWSndFT0VhTnN1UDlRWjAxSFBBRmtDdmtuY3h0OTI3Z3I5bktlNmhkYmdkNVlpQkUtMHpvM2ttMklueWhva3NNNA?oc=5",
         "publishedAt": "2026-12-23T18:30:51.000Z"
-      },
-      {
-        "title": "Interbank en el foco de la Comisión de Economía: Piden acciones para proteger ante ‘hackeos’ - Infobae",
-        "summary": "Interbank en el foco de la Comisión de Economía: Piden acciones para proteger ante ‘hackeos’ &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVGtHeDNna1JraXVZUjlVaFFnVTQ2cVhIUkdTNDNKN3RsbXRZc2tlQk1rckVDY0h5aHprWlJWU3dvZnNvWDBKeERURGFCUW5KYlFSRjRwcWJ4cFM2aGcyVWE4M3Z4MGlqRHJsREVzQUdjOXV3WDBKT0VuRFZwRmV4dDlXbTJKN1A5TnMtblZsTUU1LVZ6Y3d2RGFyT0NYUTB1aXFxWVpSZ1ZJRnVoQkpBd2gzMXhNTk9nZUVmWWpNeEV3RTZIb1NxWXdR0gHkAUFVX3lxTE1ZRFRpWVRKVU95MFNqa3dnZWVlb1I0NktPRlVIdEEtYmRFUDY0YV9pNWpLU1NieXBHYWgxZUtiVWdLd1pfd1p4LVZERzd2ZHlaYUdVR213WFF2aWhXY21FTjJtOEdLbkhzSWlTUm0ySFFBX1ZNMzFGc0JLbG9DZXNfcGVvX283Q3FFaGwxZk5sSDJEQ2pMT191VGJ1SmVHVng1NmdMa0F2R2pCXzllNGt3NFQyRkZMY3ZiQnBRMWVvdWZQWmlKRXZwNnhoOU9GSjExRWstNDNXWFNxblVTQUswdnNxdg?oc=5",
-        "publishedAt": "2026-12-23T16:44:00.000Z"
       }
     ],
     "sociedad": [
@@ -134,13 +134,6 @@
         "source": "Rebelión",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16SGNzYVdJem8zWmg0VURrS3BjTUVxTGZkNGVtMHVsbXM1MGIzeUxlOXlRU2daMDg0NHhVYkpKSEh4TDVYbzA4VWxWeGhPODJOUHROaHVpdmVOQ2cyLVpJa2Y3eDhtdE5s?oc=5",
         "publishedAt": "2026-12-08T08:00:00.000Z"
-      },
-      {
-        "title": "Gobierno dispone que municipios hagan seguimiento e identifiquen a menores de 17 años sin acceso a salud y educación - Infobae",
-        "summary": "Gobierno dispone que municipios hagan seguimiento e identifiquen a menores de 17 años sin acceso a salud y educación &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNc2tSQ0V2VG8tbkg1SVg4RWphTkwySTZ6bmdFc3V1U2JlRXE2TDk0NjlmenlTVFBHcGhMeHdhV3ByM3VLajFobV8tWnZTSVhmSWxyRzZwZjZjS0kxVmhwNmotN2QxQkJRRm1aOTE2WU42dHFvS1J3eU5ZZnlWZHl4dGRTeGlUWlRuVWtpNjhkczF5U0xfbElzZUlaVzBWbWxIby1aX2tGdzJRVmFFZkRQSWxXSC1TMlkwXzRPOUJobGw5ZVJuQ01LZk15LWh0bFJVQVc0bFFBa2lLQ1dUaEpSYmh2ejF5dmNvMTFybXd30gGIAkFVX3lxTE9KWmNhdE1kV2RNT0l1Q1otWmNhSHVvcVlvR0F4anRzeW1reU9vbDUzTDdRMmFhWV8wVW8zWk9ZaXhjN0E2c1NlSHdTNzd3NWg4NnFoX25mMHoyUUtQY01aZ3dfam83R1FXeEcxLWE1YTZxZFl0QW5fX3RKVGc4dFlBVmgwRnhST1hFekU0OEhkTHZlbnlsUElTNWhiRHA2cjV0eWo0V1dVWXNSMnNsYmY0RHIwSGUzay1jVjJhZTg4MjJaVE1Vdm9WelNTRG5Sbi0xYTRheTM3SjJoZGkwR3UwUUduQ05CSDVmZXFYY0lTTEQxVlBPTXAxNU5jZ182QjZqQUNJaXdJcw?oc=5",
-        "publishedAt": "2026-11-25T08:00:00.000Z"
       },
       {
         "title": "DL 1748: reforman el sistema penitenciario nacional para fortalecer la seguridad, la inteligencia y la reinserción social - LP | Pasión por el Derecho",
@@ -162,6 +155,13 @@
         "source": "El Peruano",
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTHlrWWJtaVEtdDFlNDZWRVhLM3ZNcE0tdG92RDU2OHN6SW9wMVJiczV4WGdJTWhaMEY2RTlJdmVOUHh2QnVTMWJxMWZSbGNYdTh1djhfTmJUMjNEVzhhV1NTdWNFbGx1bG15bjhRRUhjZHpudnNRQWc1RDgzS3hFM1B3N2ljaGR1M0RfWHlrbzJQZVNPRlF4RHREZG5ELXdGU3hKQU11ei1KdV9DYUVhVDY0S2ZVMmlJWm03U2VkVzZkWHZFZEt0Rks3OFFBVFZjVkQ5cg?oc=5",
         "publishedAt": "2026-11-21T08:00:00.000Z"
+      },
+      {
+        "title": "El Salvador y Perú acuerdan cooperar en seguridad, salud, educación y comercio - La Prensa Gráfica",
+        "summary": "El Salvador y Perú acuerdan cooperar en seguridad, salud, educación y comercio &nbsp;&nbsp; La Prensa Gráfica",
+        "source": "La Prensa Gráfica",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY2l2dVl6YkJ4SDhtNndkQnNMM3hQVnhTOXRrSnhTc0plTG9Iak5nak9SUVB0SWNuNkdYdzVrbkI0YWVDV3h0SFBpTXJaSG85OUxEWXBaWEMxUUZZeHc1VGtkUWpiLXVvSk5ka0RoUFZQT2I1ZVVxWk9QZW51bnN0LV9lb3lWVzJPT2NPTHJ0Ym82WFhqX3l5Rl9iWmw1WnFETXYtSFBUVUxPbl9GaGQ1YU5TZ1N3bzQyUmxpenBpalNtVnRUS0FJ?oc=5",
+        "publishedAt": "2026-10-30T07:00:00.000Z"
       },
       {
         "title": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN - La República",
@@ -187,18 +187,18 @@
         "publishedAt": "2026-12-17T01:48:41.000Z"
       },
       {
+        "title": "De ideas innovadoras a negocios tecnológicos: conoce a estas emprendedoras peruanas - Business Empresarial",
+        "summary": "De ideas innovadoras a negocios tecnológicos: conoce a estas emprendedoras peruanas &nbsp;&nbsp; Business Empresarial",
+        "source": "Business Empresarial",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSTZYN0VSSFNlOXpOUHB1VGpEZ3FXd1B5NDlJRUlxYWpwT3Rpd0Q2dEJHTGhLa2JLZExjVmVfWWdyV3c0N0ZncWJzVmM2LUVPRC1ZRGtBQ2VYb1NvN3Z2dE4xenVzV29Mc1FaNVpJczdBbGJPaFE3VktPQXA1eDA2ZmJCSXNWTEpObXZsVzhSb2ljMjNnU2RLNTExbHBudy1lcEhmZkZMWm01Ri00SjYxdzAyaERKYXlJMXpfSWlFaw?oc=5",
+        "publishedAt": "2026-11-18T08:00:00.000Z"
+      },
+      {
         "title": "Emprendimiento silver: cinco formas de aprovechar la IA para hacer crecer sus negocios - Gestión",
         "summary": "Emprendimiento silver: cinco formas de aprovechar la IA para hacer crecer sus negocios &nbsp;&nbsp; Gestión",
         "source": "Gestión",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWDFlVmlNcU9PdDBlZTJUZlIyenU0RTdxU2RvbGFNcDFIRFdzTUJYdnRwRHNNYlZpNWpEd2RHTE4tZ0hXTm04TXFvOFM4REdTWldCbWVmUGNGNzU3bmR0Q2JhLXo4ZkM3MFNYUFpvWTkyMlNIcXV5S3hUSHRCRlJWS09PRWdxdWplSld5cVNUcHY4bkhIRXNVeGxmSFliUFRrWDVWRnN4SFd6YWlZdzhzQkNRWVByMjRjTzh1djIweDNmb2R6akVpbkpaTQ?oc=5",
         "publishedAt": "2026-10-30T07:00:00.000Z"
-      },
-      {
-        "title": "EE.UU. ofrece becas con todos los gastos pagados a emprendedores peruanos: postula hasta el 8 de noviembre - Infobae",
-        "summary": "EE.UU. ofrece becas con todos los gastos pagados a emprendedores peruanos: postula hasta el 8 de noviembre &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZzA2b01wR1BJaTJsN08xN2hEa3JtczFNOUlkQlZPNGZMNW41M3Q3THFJWjlyRlBwMWNna1NHZTg3UnZQTkJnMENlbEpsZkh2Z2VPR0JyWEZfN0JIYnVqLXlSR1BlX1VfeHZsVmc3NU9KN19UT3FERklkelhiOXFYaTBxZ1NTYjB5VmhIc0pmdTZXRnRuTjhfelZ3c1hKX1BqRG9zTTh2WHFBNVppSTEyWGRpZnlqY2I3VUhHR3cxa3o1a1dtMHJFeXVoRC1KaS1vSEMxdGxWQTBPTHY00gH3AUFVX3lxTE51TEhLQzhPbkVxUl9wVldwZXBISkx2aUdac2ZXbUlUUXZ0T2ZOek0tZ0l5WVdlMHgyQjZhTTZOdVFOTW1qLWpmVFVqdmplNUY1NzI4ZktTbDVmNXhzSGNqR0FaZXJOSEg1b211VlNkeThQR2Z6Uk1wcTJZaDRhZTZJckZRdUZhRWdKRjJJeHlmT2E4dUVsRTBWeGI5ajVyVzJDSzB4Ri1oWTBYQ0RGaTB6ZUdHeHJYWFRyNkdMMTdMY3hKa0xwbWFNaUxTdktGbjB4MmpzdnphaHpzelJHc2lPOFd5NXhKdjRla2pfbDh5YnpSMmlNcGM?oc=5",
-        "publishedAt": "2026-10-28T07:00:00.000Z"
       },
       {
         "title": "Egresados de Administración de Empresas ganan en el Perú Business Fest - Universidad de Piura - UDEP",
@@ -215,9 +215,9 @@
         "publishedAt": "2026-10-13T07:00:00.000Z"
       },
       {
-        "title": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima - latinanoticias.pe",
-        "summary": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima &nbsp;&nbsp; latinanoticias.pe",
-        "source": "latinanoticias.pe",
+        "title": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima - Latina Noticias",
+        "summary": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima &nbsp;&nbsp; Latina Noticias",
+        "source": "Latina Noticias",
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVFJjYzhEVGVBdGJDdUdsaGMwa2FmT3RNeDdyanh2UVI5VG5Scko0ay0weGFwY1FnZGpPOGxOYTk5UXRFWHd2ZnRjWmJYOHRBTUdSWjd4TFdZenI4Nkd0ZEYtSW9yM3F3Vi1rRDV5MXZydW1nb2FnTVBac0lqWWRQbkFCX0RXUkczcFNoamtfWXFRVndkWDUwUDFQOHRVUWdDNVJTNGlwb1RSNDR0VUd6d29ScHh3R25MNEZraHl4alUzb0dXVFpxaXNGMThCV2dlQVh2WWpyY0FVbU9wb2c?oc=5",
         "publishedAt": "2026-10-13T07:00:00.000Z"
       },
@@ -287,11 +287,11 @@
         "publishedAt": "2026-10-16T07:00:00.000Z"
       },
       {
-        "title": "Escolares crean prototipos con ABB y Junior Achievement Perú - Revista ProActivo",
-        "summary": "Escolares crean prototipos con ABB y Junior Achievement Perú &nbsp;&nbsp; Revista ProActivo",
-        "source": "Revista ProActivo",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWFpsckRsTVE5YXZPTVZJVnR3djRPeUhnSDdRVU9ubHhzNDJPbEpiU2FNbkpNMlp6VVZKMXQyYjY5akxxRnRRNlJMVE5SVENyQ1QxWFdndzJJNGREVHR3LWlwWTZyTkFwRDFwZFpXT0NsOEtGUW85SW5nNzhvZmZ2YzNjRkd4eTZMYnVRT3pXZw?oc=5",
-        "publishedAt": "2026-10-16T07:00:00.000Z"
+        "title": "Competencias para liderar la innovación: 9 aprendizajes clave - Gestión",
+        "summary": "Competencias para liderar la innovación: 9 aprendizajes clave &nbsp;&nbsp; Gestión",
+        "source": "Gestión",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVElickVobE9LM1B4N242VXhZb3JYX01XVXJFMklfQmNhWFhpdTA2cHZLenJ5SEZiR2hKcVVkWGdZQUIyV3U3MjNCX3pkN0JoX21UUW5Nc0JWSVFkeGZ5Um53bUxlblJLSWRkOXdFYTNFZWQzcVVodno0UUd1X1ljM0ZDck96X0hIeGljN1lHQlpJaVVWdnVBenJ4cERMT2U0Y1ZQcHluaVRkSE0zVWFtcE4xWlZCYVFBOFZXNHhYVmkxc3FMWkdOMVBXZHlmQWNhOHN1TFF0MmZDQjlWZENXWFdhTW9iUXRNS29sMXJSOXVyZw?oc=5",
+        "publishedAt": "2026-10-05T07:00:00.000Z"
       }
     ],
     "ia": [
@@ -342,7 +342,7 @@
         "summary": "Perú va quedando fuera de la revolución de la IA &nbsp;&nbsp; Perú 21",
         "source": "Perú 21",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYVlVSDFudWdMeXB3TkxZZTE1cnFpMmR4UjhpZXNOTVVpVi14bzhfU3RsTG5ZNFZYZ0RnVl94SWJGWnFRQXB1Q09kWU9MYW1TU09uYVEyVFZFNUdPYW5iY2pjdmtFUTIwa1YzNV9FczRZR3ZvYjZCYXktTThyTXBSbUJlRnNfampHNEtzcGZyX0s?oc=5",
-        "publishedAt": "2026-12-21T12:35:01.000Z"
+        "publishedAt": "2026-12-21T07:03:40.000Z"
       },
       {
         "title": "¿Por qué la IA en el Perú se queda en el piloto? - Forbes Perú",
