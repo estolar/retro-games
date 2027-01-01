@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T18:28:12.781Z",
+  "generatedAt": "2027-01-01T00:03:16.236Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "topics": {
@@ -64,6 +64,13 @@
     ],
     "economia": [
       {
+        "title": "Precio del dólar cayó hoy en Perú: Así cerró el tipo de cambio este 31 de diciembre - Infobae",
+        "summary": "Precio del dólar cayó hoy en Perú: Así cerró el tipo de cambio este 31 de diciembre &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQm40S3hsOUJzS0JkZ0llNjZVX0dqZEpOa0w3U3dvWnZMM3lkWmVseHJJc05xUUI0U2Q0alUwalo4RkxSRjRKNDdBZVF0TWhZWFhOU2VJLUpaRUNZREFzeTE0SFNTbmFxTUE0cWtnY2dtSEZkczNBMzV5MVhvcDI5VkR3c0xFVEFLUGVpQ1hvSG1HNy1zWUJ6MlBBdjFXbm9oWXhJ0gG-AUFVX3lxTFBfd2VOb2xuYVloVW1HTmtwQ1VOSkNOMDR2OC1jUlh2eFNXUVVtUnp1REVjYUlfLWs4dmZheUNmemlPZm1uMGJuNWo2REYzM1gwRnYxeXR1YzY3aFd0bWhBbndHNmcxcFZ0RjdvaDE0SXZYQXk5dzhlTzMycHRjS3FXc19LcW85d3UyZzc3YzYtc3Bzd0lvNUtYeDhNZks3cUlJbjNyYW9rMTRlbTdYU0Q5emxuWkNRQVQ2MnhNclE?oc=5",
+        "publishedAt": "2026-12-31T19:20:00.000Z"
+      },
+      {
         "title": "Economía peruana 2027: crecer no será suficiente - Infobae",
         "summary": "Economía peruana 2027: crecer no será suficiente &nbsp;&nbsp; Infobae",
         "source": "Infobae",
@@ -78,11 +85,32 @@
         "publishedAt": "2026-12-31T16:47:00.000Z"
       },
       {
+        "title": "Bancos en Perú: ¿habrá atención presencial el viernes 1 de enero por Año Nuevo? - Infobae",
+        "summary": "Bancos en Perú: ¿habrá atención presencial el viernes 1 de enero por Año Nuevo? &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ0hqREtsWkZ0cXd1VXB0N3B2Z2NZeC1GR1htSWVvY3AyaEo2WHVOSmRfdzc3QXNvY3ZLbkRLU252dkdZcmxmX1R3c29oRkcteHBqdHcyZERRZzdZOG9XYmlTVF8xZXBNZ2RENGZBSlh0cy1oQmFHbU8zeWNqSEJsWXVjVGNqOHVlV29STFZyc2I3T3cxQjVsMTlkbFNxTEg2YlZRMXZTZWVlMHZlOUI4dTlmY3ByRWtE0gHTAUFVX3lxTFA2YTdCTlRwRklUd3czTWtmMFNXNmNvclh0Z3ZMbUFGbjhSUXFvTXFkVGtMaE1WZmVLTFdoQ3N0dkJ5c0lwNWlpLURkNnA5YXkyWkZmVFVnTzZzVTdWT0JCdDhFNXkzbkdLZS0tTngyUGpNdGRnLXd0Mkk0ZlFkaVJwanNHTi1fX1l3WS1seE95T0FNSmdzRjdRQTdtaE0yOEpwUWQ0bDl2T21ZRGJKWGRkRDBqQm5XTlcwemNiV3lsOEF5WXdTc3Y2T0UweW9FRVMtVHc?oc=5",
+        "publishedAt": "2026-12-31T16:27:00.000Z"
+      },
+      {
+        "title": "Feriado del 1 de enero en Perú: ¿qué establecimientos estarán abiertos y cuáles permanecerán cerrados? - Infobae",
+        "summary": "Feriado del 1 de enero en Perú: ¿qué establecimientos estarán abiertos y cuáles permanecerán cerrados? &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWVRBeTlYVnJFNlJWWWc4QjRMdi1YMDFRN0xtS2hvbFdaRmVJdWJwb0U1X0o3WTkyZXZ3UlZLN3JPZ2JDWHB0N1o3cVpwd1Bla2lpN051bUc3U3NTR3NUbFA2aWw2UzJ2bVIzeXZIVGttcW5yY1FyTUFacGY5aktVcmNmYnh0NlZyeFdfWkhNYW9iUVNjY0N6dVZhSXpIR1I3VEI3SFJEcWdWU1A3bjFwdlJkT1dLSDZPeU1JTnVEVWZWTi1meW9FYWlhbmE0bHQzc3JXLTFQWdIB8gFBVV95cUxNaGJiRVVIeUdTS1RUTDBvUGl4ZEZNMkpnM0tORk1DOUtSM2x5SVpBNVpVMzhDZ2NaOGpUZ0laRE9vcF96MG1USnRGZ1puRUY0SGtkdVJPZzBzT2drQkh3ZDNwZmhmQmk2a0hJRVF3emhCdHVFcGhocXZiVWxremI2WTQta0c4MEZuOWlNQ0VsNDhDeS1WREZ2OXNYaU0tQk9McXVaNGZaejhZRDRNVFo5b0JQOWRwbFB3M0o0cUVWTW1EOGdZTDJDUHNKbU10eFdJZlFLSWNqN2dXMUxldktCUmJhUEtNeTl1QWdsTnhCU3RDdw?oc=5",
+        "publishedAt": "2026-12-31T16:23:00.000Z"
+      },
+      {
         "title": "Apuestas económicas que alimentan el optimismo en 2027 tras El Niño - Gestión",
         "summary": "Apuestas económicas que alimentan el optimismo en 2027 tras El Niño &nbsp;&nbsp; Gestión",
         "source": "Gestión",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcTliUV9aanhzcTVjSllJcGlRWmdneVdpQVhuMUZzSTNyMmxpUE1HTEk1cTVqdS1LQmxoZTM5SjBmNVFTckNZdHk2TW1QS2lTa056Y1ZHMHcxVHpfaVl6YXRWelJZcTQ1U29uaGN1WXZMXzdnaHItTlpPUnFfbmZhWUtwUlI5UEU2YVZ3YVhHM3lNbXB4Mk1KcU5Fc2N1YVFDTUc3RzdCTG5XX0EwdHpnWllBMllPZ1JQMUtF?oc=5",
-        "publishedAt": "2026-12-31T12:49:14.000Z"
+        "publishedAt": "2026-12-31T14:49:00.000Z"
+      },
+      {
+        "title": "MEF aprueba el bono de S/300 para trabajadores de Educación: Destinan más de S/11 millones - Infobae",
+        "summary": "MEF aprueba el bono de S/300 para trabajadores de Educación: Destinan más de S/11 millones &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWnRzVlNKR1o4NEt5TndIb1VsdE9WVHRwc2hWR0N1Qm1wR1lVLW4zOG9seTRzMlQ1dmhiT2tRUXE5N0lnQVFGZmsxS0owN3VuVllvWTlpRUhrMXlmak1lVmhxSDhobElKTnVzamNjZC10SUdBdWlfb3pwMkJPVFJFUDMyd3p1VnN3NUtTN0ZfU2hCN1VHb2FFb3VkeFE5RVpYWnVER1lWVVNpTWhGYUJXUTZsSmlkd1BTeTg2S3JOVGJSX3pwVTNn0gHiAUFVX3lxTE9qTlowZGFZWEpLdTRGZGZRMFBiRTUxWm80TmdFS1lFWXplOVlkN2JXaFRmbmZDMXFVekM5dFZqWFMwRmNYZ09ZR1Q1b1d3OERmSGE1bmpOczI5YURnME1KUWlNelJkNFhWSW1hWlBuMGVmODZfUFRfZFFoU3czTzA5anhIMm92cE1PQUhyTFBNcGtMVm1QSXdtVVlKQVNoNmFITEQ0NWhNR0ppQi1wS09tcktGUmtidU53VDVfUC1nZFJwalQ3UWdpNXJlZ2RvR01GWk5jT1p6dHNRYlR2YjY3VlE?oc=5",
+        "publishedAt": "2026-12-31T14:40:00.000Z"
       },
       {
         "title": "El desafío de evitar que más peruanos caigan en pobreza pese al crecimiento económico - Infobae",
@@ -90,44 +118,9 @@
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb3ptSE80aEt6M2l6VVpvaEZ3V3RGZjRVdEhqZmVQOWFtQlNFNGlpanpjd3d5em9pcElWNExpYVRGZGdZRmdzSzJXUm9sbzZfTUlmX3hEbXZ2WXpScS1uRll3OWMwRGRBRHdYVUpGOVQ0dFZ3ZTlhWTg5bGU2UFVWdUI3NnJiREtOc283bEpqWmlQczNDZUFXNElfeEN3ZTdTU3BqalFMeUprUWVtZzYycjJtTmVHOVNvRXJFdm1zclNEREtw0gHfAUFVX3lxTE4xamRWZUJ1aWw1cDlVeExfRWlrTGtDQmRUS1pMR1RHNk9wbzJQYUJ4aXFGMy0yZjBCU3A4UXBUVGJ2UnFKTnNCd3hvVG9mSF9KV3FMOTFWVzZnRFNURVR4aHkwbTdtMHRaVUtDcWk3NDYtem9PYXNPM3RzWHRBdEl6alJKVTZKZEZ3Nm5zOGhYMHBrMk9OUlo5TUd3UjhTSl9RNExnem1DOEx0QW95TTRvbkQyV1A5ZjVCWm45VTBPdHQzT1AyLWNUdjlGaV9Gd0VNTGNUNlh0cWZKQ3IybXc?oc=5",
         "publishedAt": "2026-12-31T11:40:00.000Z"
-      },
-      {
-        "title": "Nueva ley de contrataciones públicas: Congreso propone impedir licitaciones a quienes adeuden más de S/ 27.000 al Estado - Infobae",
-        "summary": "Nueva ley de contrataciones públicas: Congreso propone impedir licitaciones a quienes adeuden más de S/ 27.000 al Estado &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQak9oSW9vV1FycWFJeGJxRnpjMUNDTFF5WEYyMWZoUGozSVRESVhyd3VZU2JPcUlVYm0xbnYtRUx1Q0twXzlUS2htbXZ4Zk44Q3VvZ1VUc2Jlakg0bU9YbjVfS2NiQW5EaHhrOC1hYzN2MUl1QThqbGpQTTJWNjhvTXhBTHdSNmJmUmR2Smd6NUMyOFdaQ2lsTzdycUFhZ3FUWEp2VVJ5Unl5V0xSc2NCYVUwMkljQ2hsVU5mQTA1S0Y1UUNDTS13bl8xRzNQOTVLNi0wcS1vQnhReUlIN0d3M0tQUkhLMllodFdsMjFKa9IBigJBVV95cUxQSXdoRmdBNmp5MWFMay1QWWFKYlFaNWt6eDQ0QnJlNXZBSUFnQWQySy1OeXJGOE1PajNKcmU1aHNZSmRGVy05Rm8zNktRckRfLUdJM1J5TExkVWpWMXNtRXI5Y0U2UlJNMTlHOUhoY01DbjJwU3lYd1ZGT3FZbm9hZk5YWGNNazZxcHJmV1RvMWtNb0hkN0EwZVhqWnpCa0hzb3JVa1hqSW5qVk90QnVmWS1McHE5dnZvckdjUXhvQm0xYVBnaFFnYlRDX0RIUk9CVk1vX1ZRbTJ2Rk9zaHI5bDV0cjg1a3puLTZBY0hzT3ZrN2RCVmNpbnhHVV9Ld1dyY05hTnBuaFdqZw?oc=5",
-        "publishedAt": "2026-12-31T01:52:00.000Z"
-      },
-      {
-        "title": "Perú sigue rezagado en turismo internacional: Chile y Colombia ya superaron sus cifras prepandemia - Infobae",
-        "summary": "Perú sigue rezagado en turismo internacional: Chile y Colombia ya superaron sus cifras prepandemia &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdDg1eVo1WTVxM0FVM1E3NHpkbkgydnBCeE9ZVDVnNUs1b29VYkotTFF4SVFrUkNrc29CTXgzdkhjd3lrZGF2MmJqTFlfaFNMQUJfVm1BcGYzSk93b3VXQUpMZ3kwYnN6OVVjaGZYLUw0RExUN1hoQUdpeUFMbEF6Vl94ZkN2LXNNbzN2XzBCOGMyUURfTHRlSU02em01X1pOZ0JBTDZia1hROGVFUVdxd24zelEwRDZaMmlidVA2Uko0R2hNWi1OQjAtMUdxUEtoaFZIVdIB7wFBVV95cUxOZ2k2YU83NUpqdjJPUHYxNl9PVEhhLXNDSkJjY3IyWUI0LTdrQXQ4T016X1FPRnB0VzJVMHQ3MF9iOEw2WllSajFZejdSblRhaTNlQWxPQU5ueHNqUmhtMHhUSV92b1Rmc1lzNThkU1NGaVVrUm1CRFFObEdQaWdLSFVpWldnWnR1Z3BFT242ckxjN0VQMnZ4S3R6X3FWWkpleTNPZFVfUnhmWUYydUFLMEJEc2EzNHBzY1dfTk15dVc5OWx2ZHhlc2lfY19IaVRBMlVKa1BveU1NWXlQeHU1ZW0xZVM1RmpwVUtSMm45UQ?oc=5",
-        "publishedAt": "2026-12-31T00:32:00.000Z"
-      },
-      {
-        "title": "El Perú cierra el 2026 a dos velocidades: crece, pero todo cuesta más - Diario Altavoz",
-        "summary": "El Perú cierra el 2026 a dos velocidades: crece, pero todo cuesta más &nbsp;&nbsp; Diario Altavoz",
-        "source": "Diario Altavoz",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVkVwdXZIMllHN0R1TGsyMHhxQ3JSQnhJZmpmSVluS0hxUW9LUVNhMGN2WmZtcXJuZFg5d1NGM1BnV2pjcGt4bEtXUUlQczdlNlRVX05lUkdQR3oxdVFkaS10ZFZEVGJldkxIT2d4OGlDZVIwZzNpVnEzWkdsd1NmVFhvSTRJR0MyZzVyU1BSX2VfaUtxc1ZBX3d6WEg?oc=5",
-        "publishedAt": "2026-12-30T20:44:19.000Z"
-      },
-      {
-        "title": "Perú no superará cifra de turistas internacionales prepandemia, según el IPE: las razones - Gestión",
-        "summary": "Perú no superará cifra de turistas internacionales prepandemia, según el IPE: las razones &nbsp;&nbsp; Gestión",
-        "source": "Gestión",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWQ5XzdvUVY1LW1DWUs0TlpXZkFQWUNjdFpLZXc1LTUtVF9peUpFV3VFNjA4OGtWdWNUakNkRV9qVk9fTVN0emxSdFlhMEI1OTk2aUFKaU12RGM5QWtGODdmZVdRelpkMEc1UzY1bkRGeUR1QVU5UkdnYXpySFNYc0syZjl0UUUwVnZkc1dEdl9IOTJDTFF1WXJNeEhpMzB1VDNuUW4zNDZoTnFqNHN1X2pB?oc=5",
-        "publishedAt": "2026-12-30T20:36:05.000Z"
       }
     ],
     "sociedad": [
-      {
-        "title": "Cuál es la ciudad argentina que lidera el ranking de seguridad, salud y educación, según un estudio - Radio Mitre",
-        "summary": "Cuál es la ciudad argentina que lidera el ranking de seguridad, salud y educación, según un estudio &nbsp;&nbsp; Radio Mitre",
-        "source": "Radio Mitre",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMEpEWkVZaXU4NlNleDlrNW04eUdkRGRiUVVER1k4dFZXU1NUdXZCenNKS0k3MDdxUTRHSDB2NlFPOGVzQ0dkc0VwNURQaC03dUg5Rkd5YXRLX2dCbmFGYjFHREdlb1otbFRnN3RxbzhTSl8za0pOQzRlaW54clpQRDdHaVBBZkhORzVCb3dPcVhVbFdZbjFPUHhObkRSVG9rSGZWQlFtRXJrTlRYNDBRd0szY0djLWlsOUJob1BIQVhSY1NSWjYtWUNTY1pOMTUxbVZVZ2tGYlQ?oc=5",
-        "publishedAt": "2026-12-23T08:00:00.000Z"
-      },
       {
         "title": "TUO del Código de Ejecución Penal (Decreto Supremo 003-2021-JUS) [actualizado 2026] - LP | Pasión por el Derecho",
         "summary": "TUO del Código de Ejecución Penal (Decreto Supremo 003-2021-JUS) [actualizado 2026] &nbsp;&nbsp; LP | Pasión por el Derecho",
@@ -176,6 +169,13 @@
         "source": "Facebook",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOb1Y1ZmlRVUJuZkVNN19sREt2OHh0emZ0S183S2ZjbFdsaHUyX2M1ak45OXN3cVQ1ZHhYdVd3SlFiTkVfWDZ3d3NIb1Q3ckItbFpocnVyeGNMS2tLSFluT1V5YVFMOWRWeU9VT0gxOG9WZE1GYlo1Q0JrM3l6V2lHeWwwQVE4MENtSHpNeEh5WXFGb29MbHV2bUlhMDVZbkdRaWtoTWxtRE1Gc3ViWi0zLUZPa19aYjM0Sm5mMzhIRWNhNS1sZWFWOHpORW1Dek1Cc19KR1NGY1lkdXNEbmVOR1Fmbw?oc=5",
         "publishedAt": "2026-10-13T07:00:00.000Z"
+      },
+      {
+        "title": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN - La República",
+        "summary": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN &nbsp;&nbsp; La República",
+        "source": "La República",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdHlxN3pWUU9DenhObS0temJHTWt6UGoxWThSTEVydk5Sa2U0T0tGZm00VDdEbUJIMnlUQlg4bnR4WEQzME41cnhTUWdYT2VfanpPa3VIS080Q1UycHB6eWtpZEF2ZnM0dDV0bkhmNUtfRzByY202dWt1d2hsWWlrUUdCaGsyZHJNcU1ydWNuOFdPUGcwb2gtSW9TbElROW9nakxmcm03cUFDMEZLT0pXbVpIMlNXdUQ2a0Q2UEw3WkNoVXBjYVc4ZUlFRXRfUVR5alRydkJ1dG5KUkxnQkVEVklGb1RDTWVsMFHSAe8BQVVfeXFMTURTcmlRY1NnMm1abmptUHIwOW1GN2lzc1Z6c29EZFN3bUFUOE50MlQ3MzNSdFhIY2o0X3JveTI2WnRqajNwOEljMU5TblZvbHhZUnMzVk5OaGdNelV6dmp2LWYzQl9ndWNjd0tFWnMyMEIxb2xlMm1nc0s2TEc3SlFrVlIyYTJ2aXl2N2NoZVRNZ1JkcjNhRVJuLWtGeThCQ2hMUUpiYWZfcTZaOEQwcm84TmNwSzlMbGY4dl9ObWNXMVFBbmVpSEdyS05XeG9VLWVGcjNZTDE2Tms1TTVfMWFXWmRrM1l3Tlg1N3JDVmc?oc=5",
+        "publishedAt": "2026-10-02T07:00:00.000Z"
       }
     ],
     "negocios": [
@@ -266,17 +266,17 @@
         "publishedAt": "2026-10-28T07:00:00.000Z"
       },
       {
-        "title": "Escolares crean prototipos con ABB y Junior Achievement Perú - Revista ProActivo",
-        "summary": "Escolares crean prototipos con ABB y Junior Achievement Perú &nbsp;&nbsp; Revista ProActivo",
-        "source": "Revista ProActivo",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWFpsckRsTVE5YXZPTVZJVnR3djRPeUhnSDdRVU9ubHhzNDJPbEpiU2FNbkpNMlp6VVZKMXQyYjY5akxxRnRRNlJMVE5SVENyQ1QxWFdndzJJNGREVHR3LWlwWTZyTkFwRDFwZFpXT0NsOEtGUW85SW5nNzhvZmZ2YzNjRkd4eTZMYnVRT3pXZw?oc=5",
-        "publishedAt": "2026-10-16T07:00:00.000Z"
-      },
-      {
         "title": "Perú Business Fest 2026: innovación, inteligencia artificial y oportunidades para emprender - Trome.com",
         "summary": "Perú Business Fest 2026: innovación, inteligencia artificial y oportunidades para emprender &nbsp;&nbsp; Trome.com",
         "source": "Trome.com",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZVJkekMyMWViTm5CMnJKVURrMElOTmxIVlFiYlMzZUUwMTNQdnRlSFpEdllGOXRTc2ZPNmtGcXN2RW12YVFVSkh5amNiTmxsMy04NDlBWGl0ZjQ5c284MmhmNFNta3NFZnowVUxZSU1GblFyMVpOQjA5ckU0clZkUzMwX2VNRVdNXzNDcVI1RW9DWV9MXzE2WmM2RGlEZmNuMXAxTWJGbW12OVE0M2ZQLV9JbDRHWllRVzJIT0QyOC1vRGV3UkHSAdoBQVVfeXFMTjRsemR4bV9tUEZJZWZmelRuUjdRdzRxVXozUmtpV3Y4N2I0ZnRlc2FHSVBQVkxTMXZrbHpwU3R0MW5wa1dfN29ZSXppUGhncExPUzJvc3h6TFV6YTJCNGpyUzVDSG5ZeEJ0MzdJNTZyU2p5eVluNVlPSnRIQkY3b3MxZ2pxYmpVN1d3aE9SVzNqQ2h4TEpldnZIZUt3VlhpSktzUDRGY3U5emJWWVNrT0Z1WTZOeEVWZHBHZkRRaU85bDVZQjBWY2RlYmlBcVV0UDZGeHhteVl4cWc?oc=5",
+        "publishedAt": "2026-10-16T07:00:00.000Z"
+      },
+      {
+        "title": "Escolares crean prototipos con ABB y Junior Achievement Perú - Revista ProActivo",
+        "summary": "Escolares crean prototipos con ABB y Junior Achievement Perú &nbsp;&nbsp; Revista ProActivo",
+        "source": "Revista ProActivo",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWFpsckRsTVE5YXZPTVZJVnR3djRPeUhnSDdRVU9ubHhzNDJPbEpiU2FNbkpNMlp6VVZKMXQyYjY5akxxRnRRNlJMVE5SVENyQ1QxWFdndzJJNGREVHR3LWlwWTZyTkFwRDFwZFpXT0NsOEtGUW85SW5nNzhvZmZ2YzNjRkd4eTZMYnVRT3pXZw?oc=5",
         "publishedAt": "2026-10-16T07:00:00.000Z"
       },
       {
@@ -303,6 +303,20 @@
         "publishedAt": "2026-12-31T17:07:00.000Z"
       },
       {
+        "title": "La tecnología en el 2027 y un reto para la inteligencia artificial: resolver problemas reales - El Comercio Perú",
+        "summary": "La tecnología en el 2027 y un reto para la inteligencia artificial: resolver problemas reales &nbsp;&nbsp; El Comercio Perú",
+        "source": "El Comercio Perú",
+        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNR3E0TFdvYl8yTXprY1FYd0hkMTFnaTZwcWo2dFY0QUh1d3FfLUk1bWJtbEZlTWRRQ2VpbUh2QXgxQWJ0MzVsdkl0N1o1Mm8ybzZpNlZ0SUt4WDJCRGlPZ3lLRENoVFhTWlBQV1lBWXRhYjZlWWZCZUgwdEhUeDluUnRtNFpRUm14aGVuVW42UWNFa0xyN1huaU5fcHNGdW10Sk52emIwTEpSWl9xbTVUV2NWaWR6eVlWTnAyclpIeHhadkNBaWgza0o0a0NSUXhKZHhhaFNwQkVIM180aVBMcE1tcjdyT2Z4YVRwTy1PeFZfbHVBVW5RWGV6UHJYcjZSeWdEeWpQWXYtYld6SnfSAaICQVVfeXFMTXRFVWV4d2l4a0ViaDdBQjFqTWUwOVZSSkxlWUN1N05FVFp3bUh2eG16S1l5bHN4NXVWRGktZUM2T0szRzUwUDg5X3hlVGZtbndTLWE0MEJuOHpqS3gyTUJaZTVteC1JS1llOXo2dnc2UVMtZGFscHdzakZLQ2w5WnJxZURWVmdEaWtLUTdPVlFxSVM4Q3N0X2syQ0pPamotbklRSjlpZm9QemRiOTBzUDBpWmU0UnJFTkZqVThCTlYxQVJyTE1UUFgxeEJUdUNIRHpYQk9MZmR2emstbjhldWxJN1NkWlVDSmxDUFZoX1BOMWU1SGZjOXJtVG1FNkNXTDJEYm1pVDFnMmRVQmNFd3EzMXB6ZTFoam9YYmpsbGRnb1E?oc=5",
+        "publishedAt": "2026-12-31T16:30:00.000Z"
+      },
+      {
+        "title": "Un juez de Perú se deja en una sentencia la respuesta de la IA: «Para la redacción de este fundamento en tu proyecto de sentencia, he preparado una ampliación técnica» - La Razón",
+        "summary": "Un juez de Perú se deja en una sentencia la respuesta de la IA: «Para la redacción de este fundamento en tu proyecto de sentencia, he preparado una ampliación técnica» &nbsp;&nbsp; La Razón",
+        "source": "La Razón",
+        "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOcnFUbklxaXQ5SzBKUnllRlVpTTFVQllmV1l2LXVPSlRDT19aMGdPeUdvUGpYN1BUdDRXV2hiUy1nbGw1TU9QbnZBNjJSRVhKbHQta2lad1cyWFY5MS1Qd1RfRzY1UXpRZGtVLWxud1pYUVk1Ql8zZFBGU05mTTNSYzNOaktOZlJsR0hfTEtoZWxZLXE0Ylg1TjA4S2ZCYjNXX1lfek1LNnRDTDRXeVlmZGJQeGpVdjh6cU1taTd4clpMQWNoWFcyVjN5aWduVWt2NUkzekpyQXZQYVpMdHROZWNYYmN4U1JMczRHdFBiSEwxSEQtRklzWmpDbzlnOUl5dEVnTjUwQUlCcmt2eE5RSkFoNEZVbW9oNHozRE11QlRJSjdpREROeml4cGpXNnU0RzhLb3E2RkI0cGdXZm1RdWZSSll6Wkk?oc=5",
+        "publishedAt": "2026-12-31T12:15:00.000Z"
+      },
+      {
         "title": "Fraude digital en Perú: 74% recibió intentos de fraude y 92% teme el uso de IA - Serperuano",
         "summary": "Fraude digital en Perú: 74% recibió intentos de fraude y 92% teme el uso de IA &nbsp;&nbsp; Serperuano",
         "source": "Serperuano",
@@ -315,13 +329,6 @@
         "source": "El Comercio Perú",
         "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPVTBPbHVINDZRRDF6R0tDY3lpeVlBQVFwZXZzM2tpQUZyWGkyQlQycEJJb3YzVm5peno5U053Ulpmcm80WHB4akJVd1ZXM0JrajZJSmJqS2JLUE1aaTZVQ2JaV2pDWWRzUWtoUXZ4NHhCVk5mVmJTcmFLRUhYODJsamRKb0FmM3FkY2NuVDItWVppMWR6ZEV5LWFjUm9lRDNYZW1YbEdBakRodVpuU3R6eVRSNE5XeTdfWHJJQlBTUWxuVkc2ektWajhrWTIxOHlfcUoxS2FBSFNFUU9GMG1LczNib053Rl9PVk44aktKMXdyZHpzcjhnQ0RILVpIMDhkbTE4VEVETHZIM0xsUFctSkhmMUNUQTDSAasCQVVfeXFMTURsR1hWNGtDSHk3OWNXOEc1YjdEQ3g0QlltcWczU2RRRE9JSHU2Mmx5ancxdnNMZFlCSnpJemFnRXA3TkdjOVFlQk9CemRJbmhYWVcwZnVrUExESEtpVmE2enBibnNPZlpCTEVmazlhalZpWVZQbWRvZ21QNVF3WW5xeHVET1RvbTRKU0JSYnJCN0FCVEQ5T2QwYklQdkppTlYwTjc1Rkx1bVNab3d5NG5lcG9ISFdwODl2UU5IcExySU5IYjU5UFBqNU1DWDl5OTRhRk1lemFwaXZIYTgzYWMtUXVSYUU4RmFTb2Q0UXpSVk5jQzVPSlFwVmFpS095Nml5RnprVTNCOW1UeXJkSzRtdUZtdkhqeTZqRGJIM2lwMU9iMmNHeWg4RG8?oc=5",
         "publishedAt": "2026-12-30T15:08:20.000Z"
-      },
-      {
-        "title": "La tecnología en el 2027 y un reto para la inteligencia artificial: resolver problemas reales - El Comercio Perú",
-        "summary": "La tecnología en el 2027 y un reto para la inteligencia artificial: resolver problemas reales &nbsp;&nbsp; El Comercio Perú",
-        "source": "El Comercio Perú",
-        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNR3E0TFdvYl8yTXprY1FYd0hkMTFnaTZwcWo2dFY0QUh1d3FfLUk1bWJtbEZlTWRRQ2VpbUh2QXgxQWJ0MzVsdkl0N1o1Mm8ybzZpNlZ0SUt4WDJCRGlPZ3lLRENoVFhTWlBQV1lBWXRhYjZlWWZCZUgwdEhUeDluUnRtNFpRUm14aGVuVW42UWNFa0xyN1huaU5fcHNGdW10Sk52emIwTEpSWl9xbTVUV2NWaWR6eVlWTnAyclpIeHhadkNBaWgza0o0a0NSUXhKZHhhaFNwQkVIM180aVBMcE1tcjdyT2Z4YVRwTy1PeFZfbHVBVW5RWGV6UHJYcjZSeWdEeWpQWXYtYld6SnfSAaICQVVfeXFMTXRFVWV4d2l4a0ViaDdBQjFqTWUwOVZSSkxlWUN1N05FVFp3bUh2eG16S1l5bHN4NXVWRGktZUM2T0szRzUwUDg5X3hlVGZtbndTLWE0MEJuOHpqS3gyTUJaZTVteC1JS1llOXo2dnc2UVMtZGFscHdzakZLQ2w5WnJxZURWVmdEaWtLUTdPVlFxSVM4Q3N0X2syQ0pPamotbklRSjlpZm9QemRiOTBzUDBpWmU0UnJFTkZqVThCTlYxQVJyTE1UUFgxeEJUdUNIRHpYQk9MZmR2emstbjhldWxJN1NkWlVDSmxDUFZoX1BOMWU1SGZjOXJtVG1FNkNXTDJEYm1pVDFnMmRVQmNFd3EzMXB6ZTFoam9YYmpsbGRnb1E?oc=5",
-        "publishedAt": "2026-12-30T13:21:10.000Z"
       },
       {
         "title": "Tecnología e IA en el Perú 2026: lo que llegó y lo que viene en 2027 - Serperuano",
@@ -343,13 +350,6 @@
         "source": "El Peruano",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSF9jYU9kNUhaVTVUV2VKSHpnM0l2VHBtdVFJNUMwMS16STNGakcwR2U0VE9mQVZ0SXo4OGxMdzVjNUw3c0VmZUxDNlp0VFdjZkhRUnk4aXQwOGdCVzZmUzZkczh4cmJuZUswdmxzcjZQQnQ0UHY2NmpVRXVaTUdPVl9ZOWUxMEVpV2xnTWxobDkyTjMwUjFnNjJBbWF6T21iVTJ1Rm13aGplNmtFb2RNSw?oc=5",
         "publishedAt": "2026-12-23T15:18:00.000Z"
-      },
-      {
-        "title": "Drones, videojuegos y lentes con IA destacan entre los regalos tecnológicos de esta Navidad: ¿qué otros productos buscan los peruanos? - RPP Noticias",
-        "summary": "Drones, videojuegos y lentes con IA destacan entre los regalos tecnológicos de esta Navidad: ¿qué otros productos buscan los peruanos? &nbsp;&nbsp; RPP Noticias",
-        "source": "RPP Noticias",
-        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPeEMya2pBNmZlVk1FdDJrVUJ5M0lJTlM2VWFzNGxQcEszZzJ5ZXU4Ukp4MGJXWVBBT1VHalZBU21hcmgzbWdVbUgxaE1Nb1JacFVoNU1jd29IQW9fQXNGdXh0Rms0ZE5aSUdaRWxTOFBoVXVGSHZmVFlIT1ZpX0tucFRscU1wMlpLTEs1ME1BWEtYSjNEVHBKeGVTMGtldGdrZUJNeFVFbWJLWTN2SUgwTktLUFA1SWRFWTZMQVhmdnd3YUpseFYySGFmaVVMWHpsdTA4b1AyYU14bG93RUo4R2hiZmVXN3lzMGVwY0xqbzlHOEJzcnpoZVJZa29SNC1TTHBaY3ZEQk41eXc?oc=5",
-        "publishedAt": "2026-12-22T08:00:00.000Z"
       }
     ],
     "tendencias": [
@@ -454,17 +454,17 @@
         "publishedAt": "2026-12-08T08:00:00.000Z"
       },
       {
-        "title": "Entretenimiento online: cómo la tecnología está transformando las experiencias digitales en Perú - El Men",
-        "summary": "Entretenimiento online: cómo la tecnología está transformando las experiencias digitales en Perú &nbsp;&nbsp; El Men",
-        "source": "El Men",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObzNZcUp5RmY1MEd3eEluV01ENmNLMkczNVluRkkxLVFwbTJ1VTFQYTcyVEkyTGlVUHhNX052RHVlRHJiRVRzRDBtamRiVlpHckFtN2wwcVlzejN3T3dvNUhtU3IwMDVYU1hVVnZhNTZwVEppeWhXUkFMUXFZbFM1UkhlNEw1UEJqbVNNeFNSd0UyXzdvNHlsMVEzTTFVaXVBSlZKSDBKb013N01iMTBCdnc5OA?oc=5",
-        "publishedAt": "2026-12-08T08:00:00.000Z"
-      },
-      {
         "title": "Falleció Jim Maelo: cantante de salsa y recordado actor cómico enluta a la farándula peruana - DSN Noticias",
         "summary": "Falleció Jim Maelo: cantante de salsa y recordado actor cómico enluta a la farándula peruana &nbsp;&nbsp; DSN Noticias",
         "source": "DSN Noticias",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVE1hRW1QLXZyV0dldHg4eEdCLUloSVhSR1JoWWNYb3VQZFdSY2RIMXpZYkp4MmozZ0hmN2xVNmo1QS1VWHZicDVCTHBHeTJreUtyMk1zelVxYm85eC1qWTNta3I0QmE5MFBHQkFSUWtYU1hIS2txdUFCNkRWdTR2eXJlaHhpUnIzdm1HNnBPdThtMXhBVVluN0hXdUJKWmpVT3hkVDVYX3RJTGs?oc=5",
+        "publishedAt": "2026-12-08T08:00:00.000Z"
+      },
+      {
+        "title": "Entretenimiento online: cómo la tecnología está transformando las experiencias digitales en Perú - El Men",
+        "summary": "Entretenimiento online: cómo la tecnología está transformando las experiencias digitales en Perú &nbsp;&nbsp; El Men",
+        "source": "El Men",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObzNZcUp5RmY1MEd3eEluV01ENmNLMkczNVluRkkxLVFwbTJ1VTFQYTcyVEkyTGlVUHhNX052RHVlRHJiRVRzRDBtamRiVlpHckFtN2wwcVlzejN3T3dvNUhtU3IwMDVYU1hVVnZhNTZwVEppeWhXUkFMUXFZbFM1UkhlNEw1UEJqbVNNeFNSd0UyXzdvNHlsMVEzTTFVaXVBSlZKSDBKb013N01iMTBCdnc5OA?oc=5",
         "publishedAt": "2026-12-08T08:00:00.000Z"
       }
     ],
