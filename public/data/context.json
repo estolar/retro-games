@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T07:55:11.661Z",
+  "generatedAt": "2027-01-01T16:27:01.528Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "topics": {
@@ -64,11 +64,39 @@
     ],
     "economia": [
       {
-        "title": "Economía “fría” en verano, pero espera repunte en segunda parte del 2027: un nuevo año - Gestión",
-        "summary": "Economía “fría” en verano, pero espera repunte en segunda parte del 2027: un nuevo año &nbsp;&nbsp; Gestión",
+        "title": "Perú eleva en 50% su cuota en el FMI: ¿a cuánto asciende ahora y qué implica para el país? - El Comercio Perú",
+        "summary": "Perú eleva en 50% su cuota en el FMI: ¿a cuánto asciende ahora y qué implica para el país? &nbsp;&nbsp; El Comercio Perú",
+        "source": "El Comercio Perú",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMDJkdXYxZmJBOGVnREI1Q0ZuMENZclphRnNVMVZNbXBndjhqYmplSW9tMVVCSWQ0THZqQ2o5R25RRHM4SlVZTG5Eb2phTWp1UTQ1dl8xVFZpTnR2YzBvNngzUG1KVC1uTG55YThuVl9fQ0ZqNVU3NXdLQzlhbVp0UlJMal9RczJlWXRNTVViN3JxOWd2Tks0RURSTk16bXJEV0dfRnNpVl90dDZXQTZCRWRabFJKU0JCNFVoeUpkQ2o3U0FxYkJoZ0lQMFI2bldzYUZobDJB0gHqAUFVX3lxTFBwV2VWa1pJWW5VS3JGY0dEc2N5V1hTZ1Q3d0pZeEZOcjQ4Yk1McU1QQzZLM3pMYzdnb05Qc1ozTFJmNl9KbTE2QlVXZVhoMW1SMTh1WDk2eU1OOUVCbmZFMGE2eHBHZHpBNkVya21aX2NtRmp4SExMcUhCcjVnUFBlSDg3dDJ4YU54MlViZ3czM2JDR0xmWkVqUmhfd1ZJRWJVYUlrbW1HaVJZYlljbl9KZUJ5TkRudFFCLTZQdHRrLUNPSGNZbl9UZ294OGZNM0MxeW00MVZTQ2ptTmNpZHBYNm5kemt6UEpNUQ?oc=5",
+        "publishedAt": "2027-01-01T16:07:50.000Z"
+      },
+      {
+        "title": "Perú cierra 2026 con inflación de 7.46%, la más alta desde el 2022 - El Economista",
+        "summary": "Perú cierra 2026 con inflación de 7.46%, la más alta desde el 2022 &nbsp;&nbsp; El Economista",
+        "source": "El Economista",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVVJJalZiWFVoNF9ySVUxS3VkbnNtMmpnWkU2R01PeWI1WEtDY1JWMnBmUTkzTm1kLThsMTN2ZVh4R3pvSFUxeEEwTlJmVTBTU1NHUWxNZHpwVmNMMDVKTFJUb05nV0JQZlZmUUx0enhvRHlZUkJ4Qno0ampxc0d5QWtvVkRYN0ZvSjdXQmpkbDlRbmdPWFhrTGNRNFI3MUHSAaQBQVVfeXFMTlBXVGxKUHNTay10czRuOVFIaEZ3bVdQdFNpSmNINHFJM0dPTzJaQUtpV0hqdzh2YVFWZFlYVF9uNXlSWDI2RnRyUjdycjRhSnFTZ1FnVXYzZ3lhSHFkdGRMYW9zYlZpSFVxd3hBMDVNdUFsZ1VwaXRueFFPSE1vN3VBMEZBbko3bmNRUWNaRUJ4MU13c3BFbklMM1JGYlNaTlN5TVc?oc=5",
+        "publishedAt": "2027-01-01T14:46:33.000Z"
+      },
+      {
+        "title": "El Niño pasa factura al Perú: Lima Metropolitana cierra el 2026 con inflación 7,46% - Infobae",
+        "summary": "El Niño pasa factura al Perú: Lima Metropolitana cierra el 2026 con inflación 7,46% &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOXRfT1Znalowc2hXcDFETVNmMks3RnFCQzRqWDdzYU9RdkhraGs3UzlhemN0NDNQRmtiV3lOSkdzWUpLX3IzOXZhdnpOajhpVnk1cFo4VjhfQ000SThvNVd6cE9KV180cHFSa1hRcV9DY1RqQ2NwTU9CZ19NQlhoc044OERTRGpNZWJFdExRT3pxV1FFVHhXbnZuQVBaeDlrYjZGaGRXdEkyRFpRakJ5NjYtR2k0ZjlYcmt1MHJB0gHYAUFVX3lxTE9ENzdjLTRFdnZBQjdYZFJQSmlpZEpfb1hLaFNPZkJ4aTdiQjJKa2pUUFVUSUZGSnY0U3EtSG1FYWpMS3dxY3dEbVBvbUZxWTk3QmtWRFJLYVZQY3J0bVhRNVBJX21jdUU1eG5Bc3huRGJWRUFONFZuaW9xUlJVZVY0ZUtZVS0wSlA4V2hQZm5jdndpRVdGVGdvbFdTenJuRzVxVFVycVJObmxxU3BqUU9HSXZrLUZoZk9USGdrN3lCekhQSl83cW5pMHZGd2NmRk5JZzlkWlc5Rw?oc=5",
+        "publishedAt": "2027-01-01T13:35:00.000Z"
+      },
+      {
+        "title": "Perú proyecta crecer hasta 3.3% en 2027, según Cepal y Banco Mundial - Diario Ahora",
+        "summary": "Perú proyecta crecer hasta 3.3% en 2027, según Cepal y Banco Mundial &nbsp;&nbsp; Diario Ahora",
+        "source": "Diario Ahora",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04Ync2Z2ZJY1I5Zl9ZSkhSMDdNcEdhZ291bHkxc2V3c0VOMTBKVDBLR0hTbDFCSU9RUno4RE5jYUdFY2s0TUFfU0dXYXVUV1FEZzYya2N4aWdOS3I3d3lMTzFjSFdpeFNlWG5QZFowWkY3Mng5MFNDQmRR?oc=5",
+        "publishedAt": "2027-01-01T10:23:18.000Z"
+      },
+      {
+        "title": "7 claves que marcarán el rumbo de la economía peruana en 2027 - Gestión",
+        "summary": "7 claves que marcarán el rumbo de la economía peruana en 2027 &nbsp;&nbsp; Gestión",
         "source": "Gestión",
-        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNYVN1NXhwWWRZWjJ3Y1o2SDd1WG05OFo5dDBGWE4zcFFYREo1LTFYSG1hOWNQWGFqcG5BNFpOMTNmRjkxN2UwWW90bVprMjA4c1REeEpwRDJpazRmOEM5Wk9qWGM1NHhyZlZYRHV0cTJXQ3BVeFlXTFNVSktPejJ5SGVZbHl1MUw1TWFPc0pnU01wZ1hzQzYyTmhud0JzM3ZZVjBpa2JuV3ZiNDBRejJuSHJjeFJGb1MzRlVUalUtNnJiVHFhS3VTbHJDYzk0bEdqaVZVNWoybFo5a0JnTjliTi1EcE5OV3Zrb0NjSjJuSnVibFFfY3AyOU92Y1p6WlJUTFBUNW1aa0J5NDBlMDlfSA?oc=5",
-        "publishedAt": "2027-01-01T01:40:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWEY1Z1ctand1Yjd0RC1TSHMzNjR5YklEV3c5WXl0akVzTzZBRDdvcVJIRmRkb3pVNThuSVYxR19nYUNfMTdCZjhsTVJrT2d6VzNoQmtTajVmaVk3bnFDSm5abTdhWDlMWXhpTmYxQVJGOEpSa0Zub2VfQmpfelR0b1VXcENURDh1RF80SGEtNzVRUWtBNHV4bjZFX2VyTHFnYUZrbVVvY245OUJCUDJNYlln?oc=5",
+        "publishedAt": "2027-01-01T10:06:00.000Z"
       },
       {
         "title": "Precio del dólar cayó hoy en Perú: Así cerró el tipo de cambio este 31 de diciembre - Infobae",
@@ -90,44 +118,9 @@
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVmdjUGN5ekZLXzFqUVN4S2tqMU1NYWVFT3djV19xdlhpbnotUzA3VXE3REZGU1o2YzlXLWl2RFpFZGlSell6eWtPaG5vVlBYT19JcmN3T3hVQ1M3NnUyRTg3OE5NTHd5VDk3bWxhVEpBYUtmS1I2QkkyMFBFdTBObXhqRUwzaG5BUm5oUE82Y2ozSnBYbjJWaVNfM3YzdVd2NFpVY3VHdlVKbmpSV3lKVHBJczlFTy14ZjB3Z0NyQzl4UG9HTG5nWjBDT3dfX2xvYUNyZy1HWjNWZmo0YUtncDNn0gH8AUFVX3lxTE9qQndYZGtheVVfSGF1NTlEZmlyVE44b2p0Y1ZneEZxamNqVzMta1BTSWdmUHlaRHlzcDFUOWlBV29PZ0Z3U3ZfdGEtM2hCSjNCaXdLaU40RV81eGVoenkweVpiQVN6QlNselJ2RG9FM0I2ZnA3NGo2c2hON0xmZk1iY2V0SS02ZGpETHpsZHhYSVlhX01jOUZwMG4wVzczV2VhdFVlZmdZSXhSeV9NbVdoUjdoZ2hlNnVYQktLTXZNWER3M2lsZDYtcHFpTVJYZy1VTGNuLXFPUEhDODVaM1dTMUxOWm02VDZwY3MtMDJ2V3VibnpodV9hSy1MVw?oc=5",
         "publishedAt": "2026-12-31T16:47:00.000Z"
-      },
-      {
-        "title": "Apuestas económicas que alimentan el optimismo en 2027 tras El Niño - Gestión",
-        "summary": "Apuestas económicas que alimentan el optimismo en 2027 tras El Niño &nbsp;&nbsp; Gestión",
-        "source": "Gestión",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcTliUV9aanhzcTVjSllJcGlRWmdneVdpQVhuMUZzSTNyMmxpUE1HTEk1cTVqdS1LQmxoZTM5SjBmNVFTckNZdHk2TW1QS2lTa056Y1ZHMHcxVHpfaVl6YXRWelJZcTQ1U29uaGN1WXZMXzdnaHItTlpPUnFfbmZhWUtwUlI5UEU2YVZ3YVhHM3lNbXB4Mk1KcU5Fc2N1YVFDTUc3RzdCTG5XX0EwdHpnWllBMllPZ1JQMUtF?oc=5",
-        "publishedAt": "2026-12-31T14:49:00.000Z"
-      },
-      {
-        "title": "MEF aprueba el bono de S/300 para trabajadores de Educación: Destinan más de S/11 millones - Infobae",
-        "summary": "MEF aprueba el bono de S/300 para trabajadores de Educación: Destinan más de S/11 millones &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWnRzVlNKR1o4NEt5TndIb1VsdE9WVHRwc2hWR0N1Qm1wR1lVLW4zOG9seTRzMlQ1dmhiT2tRUXE5N0lnQVFGZmsxS0owN3VuVllvWTlpRUhrMXlmak1lVmhxSDhobElKTnVzamNjZC10SUdBdWlfb3pwMkJPVFJFUDMyd3p1VnN3NUtTN0ZfU2hCN1VHb2FFb3VkeFE5RVpYWnVER1lWVVNpTWhGYUJXUTZsSmlkd1BTeTg2S3JOVGJSX3pwVTNn0gHiAUFVX3lxTE9qTlowZGFZWEpLdTRGZGZRMFBiRTUxWm80TmdFS1lFWXplOVlkN2JXaFRmbmZDMXFVekM5dFZqWFMwRmNYZ09ZR1Q1b1d3OERmSGE1bmpOczI5YURnME1KUWlNelJkNFhWSW1hWlBuMGVmODZfUFRfZFFoU3czTzA5anhIMm92cE1PQUhyTFBNcGtMVm1QSXdtVVlKQVNoNmFITEQ0NWhNR0ppQi1wS09tcktGUmtidU53VDVfUC1nZFJwalQ3UWdpNXJlZ2RvR01GWk5jT1p6dHNRYlR2YjY3VlE?oc=5",
-        "publishedAt": "2026-12-31T14:40:00.000Z"
-      },
-      {
-        "title": "El desafío de evitar que más peruanos caigan en pobreza pese al crecimiento económico - Infobae",
-        "summary": "El desafío de evitar que más peruanos caigan en pobreza pese al crecimiento económico &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb3ptSE80aEt6M2l6VVpvaEZ3V3RGZjRVdEhqZmVQOWFtQlNFNGlpanpjd3d5em9pcElWNExpYVRGZGdZRmdzSzJXUm9sbzZfTUlmX3hEbXZ2WXpScS1uRll3OWMwRGRBRHdYVUpGOVQ0dFZ3ZTlhWTg5bGU2UFVWdUI3NnJiREtOc283bEpqWmlQczNDZUFXNElfeEN3ZTdTU3BqalFMeUprUWVtZzYycjJtTmVHOVNvRXJFdm1zclNEREtw0gHfAUFVX3lxTE4xamRWZUJ1aWw1cDlVeExfRWlrTGtDQmRUS1pMR1RHNk9wbzJQYUJ4aXFGMy0yZjBCU3A4UXBUVGJ2UnFKTnNCd3hvVG9mSF9KV3FMOTFWVzZnRFNURVR4aHkwbTdtMHRaVUtDcWk3NDYtem9PYXNPM3RzWHRBdEl6alJKVTZKZEZ3Nm5zOGhYMHBrMk9OUlo5TUd3UjhTSl9RNExnem1DOEx0QW95TTRvbkQyV1A5ZjVCWm45VTBPdHQzT1AyLWNUdjlGaV9Gd0VNTGNUNlh0cWZKQ3IybXc?oc=5",
-        "publishedAt": "2026-12-31T11:40:00.000Z"
-      },
-      {
-        "title": "Precio del dólar Perú y tipo de cambio hoy 31 de diciembre del 2026 - RPP Noticias",
-        "summary": "Precio del dólar Perú y tipo de cambio hoy 31 de diciembre del 2026 &nbsp;&nbsp; RPP Noticias",
-        "source": "RPP Noticias",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTl8tMmt2dVlXX3lFTk5jb0pOd1Z5M05GZkNmZjZ6d3h4S2JJUDRONnhFbmNKSUZ3Q2pjbnVVTFI1blA5RUZwNzlhckV2dzlPOW1ISWRxYjdfX0JjSmVyYy1hUmdobENmYTZMcElxQTJPamZSMlhtVURaQ2FmX3QzX25tWk9DX2tRX0U2eS1KbnpyaDMtNkhKRTVwYUtrVEtZaDZwS1JSQ3RtMmxVVFhsYjVtQ3hnWnM?oc=5",
-        "publishedAt": "2026-12-31T11:05:39.000Z"
       }
     ],
     "sociedad": [
-      {
-        "title": "Cuál es la ciudad argentina que lidera el ranking de seguridad, salud y educación, según un estudio - Radio Mitre",
-        "summary": "Cuál es la ciudad argentina que lidera el ranking de seguridad, salud y educación, según un estudio &nbsp;&nbsp; Radio Mitre",
-        "source": "Radio Mitre",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMEpEWkVZaXU4NlNleDlrNW04eUdkRGRiUVVER1k4dFZXU1NUdXZCenNKS0k3MDdxUTRHSDB2NlFPOGVzQ0dkc0VwNURQaC03dUg5Rkd5YXRLX2dCbmFGYjFHREdlb1otbFRnN3RxbzhTSl8za0pOQzRlaW54clpQRDdHaVBBZkhORzVCb3dPcVhVbFdZbjFPUHhObkRSVG9rSGZWQlFtRXJrTlRYNDBRd0szY0djLWlsOUJob1BIQVhSY1NSWjYtWUNTY1pOMTUxbVZVZ2tGYlQ?oc=5",
-        "publishedAt": "2026-12-23T08:00:00.000Z"
-      },
       {
         "title": "TUO del Código de Ejecución Penal (Decreto Supremo 003-2021-JUS) [actualizado 2026] - LP | Pasión por el Derecho",
         "summary": "TUO del Código de Ejecución Penal (Decreto Supremo 003-2021-JUS) [actualizado 2026] &nbsp;&nbsp; LP | Pasión por el Derecho",
@@ -176,6 +169,13 @@
         "source": "Facebook",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOb1Y1ZmlRVUJuZkVNN19sREt2OHh0emZ0S183S2ZjbFdsaHUyX2M1ak45OXN3cVQ1ZHhYdVd3SlFiTkVfWDZ3d3NIb1Q3ckItbFpocnVyeGNMS2tLSFluT1V5YVFMOWRWeU9VT0gxOG9WZE1GYlo1Q0JrM3l6V2lHeWwwQVE4MENtSHpNeEh5WXFGb29MbHV2bUlhMDVZbkdRaWtoTWxtRE1Gc3ViWi0zLUZPa19aYjM0Sm5mMzhIRWNhNS1sZWFWOHpORW1Dek1Cc19KR1NGY1lkdXNEbmVOR1Fmbw?oc=5",
         "publishedAt": "2026-10-13T07:00:00.000Z"
+      },
+      {
+        "title": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN - La República",
+        "summary": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN &nbsp;&nbsp; La República",
+        "source": "La República",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdHlxN3pWUU9DenhObS0temJHTWt6UGoxWThSTEVydk5Sa2U0T0tGZm00VDdEbUJIMnlUQlg4bnR4WEQzME41cnhTUWdYT2VfanpPa3VIS080Q1UycHB6eWtpZEF2ZnM0dDV0bkhmNUtfRzByY202dWt1d2hsWWlrUUdCaGsyZHJNcU1ydWNuOFdPUGcwb2gtSW9TbElROW9nakxmcm03cUFDMEZLT0pXbVpIMlNXdUQ2a0Q2UEw3WkNoVXBjYVc4ZUlFRXRfUVR5alRydkJ1dG5KUkxnQkVEVklGb1RDTWVsMFHSAe8BQVVfeXFMTURTcmlRY1NnMm1abmptUHIwOW1GN2lzc1Z6c29EZFN3bUFUOE50MlQ3MzNSdFhIY2o0X3JveTI2WnRqajNwOEljMU5TblZvbHhZUnMzVk5OaGdNelV6dmp2LWYzQl9ndWNjd0tFWnMyMEIxb2xlMm1nc0s2TEc3SlFrVlIyYTJ2aXl2N2NoZVRNZ1JkcjNhRVJuLWtGeThCQ2hMUUpiYWZfcTZaOEQwcm84TmNwSzlMbGY4dl9ObWNXMVFBbmVpSEdyS05XeG9VLWVGcjNZTDE2Tms1TTVfMWFXWmRrM1l3Tlg1N3JDVmc?oc=5",
+        "publishedAt": "2026-10-02T07:00:00.000Z"
       }
     ],
     "negocios": [
@@ -259,18 +259,18 @@
         "publishedAt": "2026-12-09T08:00:00.000Z"
       },
       {
+        "title": "De ideas innovadoras a negocios tecnológicos: conoce a estas emprendedoras peruanas - Business Empresarial",
+        "summary": "De ideas innovadoras a negocios tecnológicos: conoce a estas emprendedoras peruanas &nbsp;&nbsp; Business Empresarial",
+        "source": "Business Empresarial",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSTZYN0VSSFNlOXpOUHB1VGpEZ3FXd1B5NDlJRUlxYWpwT3Rpd0Q2dEJHTGhLa2JLZExjVmVfWWdyV3c0N0ZncWJzVmM2LUVPRC1ZRGtBQ2VYb1NvN3Z2dE4xenVzV29Mc1FaNVpJczdBbGJPaFE3VktPQXA1eDA2ZmJCSXNWTEpObXZsVzhSb2ljMjNnU2RLNTExbHBudy1lcEhmZkZMWm01Ri00SjYxdzAyaERKYXlJMXpfSWlFaw?oc=5",
+        "publishedAt": "2026-11-18T08:00:00.000Z"
+      },
+      {
         "title": "Universidad peruana lleva agentes de IA a sus cursos: 850 docentes ya están certificados y busca llegar a 4.000 - Infobae",
         "summary": "Universidad peruana lleva agentes de IA a sus cursos: 850 docentes ya están certificados y busca llegar a 4.000 &nbsp;&nbsp; Infobae",
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdXZZTmlOOXlpNHNIN2tfaXlPdE5JYWJRTktDR1YzWm5XamliUmFwOThYVDd5anlRREViYU1FSThiMzNVbHc4MURqNjVCc3daRFdwdkpwcUJFMENxdGRBQ2ZEdGFDR3pFZkN1eVlZUVhsbVFZWnVoOVhRTVNvSkNEcTZPRjZLX0lFWjRNc1RLSWh4RXllV19YR3FyZHlBZFYzYlVmZjN0eXpzX29sUzhLaWduNjdHSUZJdnNGUFdUMWZDMF8yRi11d1ljLWNMVVZUeHozUmdVMUdTWTRVdjlsOGx3azF2Q2ROVW52MVJFVk9TQjjSAY4CQVVfeXFMTmQtVENta2xVR3hhVTJzSGZIUWp5cmZFUXR2THpiajlnd0R3MDJiTDhBaTVlUnNYRGNwNzBBd1YyV3JPTDRrT3pxUWFLV1RvN1ZWajVNUks0bkhVa2IyUHNMRllmcWJYay03aE80bUdienpXWGstZWFCeTQ1am8xeW1SZGZ3aTZISmlJSmJSRDMwaE1ubGJubzNwR2dWRExyQ0F0dFlOb192OHp2RFJRLUhvcEZGdy05ajF1cnhrd3RSOHVYQmhPZ1RhaTVUQVQwTXhwcF9HLUJWYUkzNm5COWlTRXVIYjZ4R0wtRG0xMkpIbmdXM2JQRWhRT1pSaTIxZ2FScElnNWxkNi04SmxR?oc=5",
         "publishedAt": "2026-10-28T07:00:00.000Z"
-      },
-      {
-        "title": "Perú Business Fest 2026: innovación, inteligencia artificial y oportunidades para emprender - Trome.com",
-        "summary": "Perú Business Fest 2026: innovación, inteligencia artificial y oportunidades para emprender &nbsp;&nbsp; Trome.com",
-        "source": "Trome.com",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZVJkekMyMWViTm5CMnJKVURrMElOTmxIVlFiYlMzZUUwMTNQdnRlSFpEdllGOXRTc2ZPNmtGcXN2RW12YVFVSkh5amNiTmxsMy04NDlBWGl0ZjQ5c284MmhmNFNta3NFZnowVUxZSU1GblFyMVpOQjA5ckU0clZkUzMwX2VNRVdNXzNDcVI1RW9DWV9MXzE2WmM2RGlEZmNuMXAxTWJGbW12OVE0M2ZQLV9JbDRHWllRVzJIT0QyOC1vRGV3UkHSAdoBQVVfeXFMTjRsemR4bV9tUEZJZWZmelRuUjdRdzRxVXozUmtpV3Y4N2I0ZnRlc2FHSVBQVkxTMXZrbHpwU3R0MW5wa1dfN29ZSXppUGhncExPUzJvc3h6TFV6YTJCNGpyUzVDSG5ZeEJ0MzdJNTZyU2p5eVluNVlPSnRIQkY3b3MxZ2pxYmpVN1d3aE9SVzNqQ2h4TEpldnZIZUt3VlhpSktzUDRGY3U5emJWWVNrT0Z1WTZOeEVWZHBHZkRRaU85bDVZQjBWY2RlYmlBcVV0UDZGeHhteVl4cWc?oc=5",
-        "publishedAt": "2026-10-16T07:00:00.000Z"
       },
       {
         "title": "Escolares crean prototipos con ABB y Junior Achievement Perú - Revista ProActivo",
@@ -280,18 +280,18 @@
         "publishedAt": "2026-10-16T07:00:00.000Z"
       },
       {
+        "title": "Perú Business Fest 2026: innovación, inteligencia artificial y oportunidades para emprender - Trome.com",
+        "summary": "Perú Business Fest 2026: innovación, inteligencia artificial y oportunidades para emprender &nbsp;&nbsp; Trome.com",
+        "source": "Trome.com",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZVJkekMyMWViTm5CMnJKVURrMElOTmxIVlFiYlMzZUUwMTNQdnRlSFpEdllGOXRTc2ZPNmtGcXN2RW12YVFVSkh5amNiTmxsMy04NDlBWGl0ZjQ5c284MmhmNFNta3NFZnowVUxZSU1GblFyMVpOQjA5ckU0clZkUzMwX2VNRVdNXzNDcVI1RW9DWV9MXzE2WmM2RGlEZmNuMXAxTWJGbW12OVE0M2ZQLV9JbDRHWllRVzJIT0QyOC1vRGV3UkHSAdoBQVVfeXFMTjRsemR4bV9tUEZJZWZmelRuUjdRdzRxVXozUmtpV3Y4N2I0ZnRlc2FHSVBQVkxTMXZrbHpwU3R0MW5wa1dfN29ZSXppUGhncExPUzJvc3h6TFV6YTJCNGpyUzVDSG5ZeEJ0MzdJNTZyU2p5eVluNVlPSnRIQkY3b3MxZ2pxYmpVN1d3aE9SVzNqQ2h4TEpldnZIZUt3VlhpSktzUDRGY3U5emJWWVNrT0Z1WTZOeEVWZHBHZkRRaU85bDVZQjBWY2RlYmlBcVV0UDZGeHhteVl4cWc?oc=5",
+        "publishedAt": "2026-10-16T07:00:00.000Z"
+      },
+      {
         "title": "Competencias para liderar la innovación: 9 aprendizajes clave - Gestión",
         "summary": "Competencias para liderar la innovación: 9 aprendizajes clave &nbsp;&nbsp; Gestión",
         "source": "Gestión",
         "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVElickVobE9LM1B4N242VXhZb3JYX01XVXJFMklfQmNhWFhpdTA2cHZLenJ5SEZiR2hKcVVkWGdZQUIyV3U3MjNCX3pkN0JoX21UUW5Nc0JWSVFkeGZ5Um53bUxlblJLSWRkOXdFYTNFZWQzcVVodno0UUd1X1ljM0ZDck96X0hIeGljN1lHQlpJaVVWdnVBenJ4cERMT2U0Y1ZQcHluaVRkSE0zVWFtcE4xWlZCYVFBOFZXNHhYVmkxc3FMWkdOMVBXZHlmQWNhOHN1TFF0MmZDQjlWZENXWFdhTW9iUXRNS29sMXJSOXVyZw?oc=5",
         "publishedAt": "2026-10-05T07:00:00.000Z"
-      },
-      {
-        "title": "Innovación: convertir el conocimiento en futuro (I) - El Montonero",
-        "summary": "Innovación: convertir el conocimiento en futuro (I) &nbsp;&nbsp; El Montonero",
-        "source": "El Montonero",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcVVLQ0pCNlNwMlZONEpHNTgtU0lTY3A0a3FBRlFZeUhjekxhdjQ5VzdLVXlNNU42Nk8zdEc2R2xDX3FNeTRrTmlMVndRbTZhQW1hVW1PQkJra1R1QktUdE85OTIteHJxRVIxalJOa1A1RXVYNjBzckpzWTU5VDc5b0swTTBNa3c?oc=5",
-        "publishedAt": "2026-09-10T05:20:07.000Z"
       }
     ],
     "ia": [
@@ -338,18 +338,18 @@
         "publishedAt": "2026-12-29T14:21:11.000Z"
       },
       {
-        "title": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos - El Comercio Perú",
-        "summary": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos &nbsp;&nbsp; El Comercio Perú",
-        "source": "El Comercio Perú",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOEVPWjVCSjBKS1dSdkNWZVgyWF9DeXlrSDh0OVJQUk1hdkJUYVJNVW5weGNISnhTOUlFSDlVWURfZFRHbkJISXQ3YlVyTlhrQXBESXJueXV2MFBVT3J0Unh1dzlZMDBLeUN0TDl3NFBVQXVEWWJqdERmV0k0YjVrSkdZN2VEc2NjZVFqM3FLOXZmS1ZSWC1NNW96Vl9PaWw2ZW4tRG85ZGVIbmJpLUV0eDRXVGJhSVhjZTBEUGZtTm1sZWhscVZjR05wMktZb3JBWUpTXzVEQ3pFMC1zUlpV0gHzAUFVX3lxTE5FdnlNMXpNNE1jeW42MFItU3lRdTFkRjdCZHFjZ3ZONnpHWDFVQmJiM1hFcUttWEdtUUhubDNvbUduRS1vR2VyR1pKWnRsa2FsWFB3M0FZZ3RlTWhEZDJ6VXhXT0ZKQ1hEYWMxNHhHQVB1eTBqNmNSZzREelRMUnN0Mm9rOHJqTkZoaHhObmJ2TjJuaEpPSWhUZ2NkUmFZb2pxUnU3Z3JDUzF4NmM1X19Fb3U2U0ROODdQejhhNXZYVEJTVzcydnB2aTNpNlM5dWQ1MlRvb2FNNzdDVVphWjJTOGs4U0ZOVTFscXV3RENfd0tRbw?oc=5",
-        "publishedAt": "2026-12-28T19:26:00.000Z"
-      },
-      {
         "title": "Inteligencia artificial en Perú: cuatro tendencias para las empresas en 2027 - El Peruano",
         "summary": "Inteligencia artificial en Perú: cuatro tendencias para las empresas en 2027 &nbsp;&nbsp; El Peruano",
         "source": "El Peruano",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSF9jYU9kNUhaVTVUV2VKSHpnM0l2VHBtdVFJNUMwMS16STNGakcwR2U0VE9mQVZ0SXo4OGxMdzVjNUw3c0VmZUxDNlp0VFdjZkhRUnk4aXQwOGdCVzZmUzZkczh4cmJuZUswdmxzcjZQQnQ0UHY2NmpVRXVaTUdPVl9ZOWUxMEVpV2xnTWxobDkyTjMwUjFnNjJBbWF6T21iVTJ1Rm13aGplNmtFb2RNSw?oc=5",
         "publishedAt": "2026-12-23T15:18:00.000Z"
+      },
+      {
+        "title": "Drones, videojuegos y lentes con IA destacan entre los regalos tecnológicos de esta Navidad: ¿qué otros productos buscan los peruanos? - RPP Noticias",
+        "summary": "Drones, videojuegos y lentes con IA destacan entre los regalos tecnológicos de esta Navidad: ¿qué otros productos buscan los peruanos? &nbsp;&nbsp; RPP Noticias",
+        "source": "RPP Noticias",
+        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPeEMya2pBNmZlVk1FdDJrVUJ5M0lJTlM2VWFzNGxQcEszZzJ5ZXU4Ukp4MGJXWVBBT1VHalZBU21hcmgzbWdVbUgxaE1Nb1JacFVoNU1jd29IQW9fQXNGdXh0Rms0ZE5aSUdaRWxTOFBoVXVGSHZmVFlIT1ZpX0tucFRscU1wMlpLTEs1ME1BWEtYSjNEVHBKeGVTMGtldGdrZUJNeFVFbWJLWTN2SUgwTktLUFA1SWRFWTZMQVhmdnd3YUpseFYySGFmaVVMWHpsdTA4b1AyYU14bG93RUo4R2hiZmVXN3lzMGVwY0xqbzlHOEJzcnpoZVJZa29SNC1TTHBaY3ZEQk41eXc?oc=5",
+        "publishedAt": "2026-12-22T08:00:00.000Z"
       }
     ],
     "tendencias": [
@@ -470,11 +470,11 @@
     ],
     "cultura": [
       {
-        "title": "Agenda cultural de Lima del 4 al 11 de diciembre: Cascanueces, Happy Music Live, Rústica Fest, coro del Británico y mucho más - Infobae",
-        "summary": "Agenda cultural de Lima del 4 al 11 de diciembre: Cascanueces, Happy Music Live, Rústica Fest, coro del Británico y mucho más &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbzlkQ3BpaXhoOHFwajNydzBPOTVjd3Zhd3RGMG5ublZDWjZwZy05NWxYbEZpNUhBeEh5NlJLYTJ2LVoyS3VrOFVkUXo3Tkx4d2ZWcXEtVE9qeEV6UDdtRnlkeUpab091VFItVG5URW9rV1E5LXZQOGZPTHdFRXNUYm9XT05la2d4clItMGlXcGw1dHV1Z1NyZ0Z0VWNqODd3RW5hQXlvU0N4aEJ2dENCNHFaUFplOVYyUkZNRjBmMWpzM0FsUTl0RmZJTHNMTk50YWZOcW1wSkZkMHRUVmRub0NLMUlQMTRsV2JILXhabHVnUHJs0gGPAkFVX3lxTE1nX002ZVUwQ0pjMTdVSW1IV1VyYUlGQTBOVGc3R3BKSmZXMlFYSVF6dVdBc0E3empYa2ZLNHhRQ3VJZDFzMjF3ajBPemsyUVdHa0duMDFYUHFnZVBTNkFvSF93QkhrTWJxVC1OQ1NxLXVCc3lLREhKTlVhcndzcTZwWTBfdGYtQ2RCQkdrblZvRzhqeG40TExxaGpSRWNubWdZSGhsNzlqdGZUN3pNYUU4X0UyejQwZ2I2SnVGQUI2NU1DeTgwUnk3UllVdXh1QjFNZmJwVm5Kc2pvLVJreDZSZDlxQmNDMUI4T0padDEyczRHYjJnWndtVHhJanBTWC1vaHJlS2Z1azF2OE5DLVU?oc=5",
-        "publishedAt": "2026-12-04T08:00:00.000Z"
+        "title": "Anime Perú Fest reunirá música, cosplay e invitados internacionales en Lima - tvperu.gob.pe",
+        "summary": "Anime Perú Fest reunirá música, cosplay e invitados internacionales en Lima &nbsp;&nbsp; tvperu.gob.pe",
+        "source": "tvperu.gob.pe",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZjc5M3NpSVJMa0t6TUVBbkNicDlON1V1TzQwYjV5Qk9QZzYySEFhdjFTSmlZcFNpZGlKQWJIaVhicm53WExjNXRtUUlRcTNMWEtwZ2ZMMWs0NjduU3k4ZzZmNmxCTXQ3ejhGLWhiSUlOQlN5eHFmd3ZQUFlwYjRyQXpsZkZHZnBEdGJaRXhKMjktYmMyUDlxQVZCMjc2ZExLMmtreUl4a0JuTDQ1WVRaUFA3c3c?oc=5",
+        "publishedAt": "2026-12-31T15:28:00.000Z"
       },
       {
         "title": "Candelaria en Lima: pese a cancelación de evento, titular de la Federación Regional de Folklore y Cultura de Puno fue ratificado - RPP Noticias",
@@ -505,13 +505,6 @@
         "publishedAt": "2026-11-09T08:00:00.000Z"
       },
       {
-        "title": "Anime Perú Fest reunirá música, cosplay e invitados internacionales en Lima - tvperu.gob.pe",
-        "summary": "Anime Perú Fest reunirá música, cosplay e invitados internacionales en Lima &nbsp;&nbsp; tvperu.gob.pe",
-        "source": "tvperu.gob.pe",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSlgyQTlFOTA4WTBFaUozWWt1Y2VyZXNkZWdPNjRjalRPLXVUdF9pYzEwdDBkNjIycFE5YmhOQ0ZBekdQZEg2RkJDZFVFZnpsT2pzS05lTGFoUE00MTB2TUtVWThLVUdWRFNienRsWnNRWXh6ZEJvTncyWXRVZHZlNkUxZVo4R0tGU2QxN25HcUxISVYyVTFqbnM1UjRvZHhrQzZMdmNSUXl0MEczUTE0dVJJaTI0VHdGeGc?oc=5",
-        "publishedAt": "2026-10-27T23:01:47.000Z"
-      },
-      {
         "title": "31 Minutos llega a Lima con “Radio Guaripolo Tour 2026”: humor, música y canciones que ya son parte de la cultura pop - Blog Joinnus",
         "summary": "31 Minutos llega a Lima con “Radio Guaripolo Tour 2026”: humor, música y canciones que ya son parte de la cultura pop &nbsp;&nbsp; Blog Joinnus",
         "source": "Blog Joinnus",
@@ -524,6 +517,13 @@
         "source": "Blog Joinnus",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRWt0a1JBTGNRUHdwTDJiR1lkeU9sa0pJSVNrLVhLSGEwZjQ0bUllVXkxdGNCV1h0SFV6b3ZIY0pPWF9wbkZ0UFI0OUJ0V18zdm9qeDB4OTZnN2p2VkIwRE03WENuMFJTdEJmVGhrdWd2eUhwTUpOeVdCSjlQVmxlejlxbEczUHlLRGFlYi1ZaDdpbWR4SGFqMQ?oc=5",
         "publishedAt": "2026-10-16T07:00:00.000Z"
+      },
+      {
+        "title": "¿Qué hacer hoy 8 de octubre en Lima? Feriado tiene conciertos, teatro, exposiciones y show de 150 drones de BTS - DSN Noticias",
+        "summary": "¿Qué hacer hoy 8 de octubre en Lima? Feriado tiene conciertos, teatro, exposiciones y show de 150 drones de BTS &nbsp;&nbsp; DSN Noticias",
+        "source": "DSN Noticias",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRk52T3hESnc5MG83NVlDbF9vNGpLOWJKalpCOW14LXpGRjJaUU1XVnJPSUpDQmViNHU1OWJvcTlBVDNQUnRkS2ZPWDdTVExaTU84VEotQlJlNVhzX1VobTBiWkFkQ0RDbl9BYmdXeFM5YXhJWmotc2s3eU02b1JSNFdyS1dtZTNXT2RWUHFxZ2s2UGV5SGpQTzZ3WDRCMmJfdnYzcEsxZnYtTlhKNzJ5anVtOUw1RDg?oc=5",
+        "publishedAt": "2026-10-08T07:00:00.000Z"
       }
     ]
   },
