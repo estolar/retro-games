@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T00:03:16.236Z",
+  "generatedAt": "2027-01-01T07:55:11.661Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "topics": {
@@ -64,6 +64,13 @@
     ],
     "economia": [
       {
+        "title": "Economía “fría” en verano, pero espera repunte en segunda parte del 2027: un nuevo año - Gestión",
+        "summary": "Economía “fría” en verano, pero espera repunte en segunda parte del 2027: un nuevo año &nbsp;&nbsp; Gestión",
+        "source": "Gestión",
+        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNYVN1NXhwWWRZWjJ3Y1o2SDd1WG05OFo5dDBGWE4zcFFYREo1LTFYSG1hOWNQWGFqcG5BNFpOMTNmRjkxN2UwWW90bVprMjA4c1REeEpwRDJpazRmOEM5Wk9qWGM1NHhyZlZYRHV0cTJXQ3BVeFlXTFNVSktPejJ5SGVZbHl1MUw1TWFPc0pnU01wZ1hzQzYyTmhud0JzM3ZZVjBpa2JuV3ZiNDBRejJuSHJjeFJGb1MzRlVUalUtNnJiVHFhS3VTbHJDYzk0bEdqaVZVNWoybFo5a0JnTjliTi1EcE5OV3Zrb0NjSjJuSnVibFFfY3AyOU92Y1p6WlJUTFBUNW1aa0J5NDBlMDlfSA?oc=5",
+        "publishedAt": "2027-01-01T01:40:00.000Z"
+      },
+      {
         "title": "Precio del dólar cayó hoy en Perú: Así cerró el tipo de cambio este 31 de diciembre - Infobae",
         "summary": "Precio del dólar cayó hoy en Perú: Así cerró el tipo de cambio este 31 de diciembre &nbsp;&nbsp; Infobae",
         "source": "Infobae",
@@ -85,20 +92,6 @@
         "publishedAt": "2026-12-31T16:47:00.000Z"
       },
       {
-        "title": "Bancos en Perú: ¿habrá atención presencial el viernes 1 de enero por Año Nuevo? - Infobae",
-        "summary": "Bancos en Perú: ¿habrá atención presencial el viernes 1 de enero por Año Nuevo? &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ0hqREtsWkZ0cXd1VXB0N3B2Z2NZeC1GR1htSWVvY3AyaEo2WHVOSmRfdzc3QXNvY3ZLbkRLU252dkdZcmxmX1R3c29oRkcteHBqdHcyZERRZzdZOG9XYmlTVF8xZXBNZ2RENGZBSlh0cy1oQmFHbU8zeWNqSEJsWXVjVGNqOHVlV29STFZyc2I3T3cxQjVsMTlkbFNxTEg2YlZRMXZTZWVlMHZlOUI4dTlmY3ByRWtE0gHTAUFVX3lxTFA2YTdCTlRwRklUd3czTWtmMFNXNmNvclh0Z3ZMbUFGbjhSUXFvTXFkVGtMaE1WZmVLTFdoQ3N0dkJ5c0lwNWlpLURkNnA5YXkyWkZmVFVnTzZzVTdWT0JCdDhFNXkzbkdLZS0tTngyUGpNdGRnLXd0Mkk0ZlFkaVJwanNHTi1fX1l3WS1seE95T0FNSmdzRjdRQTdtaE0yOEpwUWQ0bDl2T21ZRGJKWGRkRDBqQm5XTlcwemNiV3lsOEF5WXdTc3Y2T0UweW9FRVMtVHc?oc=5",
-        "publishedAt": "2026-12-31T16:27:00.000Z"
-      },
-      {
-        "title": "Feriado del 1 de enero en Perú: ¿qué establecimientos estarán abiertos y cuáles permanecerán cerrados? - Infobae",
-        "summary": "Feriado del 1 de enero en Perú: ¿qué establecimientos estarán abiertos y cuáles permanecerán cerrados? &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWVRBeTlYVnJFNlJWWWc4QjRMdi1YMDFRN0xtS2hvbFdaRmVJdWJwb0U1X0o3WTkyZXZ3UlZLN3JPZ2JDWHB0N1o3cVpwd1Bla2lpN051bUc3U3NTR3NUbFA2aWw2UzJ2bVIzeXZIVGttcW5yY1FyTUFacGY5aktVcmNmYnh0NlZyeFdfWkhNYW9iUVNjY0N6dVZhSXpIR1I3VEI3SFJEcWdWU1A3bjFwdlJkT1dLSDZPeU1JTnVEVWZWTi1meW9FYWlhbmE0bHQzc3JXLTFQWdIB8gFBVV95cUxNaGJiRVVIeUdTS1RUTDBvUGl4ZEZNMkpnM0tORk1DOUtSM2x5SVpBNVpVMzhDZ2NaOGpUZ0laRE9vcF96MG1USnRGZ1puRUY0SGtkdVJPZzBzT2drQkh3ZDNwZmhmQmk2a0hJRVF3emhCdHVFcGhocXZiVWxremI2WTQta0c4MEZuOWlNQ0VsNDhDeS1WREZ2OXNYaU0tQk9McXVaNGZaejhZRDRNVFo5b0JQOWRwbFB3M0o0cUVWTW1EOGdZTDJDUHNKbU10eFdJZlFLSWNqN2dXMUxldktCUmJhUEtNeTl1QWdsTnhCU3RDdw?oc=5",
-        "publishedAt": "2026-12-31T16:23:00.000Z"
-      },
-      {
         "title": "Apuestas económicas que alimentan el optimismo en 2027 tras El Niño - Gestión",
         "summary": "Apuestas económicas que alimentan el optimismo en 2027 tras El Niño &nbsp;&nbsp; Gestión",
         "source": "Gestión",
@@ -118,9 +111,23 @@
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb3ptSE80aEt6M2l6VVpvaEZ3V3RGZjRVdEhqZmVQOWFtQlNFNGlpanpjd3d5em9pcElWNExpYVRGZGdZRmdzSzJXUm9sbzZfTUlmX3hEbXZ2WXpScS1uRll3OWMwRGRBRHdYVUpGOVQ0dFZ3ZTlhWTg5bGU2UFVWdUI3NnJiREtOc283bEpqWmlQczNDZUFXNElfeEN3ZTdTU3BqalFMeUprUWVtZzYycjJtTmVHOVNvRXJFdm1zclNEREtw0gHfAUFVX3lxTE4xamRWZUJ1aWw1cDlVeExfRWlrTGtDQmRUS1pMR1RHNk9wbzJQYUJ4aXFGMy0yZjBCU3A4UXBUVGJ2UnFKTnNCd3hvVG9mSF9KV3FMOTFWVzZnRFNURVR4aHkwbTdtMHRaVUtDcWk3NDYtem9PYXNPM3RzWHRBdEl6alJKVTZKZEZ3Nm5zOGhYMHBrMk9OUlo5TUd3UjhTSl9RNExnem1DOEx0QW95TTRvbkQyV1A5ZjVCWm45VTBPdHQzT1AyLWNUdjlGaV9Gd0VNTGNUNlh0cWZKQ3IybXc?oc=5",
         "publishedAt": "2026-12-31T11:40:00.000Z"
+      },
+      {
+        "title": "Precio del dólar Perú y tipo de cambio hoy 31 de diciembre del 2026 - RPP Noticias",
+        "summary": "Precio del dólar Perú y tipo de cambio hoy 31 de diciembre del 2026 &nbsp;&nbsp; RPP Noticias",
+        "source": "RPP Noticias",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTl8tMmt2dVlXX3lFTk5jb0pOd1Z5M05GZkNmZjZ6d3h4S2JJUDRONnhFbmNKSUZ3Q2pjbnVVTFI1blA5RUZwNzlhckV2dzlPOW1ISWRxYjdfX0JjSmVyYy1hUmdobENmYTZMcElxQTJPamZSMlhtVURaQ2FmX3QzX25tWk9DX2tRX0U2eS1KbnpyaDMtNkhKRTVwYUtrVEtZaDZwS1JSQ3RtMmxVVFhsYjVtQ3hnWnM?oc=5",
+        "publishedAt": "2026-12-31T11:05:39.000Z"
       }
     ],
     "sociedad": [
+      {
+        "title": "Cuál es la ciudad argentina que lidera el ranking de seguridad, salud y educación, según un estudio - Radio Mitre",
+        "summary": "Cuál es la ciudad argentina que lidera el ranking de seguridad, salud y educación, según un estudio &nbsp;&nbsp; Radio Mitre",
+        "source": "Radio Mitre",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMEpEWkVZaXU4NlNleDlrNW04eUdkRGRiUVVER1k4dFZXU1NUdXZCenNKS0k3MDdxUTRHSDB2NlFPOGVzQ0dkc0VwNURQaC03dUg5Rkd5YXRLX2dCbmFGYjFHREdlb1otbFRnN3RxbzhTSl8za0pOQzRlaW54clpQRDdHaVBBZkhORzVCb3dPcVhVbFdZbjFPUHhObkRSVG9rSGZWQlFtRXJrTlRYNDBRd0szY0djLWlsOUJob1BIQVhSY1NSWjYtWUNTY1pOMTUxbVZVZ2tGYlQ?oc=5",
+        "publishedAt": "2026-12-23T08:00:00.000Z"
+      },
       {
         "title": "TUO del Código de Ejecución Penal (Decreto Supremo 003-2021-JUS) [actualizado 2026] - LP | Pasión por el Derecho",
         "summary": "TUO del Código de Ejecución Penal (Decreto Supremo 003-2021-JUS) [actualizado 2026] &nbsp;&nbsp; LP | Pasión por el Derecho",
@@ -169,13 +176,6 @@
         "source": "Facebook",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOb1Y1ZmlRVUJuZkVNN19sREt2OHh0emZ0S183S2ZjbFdsaHUyX2M1ak45OXN3cVQ1ZHhYdVd3SlFiTkVfWDZ3d3NIb1Q3ckItbFpocnVyeGNMS2tLSFluT1V5YVFMOWRWeU9VT0gxOG9WZE1GYlo1Q0JrM3l6V2lHeWwwQVE4MENtSHpNeEh5WXFGb29MbHV2bUlhMDVZbkdRaWtoTWxtRE1Gc3ViWi0zLUZPa19aYjM0Sm5mMzhIRWNhNS1sZWFWOHpORW1Dek1Cc19KR1NGY1lkdXNEbmVOR1Fmbw?oc=5",
         "publishedAt": "2026-10-13T07:00:00.000Z"
-      },
-      {
-        "title": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN - La República",
-        "summary": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdHlxN3pWUU9DenhObS0temJHTWt6UGoxWThSTEVydk5Sa2U0T0tGZm00VDdEbUJIMnlUQlg4bnR4WEQzME41cnhTUWdYT2VfanpPa3VIS080Q1UycHB6eWtpZEF2ZnM0dDV0bkhmNUtfRzByY202dWt1d2hsWWlrUUdCaGsyZHJNcU1ydWNuOFdPUGcwb2gtSW9TbElROW9nakxmcm03cUFDMEZLT0pXbVpIMlNXdUQ2a0Q2UEw3WkNoVXBjYVc4ZUlFRXRfUVR5alRydkJ1dG5KUkxnQkVEVklGb1RDTWVsMFHSAe8BQVVfeXFMTURTcmlRY1NnMm1abmptUHIwOW1GN2lzc1Z6c29EZFN3bUFUOE50MlQ3MzNSdFhIY2o0X3JveTI2WnRqajNwOEljMU5TblZvbHhZUnMzVk5OaGdNelV6dmp2LWYzQl9ndWNjd0tFWnMyMEIxb2xlMm1nc0s2TEc3SlFrVlIyYTJ2aXl2N2NoZVRNZ1JkcjNhRVJuLWtGeThCQ2hMUUpiYWZfcTZaOEQwcm84TmNwSzlMbGY4dl9ObWNXMVFBbmVpSEdyS05XeG9VLWVGcjNZTDE2Tms1TTVfMWFXWmRrM1l3Tlg1N3JDVmc?oc=5",
-        "publishedAt": "2026-10-02T07:00:00.000Z"
       }
     ],
     "negocios": [
@@ -287,11 +287,11 @@
         "publishedAt": "2026-10-05T07:00:00.000Z"
       },
       {
-        "title": "“Este evento no es el final, es el comienzo”: buscan que empresas peruanas abran sus retos a universidades y emprendedores - Infobae",
-        "summary": "“Este evento no es el final, es el comienzo”: buscan que empresas peruanas abran sus retos a universidades y emprendedores &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPS0c1NUdTbFdaWW1PNVBCWFZMTWlXNDhpY181OHZoaGRBbEVOVkhDMXd4V0JjYlpwa3ZWc0UzX196SU1GR1hUb1pKcUZaVVRobWItUVlJTDV6WHo4RzAzVHl3ejhoM0F5WE14UFRWenpQQlBpOXg0M0RkbjNqZVNXVjg2bmZFZWNibGlyeGVOQXJ1U3FjOGtmZ3h2VGdXLTF4R1FzN3ZwdEhGVmFsSVNUNWlST0FIbjBmZUhyYVVTOHJ6VmdPOFpEdHEwMklCdWRwQllyU0ZJWk5tVG5Ob0FZTGFfTWZMUGxXV3FqdkZTSTZHdWNQcFRtSGNhRDdDajDSAZoCQVVfeXFMTnd2Y0ZBcWYwUTJLV2o2Q2s0aDBmYXhEZ25mdkt6Y1BnUXJ6YjNrdmFBYnhJSkRFRU5JMTkyWjFlLWYtYXVmcExGREJocngtY1BoTkowdm5pSVlGZXdCSVIyRmNVS2FxVXBFdURVbFdiVzlfbE5selNXUUpxNzNMdkktcmkwSTBNdVhmVXRwdV9nSWF4SDRUSjU1OU9BWWNCVFJxMEZmYkRBRDJsZXFoRVRiR2pZc1pBU3FPODdhVDNiZmtJbENzbDNnM0lkVGhHQ0FWbmEyT295V1E1dXR3dER6MlBFNE1lVnhvZGVod2F4NVU2M0p0VjMtcFJSV2RZQzNtYkxOM0VmMFZmT2YxWVRncVhaN1pEYUl3?oc=5",
-        "publishedAt": "2026-09-29T07:00:00.000Z"
+        "title": "Innovación: convertir el conocimiento en futuro (I) - El Montonero",
+        "summary": "Innovación: convertir el conocimiento en futuro (I) &nbsp;&nbsp; El Montonero",
+        "source": "El Montonero",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcVVLQ0pCNlNwMlZONEpHNTgtU0lTY3A0a3FBRlFZeUhjekxhdjQ5VzdLVXlNNU42Nk8zdEc2R2xDX3FNeTRrTmlMVndRbTZhQW1hVW1PQkJra1R1QktUdE85OTIteHJxRVIxalJOa1A1RXVYNjBzckpzWTU5VDc5b0swTTBNa3c?oc=5",
+        "publishedAt": "2026-09-10T05:20:07.000Z"
       }
     ],
     "ia": [
@@ -454,17 +454,17 @@
         "publishedAt": "2026-12-08T08:00:00.000Z"
       },
       {
-        "title": "Falleció Jim Maelo: cantante de salsa y recordado actor cómico enluta a la farándula peruana - DSN Noticias",
-        "summary": "Falleció Jim Maelo: cantante de salsa y recordado actor cómico enluta a la farándula peruana &nbsp;&nbsp; DSN Noticias",
-        "source": "DSN Noticias",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVE1hRW1QLXZyV0dldHg4eEdCLUloSVhSR1JoWWNYb3VQZFdSY2RIMXpZYkp4MmozZ0hmN2xVNmo1QS1VWHZicDVCTHBHeTJreUtyMk1zelVxYm85eC1qWTNta3I0QmE5MFBHQkFSUWtYU1hIS2txdUFCNkRWdTR2eXJlaHhpUnIzdm1HNnBPdThtMXhBVVluN0hXdUJKWmpVT3hkVDVYX3RJTGs?oc=5",
-        "publishedAt": "2026-12-08T08:00:00.000Z"
-      },
-      {
         "title": "Entretenimiento online: cómo la tecnología está transformando las experiencias digitales en Perú - El Men",
         "summary": "Entretenimiento online: cómo la tecnología está transformando las experiencias digitales en Perú &nbsp;&nbsp; El Men",
         "source": "El Men",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObzNZcUp5RmY1MEd3eEluV01ENmNLMkczNVluRkkxLVFwbTJ1VTFQYTcyVEkyTGlVUHhNX052RHVlRHJiRVRzRDBtamRiVlpHckFtN2wwcVlzejN3T3dvNUhtU3IwMDVYU1hVVnZhNTZwVEppeWhXUkFMUXFZbFM1UkhlNEw1UEJqbVNNeFNSd0UyXzdvNHlsMVEzTTFVaXVBSlZKSDBKb013N01iMTBCdnc5OA?oc=5",
+        "publishedAt": "2026-12-08T08:00:00.000Z"
+      },
+      {
+        "title": "Falleció Jim Maelo: cantante de salsa y recordado actor cómico enluta a la farándula peruana - DSN Noticias",
+        "summary": "Falleció Jim Maelo: cantante de salsa y recordado actor cómico enluta a la farándula peruana &nbsp;&nbsp; DSN Noticias",
+        "source": "DSN Noticias",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVE1hRW1QLXZyV0dldHg4eEdCLUloSVhSR1JoWWNYb3VQZFdSY2RIMXpZYkp4MmozZ0hmN2xVNmo1QS1VWHZicDVCTHBHeTJreUtyMk1zelVxYm85eC1qWTNta3I0QmE5MFBHQkFSUWtYU1hIS2txdUFCNkRWdTR2eXJlaHhpUnIzdm1HNnBPdThtMXhBVVluN0hXdUJKWmpVT3hkVDVYX3RJTGs?oc=5",
         "publishedAt": "2026-12-08T08:00:00.000Z"
       }
     ],
